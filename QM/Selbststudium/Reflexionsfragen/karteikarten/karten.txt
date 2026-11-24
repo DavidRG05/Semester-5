@@ -1,0 +1,229 @@
+% Erzeugt von karten_erzeugen.py – nicht von Hand bearbeiten, sondern reflexionsfragen.py ändern.
+
+# 1 Qualität, was ist das?
+F: 1.1 Definieren Sie Qualität in einem Satz.
+A: <b>ISO 9000:2015:</b> Qualität ist der <b>Grad, in dem ein Satz inhärenter Merkmale</b> eines Objekts <b>Anforderungen erfüllt</b>.
+
+Praxisformel: „Qualität ist, wenn der Kunde zurückkommt und nicht das Produkt.“
+
+F: 1.2 Was versteht man unter der Beschaffenheit einer Einheit (Tätigkeit, Prozess, Produkt, Organisation, Person, System)?
+A: Die <b>Gesamtheit der inhärenten (innewohnenden) Merkmale</b> einer Einheit und der zugehörigen Merkmalswerte. Qualität kommt von lat. <i>qualis</i> = „wie beschaffen“.
+
+F: 1.3 Nennen Sie ein Beispiel für ein subjektives Qualitätsmerkmal.
+A: Design eines Autos, Aufmachung und Etikett einer Weinflasche. Solche Merkmale sind schwer zu messen und zu bewerten (Gegensatz: objektive Merkmale wie Länge, Durchmesser, Zugfestigkeit, Preis).
+
+F: 1.4 Qualität ist (1) etwas Absolutes, (2) etwas Relatives, (3) objektiv, (4) subjektiv?
+A: <b>(2) relativ und (4) subjektiv.</b> Relativ: Qualität ist die Übereinstimmung (Konformität) mit Anforderungen, nichts Absolutes. Subjektiv: Sie wird unterschiedlich wahrgenommen („liegt im Auge des Betrachters“).
+
+F: 1.5 In welchem Jahrhundert wurden FMEA, Six Sigma, TQM und das EFQM-Modell „erfunden“?
+A: Im <b>20. Jahrhundert</b>: FMEA in den 1960ern (Apollo), Six Sigma 1985 (Motorola), EFQM-Modell 1988, TQM in den 1990ern.
+
+F: 1.6 Was ist ein tayloristisches Produktionssystem, und welche Auswirkung hat es auf die Qualitätsaufgaben?
+A: Prozesssteuerung durch <b>starke Arbeitsteilung</b> in kleine Teilaufgaben, vom Management vorgegeben (Scientific Management, F. W. Taylor). Folgen: Produzieren und Kontrollieren sind getrennt, Fehler gehen nicht an die Verursacher zurück, Qualität entsteht nur durch <b>Endkontrolle</b> (viel Ausschuss und Nacharbeit), Mitarbeitende identifizieren sich kaum mit dem Ergebnis.
+
+F: 1.7 Aus welchen beiden Ländern kommen die meisten Pioniere und Vordenker des Qualitätsmanagements?
+A: Aus den <b>USA</b> und <b>Japan</b>.
+
+F: 1.8 Nennen Sie 2 Pioniere des Qualitätsmanagements mit Namen und was sie „erfunden“ haben.
+A: Zum Beispiel: <b>W. E. Deming</b>: 14 Punkte, PDCA-Zyklus · <b>K. Ishikawa</b>: Ursache-Wirkungs-Diagramm, Q7, Qualitätszirkel · <b>P. B. Crosby</b>: Null-Fehler-Konzept · <b>Y. Akao</b>: QFD · <b>N. Kano</b>: Kano-Modell · <b>W. A. Shewhart</b>: Qualitätsregelkarte.
+
+F: 1.9 Erläutern Sie kurz den Unterschied zwischen Qualitätskontrolle, Qualitätssicherung und Qualitätsmanagement.
+A: <b>QK:</b> Soll-Ist-Vergleich mit dem Ergebnis gut/schlecht. <b>QS:</b> alle flankierenden Maßnahmen, die Qualität aus Kundensicht erzeugen oder Mängeln vorbeugen, einschließlich QK. <b>QM:</b> Leiten und Lenken der <b>gesamten Organisation</b> bezüglich aller Aspekte der Qualität. Es gilt QK ⊂ QS ⊂ QM.
+
+
+# 2 QM als unternehmerische Notwendigkeit
+F: 2.1 Beschreiben Sie das Qualität-Kosten-Zeit-Dreieck. Warum nannte man es früher „Spannungsdreieck“ und heute „Wirkungsdreieck“?
+A: Qualität, Kosten und Zeit sind die wesentlichen Erfolgsfaktoren eines Unternehmens. <b>Früher Spannungsdreieck:</b> Ein Ziel lässt sich nur zulasten der anderen verbessern (mehr Qualität = mehr Kosten und Zeit). <b>Heute Wirkungsdreieck:</b> Qualität (Excellence) ist das wichtigste Ziel. Hohe Qualität spart Zeit und Kosten, weil weniger nachgebessert werden muss und Prozesse reibungslos laufen.
+
+F: 2.2 Was besagt die „Zehnerregel“?
+A: Die Kosten der Nichtkonformität (Fehlerkosten) steigen mit <b>jeder Phase</b> des Produktlebenszyklus, in der ein Fehler nicht entdeckt und behoben wird, um den <b>Faktor 10</b> (z. B. 1 → 10 → 100 → 1000 von der Entwicklung bis zur Nutzung beim Kunden).
+
+F: 2.3 Was ist ein interner Kunde?
+A: Jedes Mitglied der Organisation (Mitarbeitende oder Führungskraft), das auf ein anderes Mitglied (<b>interner Lieferant</b>) angewiesen ist und von ihm Leistungen empfängt.
+
+F: 2.4 Was verstehen Sie unter interner Kundenorientierung?
+A: Sie sorgt dafür, dass der <b>Kundenwunsch an die richtigen Stellen</b> im Unternehmen gelangt und dort erfolgreich berücksichtigt wird. Der Kundenwille muss korrekt übersetzt werden und tatsächlich ankommen. Jede Stelle behandelt die nachfolgende als ihren Kunden.
+
+F: 2.5 Nennen Sie zwei interne und zwei externe Kunden im Kontext Ihres Unternehmens.
+A: Eigene Beispiele einsetzen, z. B. <b>intern:</b> Montage als Kunde der Teilefertigung, Warenausgang als Kunde der Kommissionierung. <b>Extern:</b> Endkunde bzw. OEM, Händler oder Dienstleister.
+
+F: 2.6 Ergänzen Sie: „Interne Kundenorientierung ist die Voraussetzung für eine wirkungsvolle ____ Kundenorientierung.“
+A: <b>externe</b>
+
+F: 2.7 Erläutern Sie das Kano-Modell (inkl. Skizze). Nennen Sie je ein Beispiel für Grundanforderungen, Leistungsanforderungen und Begeisterungseigenschaften.
+A: Kano beschreibt den Zusammenhang zwischen <b>Erfüllungsgrad</b> (x-Achse) und <b>Kundenzufriedenheit</b> (y-Achse). Skizze: Grundanforderungen als Kurve im unteren Bereich, Leistungsanforderungen als Gerade durch die Mitte, Begeisterungseigenschaften als Kurve im oberen Bereich.
+
+<b>Grund:</b> wird vorausgesetzt, Fehlen macht stark unzufrieden (Heizung im Auto, sauberes Restaurant). <b>Leistung:</b> bewusst gefordert, Zufriedenheit steigt linear (Verbrauch, Qualität des Essens). <b>Begeisterung:</b> wird nicht erwartet, begeistert, Fehlen stört nicht (Head-up-Display, Gruß aus der Küche).
+
+F: 2.8 Richtig oder falsch?<br>a) Werden Grundanforderungen und Begeisterungseigenschaften nicht erreicht, führt das zu starker Unzufriedenheit.<br>b) Im Laufe der Zeit werden Begeisterungseigenschaften zu Leistungs- und schließlich zu Grundanforderungen.<br>c) Kundenbindung ist nur durch die Erfüllung von Leistungsanforderungen möglich.
+A: a) <b>falsch:</b> Grund- und <b>Leistungs</b>anforderungen. b) <b>richtig</b> (z. B. Klimaanlage im Auto). c) <b>falsch:</b> Kundenbindung nur durch <b>Begeisterungseigenschaften</b>.
+
+F: 2.9 Was verstehen Sie unter einer Null-Fehler-Strategie?
+A: Von Philip Crosby (1960er) entwickelt: <b>fehlerfreie Produktion ohne Ausschuss</b>, sodass keine Nacharbeit nötig ist, schon ab der Entwicklung. Grundannahme: „Qualität kostet nichts.“ Teuer ist nicht die Qualität, sondern die Fehlerbehebung. In der Praxis (Null-Fehler-Philosophie): Fehler werden nicht hingenommen, die Fehlerrate wird per KVP schrittweise gesenkt.
+
+
+# 3 QM-System
+F: 3.1 Was ist ein Prozess?
+A: „Das, was zwischen Input und Output passiert.“ Ein Prozess wandelt <b>Eingaben (Inputs)</b> durch zusammenhängende Tätigkeiten in <b>Ergebnisse (Outputs)</b> um. Er hat Anfang und Ende, Auslöser, einen Verantwortlichen, Kunden, messbare Ziele (KPIs) und Verbesserungspotenzial.
+
+F: 3.2 Nennen Sie 2 mögliche Eingaben (Inputs) für Prozesse in Unternehmen.
+A: Kundenauftrag, Anforderungen an ein Produkt oder eine Dienstleistung (auch: Material, ungeprüfte Bauteile, Informationen).
+
+F: 3.3 Nennen Sie 2 mögliche Ausgaben (Outputs) für Prozesse in Unternehmen.
+A: Erledigter Kundenauftrag, zufriedener Kunde (auch: fertiges Produkt, Prüfbericht).
+
+F: 3.4 Wozu kann man das Turtle-Modell verwenden?
+A: Um einen Prozess zu <b>beschreiben und zu visualisieren</b>: Eingabe → Prozess → Ergebnis und die vier Leitfragen <b>Womit</b> (Mittel)? <b>Mit wem</b> (Personal)? <b>Wie</b> (Methoden, Anweisungen)? <b>Welche Indikatoren</b> (Kennzahlen, Ziele)?
+
+F: 3.5 Was ist das Ziel jeder Geschäftsbeziehung?
+A: Der <b>zufriedengestellte Kunde</b>: nachhaltige Kundenzufriedenheit, Kundenbindung und Gewinn. Am Anfang steht immer der Kunde mit seiner Erwartungshaltung.
+
+F: 3.6 Was bedeutet Kaizen?
+A: Japanisch für „<b>Veränderung zum Besseren</b>“: die Philosophie der ständigen Verbesserung in kleinen Schritten (vgl. KVP und PDCA-Zyklus).
+
+F: 3.7 Nennen Sie drei Prinzipien von Kaizen.
+A: Verbesserung in <b>kleinen Schritten</b> · aktive Beteiligung und Eigenverantwortung <b>aller</b> Mitarbeitenden · <b>keine Schuldzuweisung</b>, Fehler als Erfahrung nutzen (weitere: jede Schwachstelle ist behebbar, Transparenz, QM-Werkzeuge nutzen).
+
+F: 3.8 Was ist das deutsche Pendant von Kaizen?
+A: <b>KVP</b>, der kontinuierliche Verbesserungsprozess.
+
+F: 3.9 Warum braucht ein Unternehmen ein QM-System?
+A: ① <b>Vertrauen von Kunden</b> schaffen (Wettbewerbsvorteil, oft Voraussetzung für Ausschreibungen) · ② <b>bessere Abläufe</b> und Dokumentation · ③ <b>Vertrauen in die eigenen Prozesse</b> (weniger Fehlleistung, Schnittstellenprobleme) · ④ <b>Entlastung im Produkthaftungsfall</b> (Nachweis der Sorgfaltspflicht).
+
+F: 3.10 Warum ist es sinnvoll, einen Prozess in einem Flussdiagramm darzustellen?
+A: Das Flussdiagramm macht den <b>Ablauf sichtbar</b>, dadurch werden Fehler, Schwachstellen und Schnittstellen leichter erkannt. Mit Standardsymbolen (Kasten = Tätigkeit, Raute = Entscheidung, Oval = Start/Ende) versteht es jeder gleich.
+
+F: 3.11 Definieren Sie Führungsprozesse, Leistungsprozesse und Unterstützungsprozesse.
+A: <b>Führungsprozesse</b> sichern den langfristigen Bestand der Organisation (Strategie, Personal, Finanzen). <b>Leistungsprozesse</b> dienen der direkten Leistungserbringung für den externen Kunden. <b>Unterstützungsprozesse</b> ermöglichen das Funktionieren aller anderen Prozesse, meist ohne Kontakt zum externen Kunden.
+
+F: 3.12 Nennen Sie jeweils zwei Führungs-, Leistungs- und Unterstützungsprozesse aus Ihrem Unternehmen.
+A: Eigene Antwort: <b>Führung:</b> Personal, Finanzen, KPIs festlegen · <b>Leistung:</b> Küche, Wand streichen, Bauteil drehen · <b>Unterstützung:</b> Hausmeister, Instandhaltung, QM.
+
+F: 3.13 Nennen Sie die 7 allgemeinen Grundsätze der ISO-9000er-Normenfamilie. Erläutern Sie zwei davon.
+A: Kundenorientierung · Führung · Engagement von Personen · prozessorientierter Ansatz · Verbesserung · faktengestützte Entscheidungsfindung · Beziehungsmanagement.
+
+<b>Kundenorientierung:</b> Das Unternehmen richtet sich an den Anforderungen und Erwartungen der Kunden aus, um deren Zufriedenheit dauerhaft zu sichern. <b>Prozessorientierter Ansatz:</b> Ergebnisse werden effizienter erreicht, wenn Tätigkeiten als zusammenhängende Prozesse verstanden und gesteuert werden.
+
+F: 3.14 Welche Fehler kann man bei der Einführung eines QM-Systems machen? (mindestens drei)
+A: Fehlende Unterstützung und Vorbildfunktion der Geschäftsleitung · Mitarbeitende nicht eingebunden oder geschult · zu viel Bürokratie (System als Selbstzweck) · unklare Verantwortlichkeiten, Ziele, Zeitplan · nur für das Zertifikat eingeführt, nicht gelebt.
+
+F: 3.15 Wofür dient die ISO 9002?
+A: Heute ist die <b>ISO/TS 9002</b> ein <b>Leitfaden zur Anwendung der ISO 9001</b>. Sie ist eine technische Spezifikation, keine Norm, und hilft beim Aufbau eines QM-Systems nach ISO 9001. Die alte ISO 9002 (1994) war ein Darlegungsmodell ohne Entwicklung und Konstruktion und ging 2000 in der ISO 9001 auf.
+
+
+# 4 Q-Werkzeuge und -Methoden
+F: 4.1 Wofür dienen Q-Werkzeuge und -Methoden? Was ist die Motivation, sie einzusetzen?
+A: Sie helfen, Fehler <b>früh zu erkennen und zu vermeiden</b>, Ursachen systematisch zu finden und Prozesse zu verbessern. Ziel: ein Produkt, das den Kunden zufriedenstellt, mit angemessenem Aufwand und wirtschaftlich. <b>Motivation:</b> ca. 75 % der Fehler entstehen in Entwicklung und Planung, ca. 80 % werden aber erst in Fertigung, Prüfung oder beim Kunden behoben, wo es am teuersten ist (Zehnerregel).
+
+F: 4.2 Richtig oder falsch? „Je später Fehler gefunden werden, umso geringer werden die Fehlerbehebungskosten.“
+A: <b>Falsch.</b> Je später ein Fehler gefunden wird, desto <b>höher</b> sind die Behebungskosten (Zehnerregel).
+
+F: 4.3 Beschreiben Sie das Vier-Ohren-Modell von Friedemann Schulz von Thun. Was ist seine Grundaussage?
+A: Jede Äußerung enthält gleichzeitig <b>vier Botschaften</b>: <b>Sachinhalt</b> (worüber ich informiere), <b>Selbstkundgabe</b> (was ich von mir zeige), <b>Beziehungshinweis</b> (was ich von dir halte), <b>Appell</b> (was ich erreichen will). Der Empfänger hört mit „vier Ohren“. Grundaussage: Kommunikation ist nie nur sachlich. Entscheidend ist, was beim Empfänger ankommt.
+
+F: 4.4 Richtig oder falsch? „Sowohl Sender als auch Empfänger sind für die Qualität der Kommunikation verantwortlich.“
+A: <b>Richtig.</b> Der Sender muss sich eindeutig ausdrücken, der Empfänger muss nachfragen und Rückmeldung geben (erweitertes Sender-Empfänger-Modell mit Antwort/Rückfrage).
+
+F: 4.5 Welches sind die 7 klassischen Q-Werkzeuge (Q7)?
+A: ① Datensammelblatt/Strichliste · ② Histogramm · ③ Pareto-Diagramm · ④ Ishikawa-Diagramm · ⑤ Flussdiagramm · ⑥ Korrelations-/Streudiagramm · ⑦ Qualitätsregelkarte.
+
+F: 4.6 Warum ist für das Verständnis des QM und den Einsatz der Q7 zunächst eine möglichst eindeutige Definition der Begriffe notwendig?
+A: Nur wenn alle Beteiligten unter einem Begriff dasselbe verstehen, gibt es keine Missverständnisse (Beispiel „Hornhaut“: Fuß oder Auge?). Die Q7 arbeiten mit Zahlen. Wer z. B. Fehler zählt, muss vorher <b>eindeutig definieren</b>, was als Fehler gilt, sonst sind die Daten wertlos.
+
+F: 4.7 Nennen Sie drei Q-Werkzeuge/-Methoden und beschreiben Sie kurz, wofür sie eingesetzt werden.
+A: Zum Beispiel <b>Pareto-Diagramm:</b> die wichtigsten Ursachen erkennen und priorisieren · <b>Ishikawa-Diagramm:</b> mögliche Ursachen eines Problems strukturiert sammeln (5M) · <b>Qualitätsregelkarte:</b> Prozess überwachen und rechtzeitig eingreifen · <b>8D-Report:</b> Reklamationen systematisch bearbeiten.
+
+F: 4.8 Beschreiben Sie die Elemente des 8D-Reports und erklären Sie, wofür er eingesetzt wird.
+A: D1 Team · D2 Problembeschreibung · D3 Sofortmaßnahmen · D4 Fehlerursachen · D5 geplante Abstellmaßnahmen · D6 Wirksamkeitsprüfung/eingeführte Maßnahmen · D7 Vorbeugung gegen Wiederholung · D8 Abschluss und Würdigung des Teams. <b>Einsatz:</b> Standardwerkzeug, um <b>Reklamationen</b> systematisch zu bearbeiten und zwischen Kunde und Lieferant auszutauschen (VDA-Band).
+
+F: 4.9 Was versteht man unter dem „Gemba-Ansatz“?
+A: Gemba (jap.) = „Ort des Geschehens“, „Go &amp; See“: Informationen holt man <b>direkt am Ort der Wertschöpfung</b>, denn alle Probleme sind dort beobachtbar. Führungskräfte gehen regelmäßig vor Ort (<b>Gemba-Walk</b>): Thema wählen, Team einbeziehen, auf den Prozess statt auf Personen schauen, Beobachtungen dokumentieren, Ergebnisse nachverfolgen.
+
+F: 4.10 Inwiefern kann man sich bei der „5-Why-Methode“ verzetteln?
+A: Fragt man nicht gründlich genug, behandelt man nur <b>Symptome</b>. Fragt man in die falsche Richtung oder in komplexen Systemen mit Wechselwirkungen, führt die Kette <b>im Kreis</b>, verzweigt sich in viele Ursachen oder vereinfacht zu stark. Die Zahl 5 ist kein starres Ziel, man fragt bis zur Kernursache (root cause).
+
+F: 4.11 Was ist ein Radar-Diagramm?
+A: Ein <b>kreisförmiges Vergleichsdiagramm</b> (auch Spinnennetz-, Netz- oder Polardiagramm): Achsen wie Radspeichen, die Werte werden zu einer Fläche verbunden. So lassen sich Profile vergleichen und auffällige Werte leicht erkennen.
+
+F: 4.12 Was ist das Ziel einer Pareto-Analyse?
+A: Die <b>wenigen wesentlichen Ursachen</b> von den vielen unwichtigen trennen (80/20-Regel: ca. 20 % der Ursachen bewirken ca. 80 % der Wirkung), damit man die Ressourcen dort einsetzt, wo sie am meisten bringen.
+
+F: 4.13 Wozu dient das Problemlöseblatt, und wo kann es eingesetzt werden?
+A: Es <b>verknüpft mehrere Q-Werkzeuge</b> und schreibt ihre Reihenfolge vor. So wird die Analyse erzwungen, bevor Maßnahmen beschlossen werden, und Maßnahmen bleiben im Fokus, bis ihre Wirkung belegt ist. Einsatz <b>firmenintern</b>, oft als A3-Blatt direkt in der Fertigung (Shopfloor).
+
+F: 4.14 Wozu kann man ein 4Q-Blatt verwenden?
+A: Zur <b>schnellen, standardisierten Information des Managements</b> über ein Qualitätsproblem auf einer Seite (Beispiel Mercedes-Benz Powertrain).
+
+
+# 5 QM im Produktentstehungsprozess
+F: 5.1 Warum liegt der Hauptstellhebel für Produktqualität im PEP?
+A: <b>75 % der Fehler entstehen im PEP.</b> Sie dort zu vermeiden, ist auch aus Kostensicht am effizientesten: Fehler, die nicht gemacht werden, müssen nicht behoben werden.
+
+F: 5.2 Was verstehen Sie unter APQP?
+A: <b>Advanced Product Quality Planning:</b> ein strukturierter Entwicklungsprozess, der standardisierte Maßnahmen und Methoden zur Qualitätsplanung vereint. Fünf Phasen: Planung → Produktentwicklung → Prozessentwicklung → Produkt- und Prozessvalidierung → Rückmeldung und Korrektur.
+
+F: 5.3 Nennen Sie mindestens drei Werkzeuge, die im PEP zur Anwendung kommen.
+A: APQP, QFD, DoE, FMEA, Design for Six Sigma, Lastenheft/Pflichtenheft (außerdem Design Review, PPF).
+
+F: 5.4 QFD ist eine umfassende Planungs- und Kommunikationsmethode. Was sind die Ziele des QFD?
+A: QFD setzt <b>Kundenwünsche in technische Merkmale</b> eines Produkts um. Ziel: Das fertige Produkt soll möglichst treffsicher den Erwartungen der Kunden entsprechen und zugleich <b>wirtschaftlich</b> herstellbar sein (inkl. Einhaltung von Zeit- und Kostenplänen).
+
+F: 5.5 Erläutern Sie die wesentlichen Unterschiede zwischen Lastenheft und Pflichtenheft.
+A: <b>Lastenheft</b> (Auftraggeber): Anforderungen des Kunden, beschreibt das <b>WAS</b> und <b>WOFÜR</b>. <b>Pflichtenheft</b> (Auftragnehmer): enthält das Lastenheft und beschreibt die Umsetzung, also das <b>WIE</b> und <b>WOMIT</b>. Es ist umfangreicher.
+
+F: 5.6 Was sind die Ziele einer FMEA? Was wird im Rahmen einer FMEA bewertet?
+A: <b>Ziele:</b> Risiken früh reduzieren, Funktionssicherheit steigern, kürzere Entwicklungszeiten, Entlastung im Produkthaftungsfall, Wissensbasis aufbauen. <b>Bewertet</b> werden jeweils mit 1–10: <b>Bedeutung (B)</b>, <b>Auftreten (A)</b>, <b>Entdeckung (E)</b>.
+
+F: 5.7 Wann ist eine Zuverlässigkeits- und Sicherheitsplanung ratsam?
+A: Wenn bei Ausfällen <b>hohe Kosten oder gefährliche Situationen</b> zu erwarten sind. Dann sollte man das Langzeitverhalten im Betrieb (Inbetriebnahme bis Stilllegung) nicht dem Zufall überlassen.
+
+F: 5.8 Nennen Sie drei Phasen im PEP, nach denen ein Design Review stattfinden sollte.
+A: Festlegung der Spezifikation · Abschluss Vorentwicklung · Abschluss Konstruktion · Fertigstellung Prototyp · Ende der Nullserie.
+
+F: 5.9 Was wird mit einer freigegebenen PPF bestätigt?
+A: ① Das Serienprodukt entspricht den Anforderungen. ② Die Fertigungslinien sind im Serienstatus und liefern in der Taktzeit prozesssicher konforme Produkte. ③ Alle Subkomponenten sind freigegeben. ④ Normen und Gesetze sind eingehalten. ⑤ Die Nachweisdokumentation liegt vor.
+
+F: 5.10 Nennen Sie je einen Vor- und zwei Nachteile parallel arbeitender Entwicklungsteams.
+A: <b>+</b> schneller (kürzere Entwicklungszeit), ggf. frühe Bindung eines Lieferanten (ESI). <b>−</b> höherer Abstimmungsaufwand · bei Fehlschlägen teurer (bei ESI außerdem: Serienpreis noch nicht kalkulierbar).
+
+
+# 9 ISO 9001 (Zwischenfragen)
+F: 9.1 Erläutern Sie die einzelnen Teile/Begriffe der Normbezeichnung DIN EN ISO 9001 : 2015-11.
+A: <b>DIN</b> Deutsches Institut für Normung · <b>EN</b> Europäische Norm · <b>ISO</b> Internationale Organisation für Normung · <b>9001</b> Name (Nummer) der Norm · <b>2015</b> Erscheinungsjahr · <b>11</b> Erscheinungsmonat.
+
+F: 9.2 Richtig oder falsch: Die ISO 9001 ist branchenübergreifend anwendbar.
+A: <b>Richtig.</b> Sie ist ein allgemeiner, branchenunabhängiger Anforderungskatalog und zertifizierbar.
+
+F: 9.3 Richtig oder falsch: Alle Aktivitäten in einem prozessorientierten Ansatz gem. ISO 9001 starten beim Unternehmen und haben das Ziel, Zufriedenheit im Unternehmen zu erzeugen.
+A: <b>Falsch.</b> Sie starten beim <b>Kunden</b> (Anforderungen) und haben das Ziel <b>Kundenzufriedenheit</b>.
+
+F: 9.4 Erläutern Sie den PDCA-Zyklus. Wozu dient er?
+A: <b>Plan</b> (Ist-Zustand untersuchen, Verbesserung planen) → <b>Do</b> (umsetzen) → <b>Check</b> (Wirkung prüfen) → <b>Act</b> (auswerten, standardisieren, neuen Zyklus starten). Er dient der <b>ständigen Verbesserung</b>. In der ISO 9001 bilden Kap. 4–6 Plan, 7–8 Do, 9 Check und 10 Act, mit der Führung (5) im Zentrum.
+
+F: 9.5 Welche der 10 Kapitel der ISO 9001:2015 sind für eine Zertifizierung relevant?
+A: Die Kapitel <b>4–10</b>. Kapitel 1–3 (Anwendungsbereich, Verweisungen, Begriffe) enthalten keine Anforderungen.
+
+F: 9.6 Was sind interessierte Parteien eines Unternehmens? Nennen Sie drei interessierte Parteien Ihres Unternehmens.
+A: Alle, die <b>Erwartungen an das Unternehmen</b> haben und für das QMS relevant sind: Kunden (Produktqualität), Mitarbeitende (Qualität des Arbeitslebens), Anteilseigner (nachhaltiges Wachstum), Lieferanten/Partner (Partnerschaft), Gesellschaft (Umweltschutz).
+
+F: 9.7 Kapitel 5 der ISO 9001 betrifft die Führung. Nennen Sie drei Aufgaben der Führung (= oberste Leitung).
+A: Qualitätspolitik und Q-Ziele festlegen und kommunizieren · prozessorientiertes und risikobasiertes Denken fördern · Ressourcen bereitstellen · Kunden- und gesetzliche Anforderungen erfüllen · Kundenzufriedenheit verbessern.
+
+F: 9.8 Was bedeutet Delegieren?
+A: Übertragen von <b>Aufgabe + Befugnis + Verantwortung</b>. Befugnis (Rechte) und Verantwortung (Pflicht) müssen im Gleichgewicht sein.
+
+F: 9.9 Was sind Risiken im Kontext der ISO 9001, Kapitel 6 (Planung)? Nennen Sie zwei Beispiele.
+A: Risiko = <b>Auswirkung von Unsicherheit</b> (negativ, Chancen = positiv). Sie müssen identifiziert und ihr Umgang geplant werden. Beispiele: Anlaufprobleme, Datensicherheit, demografischer Wandel, kürzere Produktzyklen.
+
+F: 9.10 Was versteht man unter einer Qualitätspolitik? Warum ist sie notwendig?
+A: Aus der Unternehmensstrategie abgeleitete <b>Grundsätze zur Qualität</b> (Teil der Unternehmenspolitik). Sie ist nötig, weil sie den <b>Rahmen für die Q-Ziele</b> setzt, allen Orientierung gibt und die Verpflichtung zur Erfüllung der Anforderungen festschreibt. Die ISO 9001 (5.2) fordert sie: festgelegt, dokumentiert, intern bekannt.
+
+F: 9.11 Wie müssen Q-Ziele sein bzw. was bedeutet SMART im Zusammenhang mit Q-Zielen?
+A: <b>S</b>pezifisch · <b>M</b>essbar · <b>A</b>usführbar · <b>R</b>ealistisch · <b>T</b>erminiert.
+
+F: 9.12 Was versteht man unter „Bewusstsein“ im Rahmen von Kapitel 7 (Unterstützung)?
+A: Die Mitarbeitenden kennen die <b>Qualitätspolitik</b>, die <b>Q-Ziele</b>, ihren <b>eigenen Beitrag</b> zur Wirksamkeit des QMS und die <b>Folgen bei Nichterfüllung</b> der Anforderungen.
+
+F: 9.13 Ist ein QM-Handbuch in der ISO 9001:2015 gefordert?
+A: <b>Nein</b>, nicht mehr zwingend. Gefordert ist „dokumentierte Information“, die Form ist frei (meist im Intranet).
+

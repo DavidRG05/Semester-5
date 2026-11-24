@@ -72,8 +72,8 @@ KAPITEL = [
    "<b>Grund:</b> wird vorausgesetzt, Fehlen macht stark unzufrieden (Heizung im Auto, sauberes Restaurant). "
    "<b>Leistung:</b> bewusst gefordert, Zufriedenheit steigt linear (Verbrauch, Qualität des Essens). "
    "<b>Begeisterung:</b> wird nicht erwartet, begeistert, Fehlen stört nicht (Head-up-Display, Gruß aus der Küche)."),
-  ("Richtig oder falsch? a) Werden Grundanforderungen und Begeisterungseigenschaften nicht erreicht, führt das zu starker Unzufriedenheit. "
-   "b) Im Laufe der Zeit werden Begeisterungseigenschaften zu Leistungs- und schließlich zu Grundanforderungen. "
+  ("Richtig oder falsch?<br>a) Werden Grundanforderungen und Begeisterungseigenschaften nicht erreicht, führt das zu starker Unzufriedenheit.<br>"
+   "b) Im Laufe der Zeit werden Begeisterungseigenschaften zu Leistungs- und schließlich zu Grundanforderungen.<br>"
    "c) Kundenbindung ist nur durch die Erfüllung von Leistungsanforderungen möglich.",
    "a) <b>falsch:</b> Grund- und <b>Leistungs</b>anforderungen. b) <b>richtig</b> (z. B. Klimaanlage im Auto). "
    "c) <b>falsch:</b> Kundenbindung nur durch <b>Begeisterungseigenschaften</b>."),
