@@ -1,0 +1,355 @@
+<h2>5&nbsp; QM im Produktentstehungsprozess (PEP)</h2>
+
+<h3>5.1 Einführung und Motivation</h3>
+<div class="box" id="g-pep"><b>Definition PEP (Produktentstehungsprozess):</b> beginnt mit der <b>Idee</b> und endet mit <b>Freigabe und Produktionsstart</b> des markt- und serienreifen Produkts. Hier werden die wesentlichen Merkmale entworfen und technisch realisiert; das Qualitätsniveau des PEP misst man an der erreichten <b>Produktreife</b>.</div>
+<div class="twocol">
+<div class="fig" style="margin-top:0; flex:0 0 330px">
+<svg width="330" height="165" viewBox="0 0 330 165" xmlns="http://www.w3.org/2000/svg">
+  <line x1="20" y1="125" x2="325" y2="125" stroke="#333"/><line x1="20" y1="125" x2="20" y2="10" stroke="#333"/>
+  <line x1="150" y1="18" x2="150" y2="125" stroke="#555" stroke-dasharray="4 3"/><text x="150" y="14" font-size="8.6" text-anchor="middle" fill="#555">Serienanlauf</text>
+  <path d="M25,123 C50,30 100,30 140,105 C150,120 200,123 320,123" fill="#fbe5e3" fill-opacity="0.7" stroke="#b3261e" stroke-width="2"/>
+  <path d="M25,123 C120,123 150,122 175,95 C205,40 260,35 320,118" fill="#eaf1fb" fill-opacity="0.7" stroke="#1f4e8c" stroke-width="2"/>
+  <text x="34" y="40" font-size="9" fill="#b3261e" font-weight="bold">75 % entstehen</text><text x="34" y="51" font-size="9" fill="#b3261e" font-weight="bold">vor Serienanlauf</text>
+  <text x="222" y="32" font-size="9" fill="#1f4e8c" font-weight="bold">80 % werden nach</text><text x="222" y="43" font-size="9" fill="#1f4e8c" font-weight="bold">Serienanlauf behoben</text>
+  <g font-size="8.6" text-anchor="middle"><text x="85" y="138">Produktentwicklung</text><text x="225" y="138">Produktion</text><text x="300" y="138">Nutzung</text></g>
+  <text x="170" y="158" font-size="8.6" text-anchor="middle" fill="#2e7d5b">„Fehler, die nicht gemacht werden, müssen nicht behoben werden!“</text>
+</svg>
+</div>
+<div>
+<ul>
+  <li>Fehlleistungen binden bis zu <b>⅓ der Entwicklungskapazität</b>.</li>
+  <li>Automobil: 30–80 % des Garantie- und Kulanzvolumens sind <b>konzeptbedingt</b>; ca. 40 % der Garantiekosten konzeptbedingt, 60 % aller Fehler sind <b>Wiederholfehler</b>.</li>
+  <li>Fortschritte werden oft durch steigende Komplexität und kürzere Entwicklungszyklen wieder aufgezehrt.</li>
+</ul>
+<div class="box red"><b>Merke:</b> Der <b>Hauptstellhebel für Produktqualität liegt im PEP</b> – trotzdem beginnt die Fehlerbehebung oft erst kurz vor Produktionsstart. <b>Prävention</b> heißt: ① Fehler vermeiden ② Fehler früh erkennen und abstellen.</div>
+</div>
+</div>
+
+<h3>5.2 Qualitätsplanung</h3>
+<div class="box" id="g-qualitaetsplanung"><b>Definition Qualitätsplanung:</b> alle technischen und organisatorischen Maßnahmen, die Schaffung und Erhalt eines vorher definierten Qualitätsstandards eines Produkts oder einer Dienstleistung <b>vorbereiten, begleiten und prüfen</b>. Im Vordergrund stehen immer die Kundenbedürfnisse.</div>
+<div class="steps" style="font-size:8.6pt">
+  <div class="step"><span class="nr">1</span><b>Kundenbedürfnisse</b><br><small>wichtige Merkmale festlegen und gewichten (Ziele, Ressourcen, Gesetze beachten)</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">2</span><b>interne Anforderungen</b><br><small>ohne Informationsverlust in die Entwicklung übersetzen</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">3</span><b>Beschaffung</b><br><small>Anforderungen an Beschaffungsprozesse</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">4</span><b>Produktion</b><br><small>Produktionsprozesse bezüglich Qualität</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">5</span><b>weitere Einflüsse</b><br><small>Qualifikation, Betriebsmittel …</small></div>
+</div>
+<p>Qualitätsplanung ist ein <b>Querschnitt durch die gesamte Unternehmensführung</b> → Zusammenwirken von Vertrieb, Service, Produktion, Arbeitsvorbereitung, Entwicklung und Lieferantenmanagement.</p>
+<p class="src">Quelle: Folien K05, S. 4–10; Skript Kap. 5.1–5.2, S. 87–88</p>
+
+<h3>5.3 Visualisierung der QM-Aufgaben im PEP: V-Modell und APQP</h3>
+<div class="twocol">
+<div class="fig" style="margin-top:0; flex:0 0 340px">
+<svg width="340" height="200" viewBox="0 0 340 200" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="k5a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2e7d5b"/></marker></defs>
+  <g font-size="8.6" text-anchor="middle">
+  <rect x="6" y="22" width="78" height="24" rx="3" fill="#eaf1fb" stroke="#1f4e8c"/><text x="45" y="38">Produkt spezif.</text>
+  <rect x="38" y="62" width="78" height="24" rx="3" fill="#eaf1fb" stroke="#1f4e8c"/><text x="77" y="78">System spezif.</text>
+  <rect x="70" y="102" width="88" height="24" rx="3" fill="#eaf1fb" stroke="#1f4e8c"/><text x="114" y="118">Komponente spezif.</text>
+  <rect x="112" y="142" width="116" height="24" rx="3" fill="#e2e2e2" stroke="#555"/><text x="170" y="158">Software / Teil</text>
+  <rect x="182" y="102" width="88" height="24" rx="3" fill="#e3f1ea" stroke="#2e7d5b"/><text x="226" y="118">Komponente realis.</text>
+  <rect x="224" y="62" width="78" height="24" rx="3" fill="#e3f1ea" stroke="#2e7d5b"/><text x="263" y="78">System realis.</text>
+  <rect x="256" y="22" width="78" height="24" rx="3" fill="#e3f1ea" stroke="#2e7d5b"/><text x="295" y="38">Produkt realis.</text>
+  </g>
+  <g stroke="#2e7d5b" stroke-width="1.2" stroke-dasharray="4 3"><line x1="84" y1="34" x2="252" y2="34" marker-end="url(#k5a)"/><line x1="116" y1="74" x2="220" y2="74" marker-end="url(#k5a)"/><line x1="158" y1="114" x2="178" y2="114" marker-end="url(#k5a)"/></g>
+  <text x="170" y="16" font-size="8.6" text-anchor="middle" fill="#2e7d5b">① validieren / ② verifizieren</text>
+  <text x="170" y="56" font-size="8.6" text-anchor="middle" fill="#b3261e">③ Risikomanagement (FMEA)</text>
+  <text x="170" y="185" font-size="8.6" text-anchor="middle" fill="#e08a1e">④ Lieferantenbefähigung und -controlling</text>
+  <text x="300" y="12" font-size="8.6" text-anchor="middle" fill="#1f4e8c">⑤ Feldbeobachtung</text>
+  <text x="20" y="198" font-size="8" fill="#555">Spezifikation ↘</text><text x="270" y="198" font-size="8" fill="#555">↗ Realisierung</text>
+</svg>
+</div>
+<div>
+<div class="box" id="g-v-modell" style="margin-top:0"><b>V-Modell:</b> ursprünglich aus der Softwareentwicklung; links wird vom Produkt bis zum Teil spezifiziert, rechts wieder bis zum Produkt realisiert und gegen die Spezifikation geprüft. Es gibt nicht <i>das eine</i> V-Modell – es wird je Projekt spezifisch erstellt.</div>
+<p><b>QM-Aufgaben im V-Modell:</b> ① Spezifikation validieren ② Realisierung verifizieren ③ Risikomanagement (FMEA) ④ Lieferantenbefähigung ⑤ Feldbeobachtung (Rückmeldung aus dem Markt als Input für das Folgeprodukt).</p>
+</div>
+</div>
+<div class="box" id="g-apqp"><b>Definition APQP (Advanced Product Quality Planning):</b> strukturierter Entwicklungsprozess, der standardisierte Maßnahmen und Methoden der Qualitätsplanung vereint. In den 1980ern von GM, Ford und Chrysler entwickelt (Teil der QS-9000), heute auch in anderen Branchen (Luftfahrt: DIN 9145). Fünf Phasen mit Review am Ende jeder Phase.</div>
+<div class="fig">
+<svg width="680" height="168" viewBox="0 0 680 168" xmlns="http://www.w3.org/2000/svg">
+  <g font-size="8.6" text-anchor="middle" fill="#555"><text x="60" y="12">Konzept-</text><text x="60" y="22">initiierung</text><text x="200" y="12">Programm-</text><text x="200" y="22">freigabe</text><text x="340" y="17">Prototyp</text><text x="470" y="17">Pilot</text><text x="610" y="12">Produktions-</text><text x="610" y="22">start</text></g>
+  <g stroke="#bbb" stroke-dasharray="3 3"><line x1="60" y1="26" x2="60" y2="150"/><line x1="200" y1="26" x2="200" y2="150"/><line x1="340" y1="26" x2="340" y2="150"/><line x1="470" y1="26" x2="470" y2="150"/><line x1="610" y1="26" x2="610" y2="150"/></g>
+  <g font-size="9" fill="#fff" font-weight="bold">
+  <path d="M20,32 L190,32 Q205,32 205,44 Q205,56 190,56 L20,56 Z" fill="#1f4e8c"/><text x="30" y="48">1 Planung der Qualitätsanforderungen</text>
+  <path d="M150,58 L380,58 Q395,58 395,70 Q395,82 380,82 L150,82 Z" fill="#2e7d5b"/><text x="160" y="74">2 Produktentwicklung</text>
+  <path d="M290,84 L520,84 Q535,84 535,96 Q535,108 520,108 L290,108 Z" fill="#e08a1e"/><text x="300" y="100">3 Prozessentwicklung</text>
+  <path d="M420,110 L640,110 Q655,110 655,122 Q655,134 640,134 L420,134 Z" fill="#b3261e"/><text x="430" y="126">4 Produkt- und Prozessvalidierung</text>
+  </g>
+  <rect x="20" y="138" width="650" height="18" fill="#9a9a9a"/><text x="345" y="151" font-size="9" fill="#fff" text-anchor="middle" font-weight="bold">5 Rückmeldung, Beurteilung und Korrekturmaßnahmen (Serie)</text>
+</svg>
+<div class="caption"><b>APQP:</b> fünf überlappende Phasen zwischen Konzept und Produktionsstart</div>
+</div>
+<table class="left" style="font-size:8.8pt">
+  <thead><tr><th style="width:25%">Phase</th><th>Inhalt</th><th style="width:30%">typische Ergebnisse</th></tr></thead>
+  <tbody>
+    <tr><td class="k">1 Qualitätsanforderung und -planung</td><td>Kundenbedürfnisse verstanden? Projektrahmen festlegen</td><td>Pflichtenheft, Zuverlässigkeits- und Qualitätsziele</td></tr>
+    <tr><td class="k">2 Produktentwicklung</td><td>Design der Bauteile, Planung von Fertigung und Montage</td><td>Design-FMEA, Prototyp, Control Plan</td></tr>
+    <tr><td class="k">3 Prozessentwicklung</td><td>effektive Produktionssysteme, geeignete Maschinen/Anlagen</td><td>Prozessablaufpläne, Prozess-FMEA</td></tr>
+    <tr><td class="k">4 Produkt- und Prozessvalidierung</td><td>liefert der Prozess Produkte, die den Kundenansprüchen entsprechen?</td><td>Probelauf, Messsystemanalyse, Bemusterung nach PPAP</td></tr>
+    <tr><td class="k">5 Rückmeldung und Korrektur</td><td>langfristig Kundenanforderungen erfüllen, Streuung reduzieren</td><td>minimierte Streuung (SPC)</td></tr>
+  </tbody>
+</table>
+<p class="note">Kritik: APQP ist eine Sammlung von 38 Methoden – ein „<b>Methodenkoffer</b>“ ohne durchgängige Methodenkette. Jede Methode wirkt für sich; Auswahl und Abfolge müssen projektspezifisch geplant werden (z. B. im QM-Plan). Ergänzend: VDA-Band <b>Reifegradabsicherung</b> (Zusammenarbeit in der Lieferkette für Anlauf-, Anliefer- und Feldqualität).</p>
+<p class="src">Quelle: Folien K05, S. 13–26; Skript Kap. 5.3, S. 89–92</p>
+
+<h3>5.4 Q-Werkzeuge und -Methoden im PEP</h3>
+<h4>QFD – Quality Function Deployment</h4>
+<div class="box" id="g-qfd"><b>Definition QFD:</b> umfassende Planungs- und Kommunikationsmethode, die <b>Wünsche und Anforderungen der Kunden in technische Merkmale</b> des Produkts übersetzt (Werkzeug: House of Quality). Ziel: Das Produkt soll die Kundenerwartungen möglichst „<b>treffsicher</b>“ erfüllen und zugleich wirtschaftlich herstellbar sein. Entwickelt von Yoji Akao, erstmals 1972 bei Mitsubishi (Kobe-Werft), dann Toyota.</div>
+<div class="twocol">
+<div class="fig" style="margin-top:0; flex:0 0 300px">
+<svg width="300" height="170" viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg">
+  <line x1="30" y1="140" x2="290" y2="140" stroke="#333"/><line x1="30" y1="140" x2="30" y2="10" stroke="#333"/>
+  <line x1="150" y1="140" x2="150" y2="15" stroke="#999" stroke-dasharray="3 3"/><text x="150" y="153" font-size="8.6" text-anchor="middle">Forderung erfüllt (100 %)</text>
+  <path d="M40,138 C90,135 130,110 150,75 C175,62 230,58 285,55" fill="none" stroke="#1f4e8c" stroke-width="2.4"/>
+  <text x="200" y="48" font-size="9" fill="#2e7d5b">Übererfüllung kärglich belohnt</text>
+  <text x="38" y="100" font-size="9" fill="#b3261e">Untererfüllung</text><text x="38" y="111" font-size="9" fill="#b3261e">hart bestraft</text>
+  <text x="14" y="75" font-size="8.6" text-anchor="middle" transform="rotate(-90 14 75)">Wert für Kunden</text>
+  <text x="285" y="166" font-size="8.6" text-anchor="end">Festigkeit</text>
+</svg>
+<div class="caption">Wertefunktion „Festigkeit“ einer Wäscheleine</div>
+</div>
+<div>
+<ul>
+  <li>Erfüllt werden müssen die Wünsche, <b>für die der Kunde zahlt</b>.</li>
+  <li>Übererfüllung empfindet er nur positiv, wenn sie ihm <b>zusätzlichen Nutzen</b> bringt – sonst zahlt er nicht dafür (Wäscheleine braucht keine Bergseil-Festigkeit).</li>
+  <li><b>Perceived Quality</b> (wahrgenommene Qualität) entsteht subjektiv über die <b>fünf Sinne</b> (sehen, tasten, hören, riechen, schmecken), z. B. Türgriff: Optik, Haptik, Geräusch.</li>
+  <li><b>Protective Quality</b> (schützende Qualität) = fehlerfreie Verarbeitung + hohe Zuverlässigkeit + lange Lebensdauer. Kundenzufriedenheit korreliert nur noch <b>schwach</b> mit Fehlerfreiheit.</li>
+</ul>
+</div>
+</div>
+<div class="twocol">
+<div class="fig" style="margin-top:0; flex:0 0 300px">
+<svg width="300" height="220" viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="90,60 165,10 240,60" fill="#fdf1e0" stroke="#e08a1e" stroke-width="1.4"/>
+  <text x="165" y="44" font-size="8.6" text-anchor="middle">Korrelation der WIEs</text>
+  <rect x="90" y="60" width="150" height="40" fill="#e3f1ea" stroke="#2e7d5b" stroke-width="1.4"/><text x="165" y="78" font-size="9" text-anchor="middle" font-weight="bold">WIE?</text><text x="165" y="91" font-size="8.4" text-anchor="middle">technische Merkmale</text>
+  <rect x="10" y="100" width="80" height="80" fill="#eaf1fb" stroke="#1f4e8c" stroke-width="1.4"/><text x="50" y="132" font-size="9" text-anchor="middle" font-weight="bold">WAS?</text><text x="50" y="145" font-size="8.4" text-anchor="middle">Kunden-</text><text x="50" y="156" font-size="8.4" text-anchor="middle">anforderungen</text>
+  <rect x="90" y="100" width="150" height="80" fill="#fff" stroke="#555" stroke-width="1.4"/>
+  <g stroke="#ddd"><line x1="90" y1="120" x2="240" y2="120"/><line x1="90" y1="140" x2="240" y2="140"/><line x1="90" y1="160" x2="240" y2="160"/><line x1="120" y1="100" x2="120" y2="180"/><line x1="150" y1="100" x2="150" y2="180"/><line x1="180" y1="100" x2="180" y2="180"/><line x1="210" y1="100" x2="210" y2="180"/></g>
+  <g font-size="10" text-anchor="middle" fill="#1f4e8c"><text x="105" y="115">●</text><text x="165" y="135">○</text><text x="225" y="155">●</text><text x="135" y="175">△</text><text x="195" y="115">○</text></g>
+  <text x="165" y="196" font-size="8.4" text-anchor="middle">Beziehungsmatrix WAS ↔ WIE</text>
+  <rect x="240" y="100" width="55" height="80" fill="#fbe5e3" stroke="#b3261e" stroke-width="1.4"/><text x="267" y="132" font-size="9" text-anchor="middle" font-weight="bold">WARUM?</text><text x="267" y="145" font-size="8" text-anchor="middle">Wettbewerb</text><text x="267" y="156" font-size="8" text-anchor="middle">(Kundensicht)</text>
+  <rect x="90" y="200" width="150" height="18" fill="#e2e2e2" stroke="#555" stroke-width="1.4"/><text x="165" y="213" font-size="8.6" text-anchor="middle"><tspan font-weight="bold">WIE VIEL?</tspan> Zielwerte</text>
+</svg>
+<div class="caption"><b>House of Quality (HoQ)</b></div>
+</div>
+<div>
+<p><b>Grundprinzip:</b> Trennung von <b>WAS</b> gefordert wird (Kunde) und <b>WIE</b> es erfüllt wird (Technik).</p>
+<ol style="margin:3pt 0 5pt 0; padding-left:16pt">
+  <li><b>WAS:</b> Kundenanforderungen ermitteln, kategorisieren, gewichten</li>
+  <li><b>WIE:</b> Qualitätsmerkmale, technische Spezifikation ableiten</li>
+  <li><b>WIE VIEL:</b> Zielwerte, Optimierungsrichtung, Schwierigkeitsgrad</li>
+  <li><b>Korrelationen:</b> WAS↔WIE (Matrix) und WIE↔WIE (Dach, Zielkonflikte)</li>
+  <li><b>WARUM:</b> Vergleich mit Wettbewerb aus Kunden- und Technik-Sicht</li>
+</ol>
+<p><b>Auswertung:</b> leere Zeile = Kundenwunsch nicht erfüllt; leere Spalte = Merkmal ohne Kundenbezug (unnötig? banale Grundforderung? neuer Begeisterungsfaktor?).</p>
+<p><b>Kaskade:</b> Phase I Produktplanung → II Komponentenplanung → III Prozessplanung → IV Produktionsplanung (bis zur Arbeitsanweisung).</p>
+</div>
+</div>
+<table class="left" style="font-size:8.8pt">
+  <thead><tr><th style="width:50%">Vorteile QFD</th><th>Schwierigkeiten QFD</th></tr></thead>
+  <tbody><tr><td>Zielkonflikte früh erkannt → besserer Ressourceneinsatz, kürzere Entwicklungszeit, geringere Kosten · optimale Abdeckung der Kundenanforderungen · alle Bereiche integriert · Entscheidungen dokumentiert und nachvollziehbar</td><td>braucht Machtpromotor gegen Abteilungsinteressen · Aufwand oft unterschätzt (Abbruch) · Tabelle wird zu groß · fehlende Kundeninformation · ungeeignet für völlig neue oder sehr komplexe Produkte (z. B. ganzes Auto)</td></tr></tbody>
+</table>
+
+<h4>Lessons Learned <span class="tag">wichtig (!)</span></h4>
+<div class="twocol">
+<div class="box" id="g-lessons-learned" style="margin-top:0"><b>Definition Lessons Learned:</b> <b>Lesson</b> = Erkenntnis aus (positiven oder negativen) Erfahrungen. <b>Learned</b> heißt nicht nur „gewusst“, sondern <b>nachhaltig umgesetzt</b> – erst dann ist sie gelernt. Ziel: Erfahrungen aus dem <b>Vorgängerprodukt wirksam in das Nachfolgeprodukt einsteuern</b> (VDA-Band „Lessons Learned“).</div>
+<div>
+<div class="cards" style="font-size:8.8pt; margin-top:0">
+  <div class="card" style="border-color:#e08a1e"><div class="hd" style="background:#e08a1e">implizites Wissen</div><div class="bd"><p>Erfahrungswissen in Köpfen, verborgen, nicht dokumentiert, schwer weiterzugeben</p></div></div>
+  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">explizites Wissen</div><div class="bd"><p>eindeutig dokumentiert – das transportieren Lessons Learned</p></div></div>
+</div>
+<div class="box red" style="margin-top:2pt"><b>Wichtig:</b> Jede Anforderung braucht einen <b>Paten</b>, der für sie kämpft. Anforderungsersteller und -nehmer dürfen <b>nicht dieselbe Person/Rolle</b> sein.</div>
+</div>
+</div>
+<div class="cards" style="font-size:8.6pt">
+  <div class="card" style="border-color:#b3261e"><div class="hd" style="background:#b3261e">Problem</div><div class="bd"><p>Oberklasse-Fahrzeug: Brillenfach links neben dem Lenkrad bricht immer wieder; Verstärken hilft nicht.</p></div></div>
+  <div class="card" style="border-color:#e08a1e"><div class="hd" style="background:#e08a1e">Ursache (NTF-Prozess)</div><div class="bd"><p>Erstkunden einer anderen Marke verwechseln das Fach mit dem Lösehebel der Handbremse – diese war gerade auf elektrisch umgestellt worden.</p></div></div>
+  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">Maßnahme und Lesson</div><div class="bd"><p>Flyer im Fach, Hinweis bei Übergabe → keine Schäden mehr. Folgemodelle: Brillenfach an anderer Stelle.</p></div></div>
+</div>
+
+<h4>Lastenheft und Pflichtenheft</h4>
+<table class="left" style="font-size:9pt">
+  <thead><tr><th style="width:14%"></th><th>Lastenheft</th><th>Pflichtenheft</th></tr></thead>
+  <tbody>
+    <tr><td class="k">Wer?</td><td>vom <b>Auftraggeber</b> festgelegt (DIN 69901-5)</td><td>vom <b>Auftragnehmer</b> erarbeitet</td></tr>
+    <tr><td class="k">Frage</td><td style="color:#b3261e"><b>WAS</b> und <b>WOFÜR</b>?</td><td style="color:#1f4e8c"><b>WIE</b> und <b>WOMIT</b>?</td></tr>
+    <tr><td class="k">Inhalt</td><td>Gesamtheit der Forderungen an Lieferungen und Leistungen: Kundenanforderungen, Leistungsdaten, Normen, Einsatzbedingungen, strategischer Fit</td><td>Umsetzung in Entwicklungs- und Produktionsparameter: Funktionen, Aufbau, Material, Abmessungen, Prüfvorschriften, Zukaufteile, Termine, Rentabilität</td></tr>
+    <tr><td class="k">Umfang</td><td>kleiner</td><td>„enthält“ das Lastenheft → meist <b>deutlich umfangreicher</b></td></tr>
+  </tbody>
+</table>
+
+<h4>DfSS – Design for Six Sigma <span class="tag">nicht klausurrelevant</span></h4>
+<p class="note">Strukturierte Vorgehensweise, um Six-Sigma-Prinzipien schon in der Entwicklung anzuwenden (<b>Fehlerprävention</b> statt Fehlerbehebung per DMAIC): mehr Aufwand früh, geringerer Gesamtaufwand. Phasenmodell DIDOV (Define, Identify, Design, Optimize, Verify, VDA-Band 4), nutzt QFD, FMEA, DoE, Design Reviews.</p>
+
+<h4>FMEA – Fehlermöglichkeits- und Einflussanalyse</h4>
+<div class="box" id="g-fmea"><b>Definition FMEA:</b> gebräuchlichste Form der <b>präventiven Risikoanalyse</b> im technischen Bereich, um Fehler gar nicht erst zu machen. Ein moderiertes Team (5–7 Experten) analysiert Fehler, Ursachen und Folgen und bewertet sie. Geschichte: 1949 US-Militär (MIL-P-1629) → 1963 NASA Apollo → 1977 Ford → VDA-Band 4 → heute <b>AIAG &amp; VDA FMEA-Handbuch (2019)</b>.</div>
+<div class="cards" style="font-size:8.8pt">
+  <div class="card" style="border-color:#1f4e8c"><div class="hd" style="background:#1f4e8c">System-FMEA</div><div class="bd"><p>Zusammenspiel der Komponenten im System (z. B. Bremssystem); Basis: Produktkonzept; 3–12 Tage</p></div></div>
+  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">Konstruktions-/Design-FMEA</div><div class="bd"><p>Fehler einzelner Bauteile (Funktion, Material, Geometrie); Basis: Zeichnungen; 3–8 Tage</p></div></div>
+  <div class="card" style="border-color:#e08a1e"><div class="hd" style="background:#e08a1e">Prozess-FMEA</div><div class="bd"><p>Fertigungs-, Montage-, Dienstleistungsprozesse; Basis: Arbeitspläne; 0,25–0,5 Tage je Schritt</p></div></div>
+</div>
+<p><b>Ziele:</b> Funktionssicherheit und Zuverlässigkeit steigern · Garantie- und Kulanzkosten senken · Entlastungsnachweis bei Produkthaftung · kürzere Entwicklungszeiten · störungsarme Anläufe · Wissensbasis aufbauen. <b>Anlässe:</b> Neuentwicklung, Produkt-/Prozessänderung, eingeschränkte Prüfbarkeit, Sicherheitsprobleme, hoher Ausschuss.</p>
+<div class="steps" style="font-size:8.6pt">
+  <div class="step"><span class="nr">1</span><b>Betrachtungs&shy;umfang</b><br><small>Projekt, Analysegrenzen</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">2</span><b>Struktur&shy;analyse</b><br><small>Systemstruktur als Baum</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">3</span><b>Funktions&shy;analyse</b><br><small>Funktionen, Anforderungen</small></div><div class="sarr">→</div>
+  <div class="step" style="background:#fbe5e3; border-color:#b3261e"><span class="nr" style="background:#b3261e">4</span><b>Fehler&shy;analyse</b><br><small>Folge – Fehler – Ursache</small></div><div class="sarr">→</div>
+  <div class="step" style="background:#fbe5e3; border-color:#b3261e"><span class="nr" style="background:#b3261e">5</span><b>Risiko&shy;analyse</b><br><small>B, A, E bewerten</small></div><div class="sarr">→</div>
+  <div class="step" style="background:#fbe5e3; border-color:#b3261e"><span class="nr" style="background:#b3261e">6</span><b>Optimie&shy;rung</b><br><small>Maßnahmen, Wirksamkeit</small></div>
+</div>
+<p class="note">Schritte 1–3 = Systemanalyse, Schritte 4–6 = Fehleranalyse und Risikominderung.</p>
+<div class="twocol">
+<div>
+<p class="formula"><b>RPZ = B · A · E</b> &nbsp;(Bedeutung · Auftreten · Entdeckung, je 1–10)</p>
+<table class="left" style="font-size:8.6pt">
+  <thead><tr><th style="width:22%"></th><th>1 = gut</th><th>10 = schlecht</th></tr></thead>
+  <tbody>
+    <tr><td class="k">B Bedeutung</td><td>Kunde bemerkt nichts</td><td>Liegenbleiben, Sicherheit/Gesetz betroffen</td></tr>
+    <tr><td class="k">A Auftreten</td><td>unwahrscheinlich (~1 ppm)</td><td>sehr häufig (≥ 100 000 ppm)</td></tr>
+    <tr><td class="k">E Entdeckung</td><td>sicher entdeckt (99,99 %)</td><td>nicht prüfbar (&lt; 90 %)</td></tr>
+  </tbody>
+</table>
+</div>
+<div class="fig" style="margin-top:0">
+<svg width="300" height="120" viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="30" width="60" height="30" fill="#2e7d5b"/><rect x="70" y="30" width="90" height="30" fill="#e08a1e"/><rect x="160" y="30" width="130" height="30" fill="#b3261e"/>
+  <g font-size="9" fill="#fff" font-weight="bold" text-anchor="middle"><text x="40" y="49">&lt; 40</text><text x="115" y="49">40 … 125</text><text x="225" y="49">&gt; 125</text></g>
+  <g font-size="8.6" text-anchor="middle"><text x="40" y="76">beherrscht</text><text x="115" y="76">sachkundig</text><text x="115" y="87">abwägen</text><text x="225" y="76">Abstellmaßnahmen</text><text x="225" y="87">zwingend</text></g>
+  <text x="10" y="22" font-size="8.6">RPZ 1</text><text x="290" y="22" font-size="8.6" text-anchor="end">1000</text>
+  <text x="150" y="112" font-size="8.6" text-anchor="middle" fill="#555">Maßnahmen möglichst präventiv: Material, Konstruktion, Redundanz</text>
+</svg>
+</div>
+</div>
+<ul>
+  <li><b>B senken</b> nur durch Konstruktionsänderung; <b>A senken</b> durch Konstruktions-/Prozessverbesserung; <b>E senken</b> durch Prüfplanung, Prüftechnik, Prüfmittel.</li>
+  <li><b>Neu (AIAG &amp; VDA 2019):</b> statt RPZ die <b>Aufgabenpriorität AP</b> (High/Medium/Low). Sie priorisiert nicht das Risiko, sondern die <b>Notwendigkeit von Maßnahmen</b> und nimmt die Entscheidungsebene in die Verantwortung: High = Maßnahme <i>muss</i> getroffen oder begründet werden, Medium = <i>sollte</i>, Low = <i>kann</i>.</li>
+</ul>
+
+<h4>DoE – Design of Experiments (statistische Versuchsplanung) <span class="tag">Einordnung wichtig (!)</span></h4>
+<div class="box" id="g-doe"><b>Definition DoE:</b> systematische Vorgehensweise bei Versuchen, um eine <b>hohe Anzahl möglicher Versuchskonstellationen auf ein praktikables Maß zu reduzieren</b> – und trotzdem Einzel- <i>und</i> Wechselwirkungen der Einflussfaktoren statistisch abgesichert zu erkennen. Ziel: eine <b>robuste Produktkonstellation</b>, die auch bei schwankenden Umwelteinflüssen stabil funktioniert (Taguchi).</div>
+<div class="twocol">
+<div class="fig" style="margin-top:0; flex:0 0 330px">
+<svg width="330" height="150" viewBox="0 0 330 150" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="k5b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+  <rect x="120" y="4" width="100" height="20" rx="4" fill="#4a72c4"/><text x="170" y="18" font-size="9" fill="#fff" text-anchor="middle">Umwelteinflüsse</text>
+  <rect x="4" y="40" width="96" height="24" rx="4" fill="#b3261e"/><text x="52" y="56" font-size="9" fill="#fff" text-anchor="middle">Produktkonzept 1</text>
+  <rect x="125" y="40" width="80" height="24" rx="4" fill="#b3261e"/><text x="165" y="51" font-size="8.4" fill="#fff" text-anchor="middle">Produkt im</text><text x="165" y="61" font-size="8.4" fill="#fff" text-anchor="middle">Einsatz</text>
+  <rect x="235" y="40" width="90" height="24" rx="4" fill="#b3261e"/><text x="280" y="51" font-size="8.4" fill="#fff" text-anchor="middle">labile</text><text x="280" y="61" font-size="8.4" fill="#fff" text-anchor="middle">Konstruktion</text>
+  <rect x="4" y="110" width="96" height="24" rx="4" fill="#2e7d5b"/><text x="52" y="126" font-size="9" fill="#fff" text-anchor="middle">Produktkonzept 2</text>
+  <rect x="125" y="110" width="80" height="24" rx="4" fill="#2e7d5b"/><text x="165" y="121" font-size="8.4" fill="#fff" text-anchor="middle">Produkt im</text><text x="165" y="131" font-size="8.4" fill="#fff" text-anchor="middle">Einsatz</text>
+  <rect x="235" y="110" width="90" height="24" rx="4" fill="#2e7d5b"/><text x="280" y="121" font-size="8.4" fill="#fff" text-anchor="middle">stabile</text><text x="280" y="131" font-size="8.4" fill="#fff" text-anchor="middle">Konstruktion</text>
+  <g stroke="#333" stroke-width="1.4"><line x1="100" y1="52" x2="121" y2="52" marker-end="url(#k5b)"/><line x1="205" y1="52" x2="231" y2="52" marker-end="url(#k5b)"/><line x1="100" y1="122" x2="121" y2="122" marker-end="url(#k5b)"/><line x1="205" y1="122" x2="231" y2="122" marker-end="url(#k5b)"/><line x1="160" y1="24" x2="163" y2="37" marker-end="url(#k5b)"/><line x1="175" y1="24" x2="168" y2="107" marker-end="url(#k5b)"/></g>
+  <path d="M250,36 Q262,24 270,36 Q280,6 290,36 Q300,26 310,36" fill="none" stroke="#b3261e" stroke-width="1.4"/>
+  <path d="M255,106 Q280,80 305,106" fill="none" stroke="#2e7d5b" stroke-width="1.4"/>
+  <text x="280" y="96" font-size="7.6" text-anchor="middle" fill="#2e7d5b">schmal</text>
+</svg>
+<div class="caption">Ziel im DoE: robuste Konstruktion trotz Rauschfaktoren</div>
+</div>
+<div>
+<p><b>Beispiel Toaster:</b> 7 Konzeptfaktoren (Gehäuse, Heizdraht, Kabel, Auswurf, Druckhebel, Netzteil, Zeitsteuerung) + 3 Rauschfaktoren (Temperatur, Feuchte, Untergrund), je 2 Ausprägungen:</p>
+<p class="formula">2<sup>10</sup> = <b>1024</b> Kombinationen → mit DoE: 8 Produktkonzepte × 4 Rauschkonzepte = <b>32 Versuche</b></p>
+<p>„Ein Faktor nach dem anderen“ oder <i>trial and error</i> finden das Optimum nur zufällig und übersehen Wechselwirkungen. DoE liefert eine Modellgleichung, mit der sich auch nicht getestete optimale Einstellungen bestimmen lassen.</p>
+</div>
+</div>
+
+<h4>Zuverlässigkeits- und Sicherheitsplanung <span class="tag">nicht klausurrelevant</span></h4>
+<p class="note">Zuverlässigkeit, Sicherheit und Verfügbarkeit beschreiben das Verhalten im Betrieb (Inbetriebnahme bis Stilllegung). Ratsam, wenn Ausfälle teuer oder gefährlich wären. Kenngrößen u. a. Ausfallrate λ, MTTF, <b>MTBF</b> (mean time between failures), Verfügbarkeit A, MTTR. Ziele werden aus akzeptierbaren Risiken und Lebenszykluskosten abgeleitet (VDA-Band 3).</p>
+
+<h4>Design Review</h4>
+<div class="box" id="g-design-review"><b>Definition Design Review:</b> <b>geplante, dokumentierte, unabhängige Bewertung</b> einer bestehenden Konstruktion oder eines Konstruktionsentwurfs, um Vertrauen zu schaffen, dass die Anforderungen ermittelt wurden und wirksam erfüllt werden können. Kurz: Die Entwicklungsarbeit wird bewertet – „<b>Stimmt die Richtung?</b>“</div>
+<div class="twocol">
+<div>
+<p><b>Ziele:</b> Fähigkeit der Konstruktion beurteilen · tatsächliche und potenzielle Mängel ermitteln · Verbesserungen vorschlagen.</p>
+<p>Ein Design Review ist <b>keine Infragestellung der Kompetenz</b> der Entwickler, sondern Hilfe durch ein kompetentes Team. Geplant vom QM-Bereich, z. B. als Meilenstein. Ablauf: Projektleiter ernennen → Team bilden → Plan → Vorbereitung → Durchführung → Nachbereitung (Maßnahmenkontrolle, Status, Dokumentation); unterstützend QFD, FMEA, FTA, DoE.</p>
+</div>
+<div class="fig" style="margin-top:0">
+<svg width="320" height="110" viewBox="0 0 320 110" xmlns="http://www.w3.org/2000/svg">
+  <line x1="10" y1="50" x2="312" y2="50" stroke="#1f4e8c" stroke-width="2"/>
+  <g font-size="8.2" text-anchor="middle">
+  <text x="35" y="66">Definition</text><text x="85" y="66">Entscheidung</text><text x="140" y="66">Qualifikation</text><text x="195" y="66">Vorserie</text><text x="245" y="66">Serie</text><text x="292" y="66">Nutzung</text>
+  </g>
+  <g fill="#b3261e"><polygon points="60,44 66,50 60,56 54,50"/><polygon points="112,44 118,50 112,56 106,50"/><polygon points="168,44 174,50 168,56 162,50"/><polygon points="220,44 226,50 220,56 214,50"/></g>
+  <g font-size="8.4" font-weight="bold" fill="#1f4e8c" text-anchor="middle"><text x="60" y="34">PDR</text><text x="112" y="24">SDR</text><text x="112" y="34">CDR</text><text x="168" y="34">MDR</text><text x="220" y="34">FDR</text></g>
+  <text x="160" y="88" font-size="8" text-anchor="middle" fill="#555">PDR Preliminary · SDR System · CDR Critical</text>
+  <text x="160" y="99" font-size="8" text-anchor="middle" fill="#555">MDR Manufacturing · FDR Final Design Review</text>
+</svg>
+</div>
+</div>
+<p><b>Sinnvolle Zeitpunkte:</b> Festlegung der Spezifikation · Abschluss Vorentwicklung · Abschluss Konstruktion · Fertigstellung Prototyp · Ende der Nullserie.</p>
+
+<h4>Quality Gates und Meilensteine</h4>
+<div class="box" id="g-quality-gate"><b>Definition Quality Gate:</b> Meilenstein, an dem die <b>Projektreife umfassend gemessen</b> und anhand vorher definierter Erfüllungskriterien über die <b>Freigabe der nächsten Projektstufe</b> entschieden wird (ggf. mit dem Management). Bezeichnungen: Quality Gates (Mercedes-Benz), Gateways (BMW), Q-Checks (Audi), Readiness Reviews (GM).</div>
+<ul>
+  <li>Gründe: Projekte oft weniger erfolgreich als erwartet, Probleme werden zu spät erkannt; unklare Anforderungen, Ressourcenengpässe, Lieferfähigkeit falsch eingeschätzt.</li>
+  <li>Wirken am stärksten <b>früh</b> und in wenig determinierten Prozessen (Entwicklungsprojekte). Nur die wesentlichen Entscheidungspunkte: Richtwert <b>3–4 Quality Gates</b>, sonst Bürokratie und oberflächliche Handhabung.</li>
+  <li>Praxis: monatliche Projektsteuerung + Projektwochen ca. 6 Wochen vor jedem Gate (Show-Stopper erkennen, 4-Augen-Prinzip).</li>
+</ul>
+
+<h4>PLP – Produktionslenkungsplan (Control Plan) <span class="tag">nicht klausurrelevant</span></h4>
+<p class="note">Plant und dokumentiert die Prüfparameter und -verfahren, die in der Serie Produktqualität und Prozessfähigkeit sichern, inkl. Reaktionsplänen bei Abweichungen; Basis für die spätere Prüfplanung.</p>
+
+<h4>PPF – Produktionsprozess- und Produktfreigabe <span class="tag">wichtig (!)</span></h4>
+<div class="box" id="g-ppf"><b>Definition PPF:</b> <b>Abschluss der Methodenkette</b> zur Qualifizierung: unabhängige Freigabeentscheidung nach dem <b>Vier-Augen-Prinzip</b> im Sinne des Kunden und der rechtlichen Anforderungen (VDA-Band 2). Produkt und Serienprozesse werden auf Basis der Ergebnisdokumente des PEP zertifiziert; besonders wichtig im Lieferantenmanagement.</div>
+<div class="cards" style="font-size:8.6pt">
+  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">① Produkt</div><div class="bd"><p>Serienprodukt entspricht den definierten Anforderungen</p></div></div>
+  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">② Prozess</div><div class="bd"><p>Fertigungslinien im Serienstatus, prozesssicher in definierter Taktzeit</p></div></div>
+  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">③ Subkomponenten</div><div class="bd"><p>alle Einzelteile, Komponenten, Systeme freigegeben</p></div></div>
+  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">④ Normen</div><div class="bd"><p>Konformität mit Normen und Gesetzen</p></div></div>
+  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">⑤ Nachweise</div><div class="bd"><p>Nachweisdokumentation liegt vor</p></div></div>
+</div>
+<p class="src">Quelle: Folien K05, S. 28–119 (Notizen S. 49–119); Skript Kap. 5.4, S. 93–123</p>
+
+<h3>5.5 Synchronisation parallel arbeitender Entwicklungsteams <span class="tag">wichtig (!)</span></h3>
+<div class="twocol">
+<div class="fig" style="margin-top:0; flex:0 0 340px">
+<svg width="340" height="185" viewBox="0 0 340 185" xmlns="http://www.w3.org/2000/svg">
+  <text x="4" y="14" font-size="9.5" font-weight="bold">traditionell (sequenziell)</text>
+  <g font-size="8.4">
+  <rect x="10" y="20" width="90" height="18" fill="#e2e2e2" stroke="#555"/><polygon points="10,38 100,20 100,38" fill="#888"/><text x="12" y="48">Org. A</text>
+  <rect x="100" y="52" width="90" height="18" fill="#e2e2e2" stroke="#555"/><polygon points="100,70 190,52 190,70" fill="#888"/><text x="102" y="80">Org. B</text>
+  <rect x="190" y="84" width="90" height="18" fill="#e2e2e2" stroke="#555"/><polygon points="190,102 280,84 280,102" fill="#888"/><text x="192" y="112">Org. C</text>
+  </g>
+  <text x="4" y="128" font-size="9.5" font-weight="bold" fill="#2e7d5b">Simultaneous Engineering</text>
+  <g font-size="8.4">
+  <rect x="10" y="134" width="90" height="14" fill="#e3f1ea" stroke="#2e7d5b"/><polygon points="10,148 100,134 100,148" fill="#2e7d5b"/>
+  <rect x="50" y="150" width="90" height="14" fill="#e3f1ea" stroke="#2e7d5b"/><polygon points="50,164 140,150 140,164" fill="#2e7d5b"/>
+  <rect x="100" y="166" width="90" height="14" fill="#e3f1ea" stroke="#2e7d5b"/><polygon points="100,180 190,166 190,180" fill="#2e7d5b"/>
+  </g>
+  <g stroke="#2e7d5b" stroke-width="1.2"><line x1="60" y1="140" x2="60" y2="152"/><line x1="80" y1="140" x2="80" y2="152"/><line x1="115" y1="156" x2="115" y2="168"/><line x1="130" y1="156" x2="130" y2="168"/></g>
+  <line x1="190" y1="174" x2="280" y2="174" stroke="#b3261e" stroke-width="1.5"/><text x="235" y="168" font-size="9" fill="#b3261e" text-anchor="middle" font-weight="bold">Zeitgewinn Δt</text>
+  <text x="300" y="30" font-size="8" fill="#555">▲ Wissen über</text><text x="300" y="40" font-size="8" fill="#555">das Konzept</text>
+</svg>
+<div class="caption">Interaktion in der Produktentwicklung</div>
+</div>
+<div>
+<div class="box" id="g-simultaneous-engineering" style="margin-top:0"><b>Simultaneous Engineering:</b> Entwicklungsschritte verschiedener Organisationen (z. B. Getriebehersteller, Gießerei, Formenbauer) laufen <b>überlappend</b> mit ständiger Kommunikation statt nacheinander → kürzere Entwicklungszeit.</div>
+<div class="box" id="g-esi"><b>Early Supplier Involvement (ESI):</b> frühzeitige Einbindung des künftigen Lieferanten in die Entwicklung: Fachwissen nutzen, Ressourcen bündeln, Zeit und Erprobungskosten sparen, Herstellprobleme vermeiden (z. B. Gussteilauslegung).</div>
+</div>
+</div>
+<table class="left" style="font-size:8.8pt">
+  <thead><tr><th style="width:50%">Vorteile (ESI / parallele Teams)</th><th>Nachteile</th></tr></thead>
+  <tbody><tr><td>kürzere Entwicklungszeit · Lieferant schon für Prototypen eingebunden · weniger Herstellrisiken durch sein Know-how · eigener Entwicklungsaufwand sinkt</td><td>höherer Abstimmungs- und Betreuungsaufwand · frühe Bindung: Serienpreis noch nicht kalkulierbar, Ausschreibung kaum möglich · Lieferant will Serienauftrag absichern · Fehlschläge teurer</td></tr></tbody>
+</table>
+
+<h4>Einordnung der Werkzeuge in den PEP <span class="tag">Klausuraufgabe!</span></h4>
+<div class="fig">
+<svg width="680" height="210" viewBox="0 0 680 210" xmlns="http://www.w3.org/2000/svg">
+  <g font-size="9" fill="#fff" font-weight="bold">
+  <rect x="10" y="8" width="170" height="20" rx="4" fill="#1f4e8c"/><text x="95" y="22" text-anchor="middle">1 Planung</text>
+  <rect x="140" y="32" width="200" height="20" rx="4" fill="#2e7d5b"/><text x="240" y="46" text-anchor="middle">2 Produktentwicklung</text>
+  <rect x="290" y="56" width="190" height="20" rx="4" fill="#e08a1e"/><text x="385" y="70" text-anchor="middle">3 Prozessentwicklung</text>
+  <rect x="430" y="80" width="200" height="20" rx="4" fill="#b3261e"/><text x="530" y="94" text-anchor="middle">4 Validierung / Freigabe</text>
+  <rect x="10" y="104" width="660" height="18" rx="4" fill="#9a9a9a"/><text x="340" y="117" text-anchor="middle">5 Rückmeldung, Beurteilung, Korrektur</text>
+  </g>
+  <g font-size="8.8">
+  <rect x="10" y="132" width="150" height="62" rx="5" fill="#eaf1fb" stroke="#1f4e8c"/><text x="18" y="146">• Lastenheft / Pflichtenheft</text><text x="18" y="158">• QFD mit House of Quality</text><text x="18" y="170">• Lessons Learned (Input)</text><text x="18" y="182">• DfSS: Define/Identify</text>
+  <rect x="168" y="132" width="160" height="62" rx="5" fill="#e3f1ea" stroke="#2e7d5b"/><text x="176" y="146">• System- und Design-FMEA</text><text x="176" y="158">• DoE (robustes Konzept)</text><text x="176" y="170">• Zuverlässigkeitsplanung</text><text x="176" y="182">• Design Reviews</text>
+  <rect x="336" y="132" width="150" height="62" rx="5" fill="#fdf1e0" stroke="#e08a1e"/><text x="344" y="146">• Prozess-FMEA</text><text x="344" y="158">• PLP / Control Plan</text><text x="344" y="170">• DoE (Prozessparameter)</text><text x="344" y="182">• ESI mit Lieferanten</text>
+  <rect x="494" y="132" width="176" height="62" rx="5" fill="#fbe5e3" stroke="#b3261e"/><text x="502" y="146">• Testen, Erprobung</text><text x="502" y="158">• PPF (Abschluss der Kette)</text><text x="502" y="170">• MSA, Bemusterung (PPAP)</text><text x="502" y="182">• Lessons Learned (Output)</text>
+  </g>
+  <rect x="10" y="198" width="660" height="10" fill="#fff"/><text x="340" y="206" font-size="8.6" text-anchor="middle" fill="#1f4e8c" font-weight="bold">phasenübergreifend: Quality Gates / Meilensteine an jedem Phasenübergang</text>
+</svg>
+<div class="caption">Zuordnung der PEP-Werkzeuge zu den APQP-Phasen (eigener Lösungsvorschlag zur Übung auf Folie 124)</div>
+</div>
+<p class="src">Quelle: Folien K05, S. 120–131 (Notizen S. 121, 125); Skript Kap. 5.5, S. 124–126</p>

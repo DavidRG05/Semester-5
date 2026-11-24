@@ -1,0 +1,390 @@
+<h2>4&nbsp; Q-Werkzeuge und -Methoden</h2>
+
+<h3>4.1 Einleitung und Übersicht</h3>
+<div class="box red"><b>Gemeinsames Ziel aller Q-Werkzeuge:</b> ein Endprodukt, das den Kunden zufriedenstellt, mit angemessenem Aufwand bereitstellen und die eigene Wirtschaftlichkeit sichern. Welche Werkzeuge sinnvoll sind, hängt von Markt, Stückzahl und Kundenanforderungen ab.</div>
+<p>Werkzeuge entfalten ihre Wirkung erst <b>im Zusammenspiel</b>: eine (Team-)Aufgabe, ein systematisches Vorgehen, aufeinander aufbauender Einsatz mehrerer Werkzeuge, Kreativität und Fachwissen der Beteiligten sowie das Beachten von Widerständen. Eine mögliche Ordnung ist die Zuordnung zum PDCA-Zyklus:</p>
+<div class="cards" style="font-size:8.8pt">
+  <div class="card" style="border-color:#1f4e8c"><div class="hd" style="background:#1f4e8c">Plan – Qualitätsplanung</div><div class="bd"><p>Qualität von Produkten und Prozessen planen (z. B. QFD, FMEA, DoE)</p></div></div>
+  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">Do – Realisierung</div><div class="bd"><p>Produkte realisieren oder den Prozess unterstützen (z. B. Poka Yoke, 5S)</p></div></div>
+  <div class="card" style="border-color:#e08a1e"><div class="hd" style="background:#e08a1e">Check – Auswertung</div><div class="bd"><p>Prozesse und Ergebnisse prüfen (z. B. Q7, SPC, Audit)</p></div></div>
+  <div class="card" style="border-color:#b3261e"><div class="hd" style="background:#b3261e">Act – Verbesserung</div><div class="bd"><p>Potenziale finden und umsetzen (z. B. 8D, Six Sigma, KVP)</p></div></div>
+</div>
+
+<h3>4.2 Motivation zum Einsatz von Q-Werkzeugen</h3>
+<div class="twocol">
+<div class="fig" style="margin-top:0; flex:0 0 340px">
+<svg width="340" height="170" viewBox="0 0 340 170" xmlns="http://www.w3.org/2000/svg">
+  <line x1="30" y1="130" x2="335" y2="130" stroke="#333" stroke-width="1.3"/><line x1="30" y1="130" x2="30" y2="10" stroke="#333" stroke-width="1.3"/>
+  <path d="M35,128 C60,20 110,20 150,110 C170,125 250,128 330,128" fill="#fbe5e3" fill-opacity="0.6" stroke="#b3261e" stroke-width="2.2"/>
+  <path d="M35,128 C120,128 170,126 200,100 C235,40 280,30 330,120" fill="#eaf1fb" fill-opacity="0.6" stroke="#1f4e8c" stroke-width="2.2"/>
+  <text x="62" y="32" font-size="9.5" fill="#b3261e" font-weight="bold">Entstehung von 75 %</text><text x="62" y="43" font-size="9.5" fill="#b3261e" font-weight="bold">der Fehler</text>
+  <text x="232" y="28" font-size="9.5" fill="#1f4e8c" font-weight="bold">Behebung von 80 %</text><text x="232" y="39" font-size="9.5" fill="#1f4e8c" font-weight="bold">der Fehler</text>
+  <g font-size="8.2" text-anchor="middle"><text x="55" y="142">Definition</text><text x="105" y="142">Entwicklung</text><text x="160" y="142">Arbeitsvorb.</text><text x="215" y="142">Fertigung</text><text x="265" y="142">Endprüfung</text><text x="312" y="142">Einsatz</text></g>
+  <path d="M32,150 L180,150" stroke="#b3261e" stroke-width="2"/><text x="106" y="163" font-size="8.6" text-anchor="middle" fill="#b3261e">Entwicklungs- und Planungsphase</text>
+</svg>
+</div>
+<div>
+<p>Rund <b>75 % der Fehler entstehen</b> in der Entwicklungs- und Planungsphase, aber rund <b>80 % werden erst</b> in Fertigung, Prüfung und Einsatz <b>behoben</b> – dort, wo es nach der Zehnerregel am teuersten ist.</p>
+<div class="box red"><b>Merke:</b> Je früher und je genauer Fehler gefunden werden, desto geringer die Fehlerbehebungskosten. Dazu braucht es objektiv messbare Größen, die ausgewertet und dokumentiert werden.</div>
+</div>
+</div>
+<p class="src">Quelle: Folien K04, S. 4–13; Skript Kap. 4.1–4.2, S. 53–55</p>
+
+<h3>4.3 Die 7 elementaren Q-Werkzeuge (Q7)</h3>
+<p>Von der Gruppe um <b>Kaoru Ishikawa</b> zusammengestellt: leicht verständlich, arbeiten vorwiegend mit Zahlen, einfach im Team anwendbar und in jeder Phase des Produktlebenszyklus nutzbar (statt Flussdiagramm wird manchmal Brainstorming genannt).</p>
+<div class="fig">
+<svg width="680" height="128" viewBox="0 0 680 128" xmlns="http://www.w3.org/2000/svg">
+  <g font-size="8.8" text-anchor="middle">
+  <!-- 1 Strichliste -->
+  <rect x="2" y="2" width="92" height="96" rx="5" fill="#eaf1fb" stroke="#1f4e8c"/>
+  <g stroke="#333" stroke-width="1"><line x1="12" y1="24" x2="84" y2="24"/><line x1="12" y1="44" x2="84" y2="44"/><line x1="12" y1="64" x2="84" y2="64"/><line x1="40" y1="12" x2="40" y2="76"/></g>
+  <g stroke="#1f4e8c" stroke-width="1.4"><path d="M46,14 v8 M50,14 v8 M54,14 v8 M58,14 v8 M44,20 L60,15"/><path d="M46,34 v8 M50,34 v8"/><path d="M46,54 v8 M50,54 v8 M54,54 v8"/></g>
+  <text x="25" y="21" font-size="7.5">A</text><text x="25" y="41" font-size="7.5">B</text><text x="25" y="61" font-size="7.5">C</text>
+  <text x="48" y="112" font-weight="bold">1 Strichliste</text><text x="48" y="123">Datensammelblatt</text>
+  <!-- 2 Histogramm -->
+  <rect x="99" y="2" width="92" height="96" rx="5" fill="#eaf1fb" stroke="#1f4e8c"/>
+  <g fill="#1f4e8c"><rect x="110" y="66" width="10" height="16"/><rect x="121" y="50" width="10" height="32"/><rect x="132" y="28" width="10" height="54"/><rect x="143" y="20" width="10" height="62"/><rect x="154" y="38" width="10" height="44"/><rect x="165" y="58" width="10" height="24"/></g>
+  <line x1="106" y1="82" x2="184" y2="82" stroke="#333"/>
+  <text x="145" y="112" font-weight="bold">2 Histogramm</text><text x="145" y="123">Häufigkeiten</text>
+  <!-- 3 Pareto -->
+  <rect x="196" y="2" width="92" height="96" rx="5" fill="#eaf1fb" stroke="#1f4e8c"/>
+  <g fill="#1f4e8c"><rect x="206" y="22" width="12" height="60"/><rect x="220" y="42" width="12" height="40"/><rect x="234" y="60" width="12" height="22"/><rect x="248" y="70" width="12" height="12"/><rect x="262" y="76" width="12" height="6"/></g>
+  <polyline points="212,22 226,12 240,9 254,8 268,7" fill="none" stroke="#b3261e" stroke-width="1.5"/>
+  <line x1="202" y1="82" x2="280" y2="82" stroke="#333"/>
+  <text x="242" y="112" font-weight="bold">3 Pareto</text><text x="242" y="123">80/20-Regel</text>
+  <!-- 4 Ishikawa -->
+  <rect x="293" y="2" width="92" height="96" rx="5" fill="#eaf1fb" stroke="#1f4e8c"/>
+  <line x1="300" y1="50" x2="362" y2="50" stroke="#333" stroke-width="1.6"/><rect x="362" y="42" width="18" height="16" fill="#b3261e"/>
+  <g stroke="#333"><line x1="310" y1="20" x2="325" y2="50"/><line x1="330" y1="20" x2="345" y2="50"/><line x1="350" y1="20" x2="360" y2="44"/><line x1="310" y1="80" x2="325" y2="50"/><line x1="330" y1="80" x2="345" y2="50"/></g>
+  <text x="339" y="112" font-weight="bold">4 Ishikawa</text><text x="339" y="123">Ursache-Wirkung</text>
+  <!-- 5 Flussdiagramm -->
+  <rect x="390" y="2" width="92" height="96" rx="5" fill="#eaf1fb" stroke="#1f4e8c"/>
+  <ellipse cx="436" cy="16" rx="16" ry="7" fill="#fff" stroke="#333"/><rect x="420" y="32" width="32" height="14" fill="#fff" stroke="#333"/><polygon points="436,54 452,66 436,78 420,66" fill="#fff" stroke="#333"/>
+  <g stroke="#333"><line x1="436" y1="23" x2="436" y2="32"/><line x1="436" y1="46" x2="436" y2="54"/><line x1="436" y1="78" x2="436" y2="88"/></g>
+  <text x="436" y="112" font-weight="bold">5 Flussdiagramm</text><text x="436" y="123">Ablauf</text>
+  <!-- 6 Streudiagramm -->
+  <rect x="487" y="2" width="92" height="96" rx="5" fill="#eaf1fb" stroke="#1f4e8c"/>
+  <line x1="497" y1="82" x2="572" y2="82" stroke="#333"/><line x1="497" y1="82" x2="497" y2="12" stroke="#333"/>
+  <g fill="#1f4e8c"><circle cx="505" cy="74" r="2.2"/><circle cx="512" cy="70" r="2.2"/><circle cx="518" cy="64" r="2.2"/><circle cx="525" cy="62" r="2.2"/><circle cx="531" cy="52" r="2.2"/><circle cx="538" cy="50" r="2.2"/><circle cx="545" cy="40" r="2.2"/><circle cx="551" cy="38" r="2.2"/><circle cx="558" cy="28" r="2.2"/><circle cx="564" cy="22" r="2.2"/><circle cx="522" cy="72" r="2.2"/><circle cx="548" cy="30" r="2.2"/></g>
+  <text x="533" y="112" font-weight="bold">6 Streudiagramm</text><text x="533" y="123">Korrelation</text>
+  <!-- 7 Regelkarte -->
+  <rect x="584" y="2" width="92" height="96" rx="5" fill="#eaf1fb" stroke="#1f4e8c"/>
+  <g stroke-width="1.2"><line x1="592" y1="22" x2="670" y2="22" stroke="#b3261e" stroke-dasharray="3 2"/><line x1="592" y1="50" x2="670" y2="50" stroke="#2e7d5b"/><line x1="592" y1="78" x2="670" y2="78" stroke="#b3261e" stroke-dasharray="3 2"/></g>
+  <polyline points="596,52 606,44 616,56 626,47 636,54 646,40 656,58 666,36" fill="none" stroke="#1f4e8c" stroke-width="1.4"/>
+  <text x="630" y="112" font-weight="bold">7 Regelkarte</text><text x="630" y="123">QRK / SPC</text>
+  </g>
+</svg>
+</div>
+<table class="left" style="font-size:8.8pt">
+  <thead><tr><th style="width:18%">Werkzeug</th><th>Zweck und Kernaussage</th></tr></thead>
+  <tbody>
+    <tr><td class="k">1 Datensammelblatt / Strichliste</td><td>einfachstes Hilfsmittel zum Zählen vorher <b>eindeutig definierter Ereignisse</b>; keine Reihenfolge, nachträglich nicht rekonstruierbar; Platz für Unvorhergesehenes lassen; leicht auswertbar (z. B. per Histogramm)</td></tr>
+    <tr><td class="k">2 Histogramm</td><td>Häufigkeitsverteilung grafisch; Klassen: <b>k ≥ √n</b>, Datenbreite <b>R = b − a</b>, Klassenbreite <b>H = R/k</b>; schon die Form zeigt viel (zweigipflig = zwei Einflüsse, abgeschnitten = Sortierung …)</td></tr>
+    <tr><td class="k">3 Pareto-Diagramm</td><td>nach Häufigkeit/Kosten sortierte Balken + Summenkurve; <b>80/20-Regel</b>: ca. 20 % der Ursachen bewirken ca. 80 % der Wirkung (V. Pareto: 80 % des Vermögens bei 20 % der Bevölkerung). Variante <b>ABC-Analyse</b>: Klassen A/B/C, Ressourcen auf A konzentrieren</td></tr>
+    <tr><td class="k">4 Ishikawa (Fischgräte)</td><td>Ursachen eines Problems strukturiert sammeln, meist nach <b>5M</b> (s. u.)</td></tr>
+    <tr><td class="k">5 Flussdiagramm</td><td>Prozesse dokumentieren, planen, optimieren (→ Kap. 3.4)</td></tr>
+    <tr><td class="k">6 Streu-/Korrelations&shy;diagramm</td><td>Zusammenhang zweier messbarer Größen: ① Zusammenhang vermuten (immer zuerst!) ② mind. 30, besser 50 Datenpaare ③ Diagramm ④ Korrelation bewerten ⑤ Theorie ggf. infrage stellen</td></tr>
+    <tr><td class="k">7 Qualitätsregelkarte (QRK)</td><td>Werte bzw. Mittelwert x̄ und Streuung s je Stichprobe zwischen Eingriffsgrenzen; Prozess lenken, systematische Einflüsse, Trends und Fehler früh erkennen (→ SPC, Kap. 7.9)</td></tr>
+  </tbody>
+</table>
+
+<h4>Pareto-Beispiel: Fehlerursachen Winkeltrieb</h4>
+<div class="fig">
+<svg width="620" height="160" viewBox="0 0 620 160" xmlns="http://www.w3.org/2000/svg">
+  <line x1="40" y1="120" x2="580" y2="120" stroke="#333"/><line x1="40" y1="120" x2="40" y2="10" stroke="#333"/>
+  <g fill="#1f4e8c"><rect x="50" y="42" width="50" height="78"/><rect x="108" y="62" width="50" height="58"/><rect x="166" y="94" width="50" height="26"/><rect x="224" y="106" width="50" height="14"/><rect x="282" y="112" width="50" height="8"/><rect x="340" y="114" width="50" height="6"/><rect x="398" y="116" width="50" height="4"/><rect x="456" y="118" width="50" height="2"/><rect x="514" y="118" width="50" height="2"/></g>
+  <polyline points="75,42 133,26 191,19 249,16 307,14 365,12 423,11 481,10.5 539,10" fill="none" stroke="#b3261e" stroke-width="2"/>
+  <g font-size="9" text-anchor="middle" fill="#fff" font-weight="bold"><text x="75" y="58">39 %</text><text x="133" y="78">29 %</text><text x="191" y="110">13 %</text></g>
+  <g font-size="8.4" text-anchor="middle"><text x="75" y="132">Rost</text><text x="133" y="132">Maßabweich.</text><text x="191" y="132">fehlende</text><text x="191" y="142">Dokument.</text><text x="249" y="132">Transport-</text><text x="249" y="142">schaden</text><text x="307" y="132">Oberfläche</text><text x="365" y="132">Beschädig.</text><text x="423" y="132">porös</text><text x="481" y="132">Funktion</text><text x="539" y="132">Risse</text></g>
+  <path d="M40,120 L40,120" /><line x1="160" y1="154" x2="40" y2="154" stroke="#2e7d5b" stroke-width="2"/>
+  <text x="168" y="157" font-size="9" fill="#2e7d5b">2 von 9 Ursachen ≈ 68 % aller fehlerhaften Teile → hier ansetzen</text>
+  <text x="560" y="24" font-size="9" fill="#b3261e" text-anchor="end">Summenkurve</text>
+</svg>
+</div>
+
+<h4>Ishikawa-Diagramm (Ursache-Wirkungs-Diagramm)</h4>
+<div class="fig">
+<svg width="660" height="200" viewBox="0 0 660 200" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="k4a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+  <line x1="20" y1="100" x2="520" y2="100" stroke="#333" stroke-width="2.5" marker-end="url(#k4a)"/>
+  <rect x="526" y="72" width="128" height="56" rx="6" fill="#b3261e"/><text x="590" y="94" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">Wirkung (Kopf):</text><text x="590" y="108" font-size="9.5" fill="#fff" text-anchor="middle">Pizza kommt kalt</text><text x="590" y="120" font-size="9.5" fill="#fff" text-anchor="middle">beim Kunden an</text>
+  <g stroke="#333" stroke-width="1.6"><line x1="60" y1="20" x2="130" y2="100"/><line x1="220" y1="20" x2="290" y2="100"/><line x1="380" y1="20" x2="450" y2="100"/><line x1="60" y1="180" x2="130" y2="100"/><line x1="220" y1="180" x2="290" y2="100"/></g>
+  <g font-size="10.5" font-weight="bold" fill="#1f4e8c"><text x="40" y="15">Mensch</text><text x="200" y="15">Maschine</text><text x="360" y="15">Methode</text><text x="40" y="196">Material</text><text x="200" y="196">Mitwelt</text></g>
+  <g font-size="8.6" fill="#333">
+    <text x="88" y="48">Fahrer kennt Weg nicht</text><text x="100" y="72">zu wenig Personal</text>
+    <text x="248" y="48">Warmhaltebox defekt</text><text x="260" y="72">Ofen zu klein</text>
+    <text x="408" y="48">keine Tourenplanung</text><text x="420" y="72">Pizzen warten zu lange</text>
+    <text x="100" y="134">Karton ohne Isolation</text><text x="88" y="158">dünner Boden kühlt schnell</text>
+    <text x="260" y="134">Stau 19–22 Uhr</text><text x="248" y="158">kalte Außentemperatur</text>
+  </g>
+</svg>
+<div class="caption">Ishikawa mit den <b>5M</b> am Übungsbeispiel „Pizza in FN kalt geliefert“ (Ursachen beispielhaft ergänzt)</div>
+</div>
+<div class="box" id="g-ishikawa-diagramm"><b>Definition Ishikawa-Diagramm:</b> Werkzeug zur Fehleranalyse, das mögliche Ursachen eines Problems (Wirkung im „Kopf“) strukturiert als Gräten nach Hauptgruppen darstellt – meist <b>5M: Mensch, Maschine, Methode, Material, Mitwelt</b> (oft ergänzt um Messung, Management).</div>
+<div class="steps" style="font-size:8.8pt">
+  <div class="step"><span class="nr">1</span><b>Problem beschreiben</b><br><small>Ort, Zeit, Inhalt, Ausmaß</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">2</span><b>in den Kopf schreiben</b><br><small>für alle sichtbar</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">3</span><b>Kategorien</b><br><small>meist 5M</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">4</span><b>Ursachen sammeln</b><br><small>Brainstorming</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">5</span><b>zuordnen</b><br><small>„Warum?“ → Nebenursachen</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">6</span><b>gewichten</b><br><small>Prioritäten setzen</small></div>
+</div>
+<p class="src">Quelle: Folien K04, S. 15–33, 105; Skript Kap. 4.3, S. 55–63</p>
+
+<h3>4.4 Weitere Q-Werkzeuge</h3>
+<div class="twocol">
+<div>
+<div class="box" id="g-gemba" style="margin-top:0"><b>Definition Gemba („Go &amp; See“):</b> jap. „Ort des Geschehens“. Informationen direkt dort holen, wo ein Problem entsteht – ungefilterte Echtzeit-Information statt Annahmen am Schreibtisch. Toyota: „Go see, ask why, show respect.“</div>
+<p>Setzt voraus, dass das <b>Management</b> regelmäßig vor Ort ist (<b>Gemba-Walk</b>). Praxisbeispiel 5M-Gemba-Walk (Fa. Kugler) mit Checkliste: <b>M1</b> Mitarbeitende beteiligen · <b>M2</b> Material bewirtschaften · <b>M3</b> Maschinen instand halten · <b>M4</b> Methoden entwickeln · <b>M5</b> Medien einsetzen – Ziel: Fehler und Verschwendung im dokumentierten Prozess vermeiden.</p>
+</div>
+<div>
+<div class="box" id="g-5-why" style="margin-top:0"><b>Definition 5-Why:</b> Fragetechnik, bei der eine Antwort so lange mit „Warum?“ hinterfragt wird (nicht starr 5-mal), bis die <b>Kernursache (root cause)</b> statt nur des Symptoms gefunden ist. Noch besser: <b>3 × 5 Why</b> (Entstehung, Nicht-Entdeckung, Nicht-Verhinderung).</div>
+<p class="note">Grenze: In komplexen Systemen mit Wechselwirkungen kann 5-Why im Kreis führen oder zu stark vereinfachen.</p>
+</div>
+</div>
+<div class="fig">
+<svg width="680" height="92" viewBox="0 0 680 92" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="k4b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1f4e8c"/></marker></defs>
+  <g font-size="8.6" text-anchor="middle">
+  <rect x="2" y="20" width="98" height="52" rx="5" fill="#fbe5e3" stroke="#b3261e"/><text x="51" y="40" font-weight="bold">Problem:</text><text x="51" y="52">Bauteil nicht</text><text x="51" y="63">maßhaltig</text>
+  <rect x="116" y="20" width="98" height="52" rx="5" fill="#eaf1fb" stroke="#1f4e8c"/><text x="165" y="36">Ausrichtung beim</text><text x="165" y="47">Spannen nicht</text><text x="165" y="58">korrekt</text>
+  <rect x="230" y="20" width="98" height="52" rx="5" fill="#eaf1fb" stroke="#1f4e8c"/><text x="279" y="40">Spannvorrichtung</text><text x="279" y="52">positioniert falsch</text>
+  <rect x="344" y="20" width="98" height="52" rx="5" fill="#eaf1fb" stroke="#1f4e8c"/><text x="393" y="40">Spannhebel</text><text x="393" y="52">verbogen</text>
+  <rect x="458" y="20" width="98" height="52" rx="5" fill="#eaf1fb" stroke="#1f4e8c"/><text x="507" y="36">Bearbeitungskräfte</text><text x="507" y="47">höher als</text><text x="507" y="58">Spannkräfte</text>
+  <rect x="572" y="20" width="106" height="52" rx="5" fill="#e3f1ea" stroke="#2e7d5b"/><text x="625" y="36" font-weight="bold">Root Cause:</text><text x="625" y="48">Kräfte bei Auslegung</text><text x="625" y="59">falsch berechnet</text>
+  </g>
+  <g stroke="#1f4e8c" stroke-width="1.6"><line x1="100" y1="46" x2="112" y2="46" marker-end="url(#k4b)"/><line x1="214" y1="46" x2="226" y2="46" marker-end="url(#k4b)"/><line x1="328" y1="46" x2="340" y2="46" marker-end="url(#k4b)"/><line x1="442" y1="46" x2="454" y2="46" marker-end="url(#k4b)"/><line x1="556" y1="46" x2="568" y2="46" marker-end="url(#k4b)"/></g>
+  <g font-size="9" fill="#1f4e8c" font-weight="bold" text-anchor="middle"><text x="106" y="14">Warum?</text><text x="220" y="14">Warum?</text><text x="334" y="14">Warum?</text><text x="448" y="14">Warum?</text><text x="562" y="14">Warum?</text></g>
+</svg>
+</div>
+<div class="twocol">
+<div>
+<div class="box" id="g-fehlerbaumanalyse" style="margin-top:0"><b>Definition Fehlerbaumanalyse (FTA):</b> Vom <b>unerwünschten Ereignis</b> ausgehend werden in einer <b>Rückwärtssuche</b> alle Ursachen als Baum mit UND-/ODER-Verknüpfungen (Boolesche Algebra) dargestellt. Damit lässt sich auch die Ausfallwahrscheinlichkeit eines Systems bestimmen.</div>
+<p class="note">Entwickelt Anfang der 1960er von H. A. Watson (Bell Labs) für die Minuteman-Rakete; später Luftfahrt, Kernkraftwerke.</p>
+<div class="box" id="g-radar-diagramm"><b>Radar-Diagramm (Spinnennetz):</b> kreisförmiges Vergleichsdiagramm mit Achsen wie Radspeichen; Werte werden zu einer geschlossenen Kurve verbunden – gut, um auffällige Werte oder Profile zu vergleichen.</div>
+</div>
+<div class="fig" style="margin-top:0">
+<svg width="320" height="170" viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#555" stroke-width="1.2" fill="none"><path d="M160,30 L160,48"/><path d="M85,72 L85,64 L235,64 L235,72"/><path d="M160,48 L160,64"/>
+  <path d="M85,104 L85,112 L45,112 L45,124"/><path d="M85,112 L125,112 L125,124"/><path d="M235,104 L235,112 L195,112 L195,124"/><path d="M235,112 L275,112 L275,124"/></g>
+  <rect x="95" y="6" width="130" height="24" rx="4" fill="#b3261e"/><text x="160" y="22" font-size="10" fill="#fff" text-anchor="middle">Suppe misslungen</text>
+  <path d="M148,48 Q160,40 172,48 Q172,58 160,62 Q148,58 148,48 Z" fill="#fdf1e0" stroke="#e08a1e"/><text x="160" y="56" font-size="7" text-anchor="middle">≥1</text>
+  <rect x="30" y="72" width="110" height="32" rx="4" fill="#eaf1fb" stroke="#1f4e8c"/><text x="85" y="92" font-size="9" text-anchor="middle">schmeckt nicht</text>
+  <rect x="180" y="72" width="110" height="32" rx="4" fill="#eaf1fb" stroke="#1f4e8c"/><text x="235" y="92" font-size="9" text-anchor="middle">Konsistenz falsch</text>
+  <g font-size="8.4" text-anchor="middle"><rect x="10" y="124" width="70" height="30" rx="4" fill="#fff" stroke="#1f4e8c"/><text x="45" y="137">falsche</text><text x="45" y="148">Zutaten</text>
+  <rect x="90" y="124" width="70" height="30" rx="4" fill="#fff" stroke="#1f4e8c"/><text x="125" y="137">falsch</text><text x="125" y="148">gewürzt</text>
+  <rect x="160" y="124" width="70" height="30" rx="4" fill="#fff" stroke="#1f4e8c"/><text x="195" y="137">Kochzeit</text><text x="195" y="148">falsch</text>
+  <rect x="240" y="124" width="70" height="30" rx="4" fill="#fff" stroke="#1f4e8c"/><text x="275" y="137">Wasser-</text><text x="275" y="148">menge falsch</text></g>
+  <text x="182" y="45" font-size="8.4" fill="#e08a1e">ODER-Gatter</text>
+</svg>
+<div class="caption">FTA am Beispiel „Suppe kochen“ (vereinfacht)</div>
+</div>
+</div>
+<p class="src">Quelle: Folien K04, S. 35–46; Skript Kap. 4.4, S. 63–66</p>
+
+<h3>4.5 Dokumentation der Fehleranalyse</h3>
+<p>Das Problem in der Praxis ist selten ein Mangel an Methoden, sondern <b>zu schnelle Maßnahmen</b>: oberflächliche Analyse → Symptombeseitigung → teure Wiederholfehler. Abhängig vom Umfang dokumentiert man mit:</p>
+<div class="cards" style="font-size:8.8pt">
+  <div class="card" style="border-color:#1f4e8c"><div class="hd" style="background:#1f4e8c">4D-Blatt</div><div class="bd"><p>schnelle, standardisierte Information des <b>Managements</b> über ein Qualitätsproblem auf einer Seite (Beispiel Mercedes-Benz Powertrain)</p></div></div>
+  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">Problemlösungsblatt</div><div class="bd"><p><b>firmenintern</b>, oft A3 im Shopfloor; verknüpft mehrere Tools in fester Reihenfolge und erzwingt die Analyse, <b>bevor</b> Maßnahmen beschlossen werden; Maßnahmen bleiben im Fokus, bis ihre Wirksamkeit belegt ist</p></div></div>
+  <div class="card" style="border-color:#b3261e"><div class="hd" style="background:#b3261e">8D-Report</div><div class="bd"><p>Standard im <b>Reklamationsmanagement</b> zwischen Kunde und Lieferant (VDA-Rotband „8D“); auch intern nutzbar; vertrauensbildend</p></div></div>
+</div>
+<div class="box" id="g-8d-report"><b>Definition 8D-Report:</b> Bericht in <b>acht Disziplinen</b>, mit dem ein Team Reklamationen systematisch dokumentiert, analysiert und Maßnahmen gegen die Wiederholung festlegt. Die Schritte greifen ineinander – rein sequenzielles Abarbeiten reicht nicht.</div>
+<div class="fig">
+<svg width="680" height="150" viewBox="0 0 680 150" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="k4c" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1f4e8c"/></marker></defs>
+  <g font-size="8.6" text-anchor="middle">
+  <rect x="4" y="6" width="155" height="58" rx="6" fill="#eaf1fb" stroke="#1f4e8c"/><text x="81" y="22" font-weight="bold" font-size="10">D1 Team</text><text x="81" y="36">Spezialwissen und</text><text x="81" y="47">Kompetenzen bündeln</text>
+  <rect x="174" y="6" width="155" height="58" rx="6" fill="#eaf1fb" stroke="#1f4e8c"/><text x="251" y="22" font-weight="bold" font-size="10">D2 Problem beschreiben</text><text x="251" y="36">so genau wie möglich,</text><text x="251" y="47">oft erste Info vom Kunden</text>
+  <rect x="344" y="6" width="155" height="58" rx="6" fill="#fdf1e0" stroke="#e08a1e"/><text x="421" y="22" font-weight="bold" font-size="10">D3 Sofortmaßnahmen</text><text x="421" y="36">Schaden begrenzen: Sortier-/100-%-</text><text x="421" y="47">Prüfung, ganze Lieferkette inkl.</text><text x="421" y="58">Kunde, Lager, Bestand</text>
+  <rect x="514" y="6" width="162" height="58" rx="6" fill="#fbe5e3" stroke="#b3261e"/><text x="595" y="22" font-weight="bold" font-size="10">D4 Ursachen analysieren</text><text x="595" y="36">wichtigster Schritt! Warum entstanden?</text><text x="595" y="47">Warum nicht entdeckt? Warum nicht</text><text x="595" y="58">verhindert? (5-Why, Ishikawa)</text>
+  <rect x="514" y="86" width="162" height="58" rx="6" fill="#eaf1fb" stroke="#1f4e8c"/><text x="595" y="102" font-weight="bold" font-size="10">D5 Maßnahmen planen</text><text x="595" y="116">prozessverbessernd, nachhaltig;</text><text x="595" y="127">100-%-Prüfung nur temporär</text>
+  <rect x="344" y="86" width="155" height="58" rx="6" fill="#eaf1fb" stroke="#1f4e8c"/><text x="421" y="102" font-weight="bold" font-size="10">D6 Maßnahmen umsetzen</text><text x="421" y="116">Parameter, Spezifikation,</text><text x="421" y="127">Prüfmethode, Qualifikation</text>
+  <rect x="174" y="86" width="155" height="58" rx="6" fill="#eaf1fb" stroke="#1f4e8c"/><text x="251" y="102" font-weight="bold" font-size="10">D7 Wiederholung verhindern</text><text x="251" y="116">Wirksamkeit prüfen; FMEA, Prüfplan,</text><text x="251" y="127">Arbeitsanweisung anpassen;</text><text x="251" y="138">ähnliche Teile einbeziehen</text>
+  <rect x="4" y="86" width="155" height="58" rx="6" fill="#e3f1ea" stroke="#2e7d5b"/><text x="81" y="102" font-weight="bold" font-size="10">D8 Team würdigen</text><text x="81" y="116">Abschluss, Lessons Learned</text><text x="81" y="127">mit interessierten Parteien</text>
+  </g>
+  <g stroke="#1f4e8c" stroke-width="1.6"><line x1="159" y1="35" x2="170" y2="35" marker-end="url(#k4c)"/><line x1="329" y1="35" x2="340" y2="35" marker-end="url(#k4c)"/><line x1="499" y1="35" x2="510" y2="35" marker-end="url(#k4c)"/><line x1="595" y1="64" x2="595" y2="82" marker-end="url(#k4c)"/><line x1="514" y1="115" x2="503" y2="115" marker-end="url(#k4c)"/><line x1="344" y1="115" x2="333" y2="115" marker-end="url(#k4c)"/><line x1="174" y1="115" x2="163" y2="115" marker-end="url(#k4c)"/></g>
+</svg>
+<div class="caption"><b>Die 8 Disziplinen</b> eines 8D-Reports</div>
+</div>
+<div class="box red"><b>Merke:</b> Den <b>Mitarbeitenden</b> als Ursache zu nennen, ist zu einfach – immer auch ein mögliches <b>Organisationsverschulden</b> prüfen (Kap. 3.3). Eine menschliche 100-%-Prüfung ist keine nachhaltige Abstellmaßnahme: Statistisch schlüpft bei 10 gefundenen n.i.O.-Teilen eines durch. Umsetzung einer Maßnahme ist <b>kein Beleg</b> für ihre Wirksamkeit.</div>
+<div class="twocol">
+<div>
+<p><b>Typische Probleme mit 8D-Reports (MTU, 100 Lieferanten-8Ds, 2009):</b></p>
+<ul>
+  <li><b>Inhalt:</b> unvollständig, nur offensichtliche Ursachen, Maßnahmen nicht detailliert</li>
+  <li><b>Handling:</b> nicht termingerecht, keine Analyse durch den Kunden, keine Terminüberwachung</li>
+</ul>
+<div class="box" id="g-beschwerdeparadoxon"><b>Definition Beschwerdeparadoxon:</b> Kunden, deren Reklamation <b>sehr gut</b> bearbeitet wurde, sind danach zufriedener als Kunden ohne Reklamation; schlecht bearbeitete Reklamationen machen unzufriedener. Ein guter 8D ist die <b>Visitenkarte des Lieferanten</b>.</div>
+</div>
+<div class="fig" style="margin-top:0">
+<svg width="300" height="150" viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg">
+  <line x1="30" y1="120" x2="290" y2="120" stroke="#333"/><line x1="30" y1="120" x2="30" y2="10" stroke="#333"/>
+  <rect x="45" y="50" width="60" height="70" fill="#9a9a9a"/><rect x="125" y="22" width="60" height="98" fill="#2e7d5b"/><rect x="205" y="88" width="60" height="32" fill="#b3261e"/>
+  <g font-size="8.6" text-anchor="middle"><text x="75" y="132">keine</text><text x="75" y="143">Reklamation</text><text x="155" y="132">Reklamation sehr</text><text x="155" y="143">gut bearbeitet</text><text x="235" y="132">Reklamation schlecht</text><text x="235" y="143">bearbeitet</text></g>
+  <text x="16" y="66" font-size="8.6" text-anchor="middle" transform="rotate(-90 16 66)">Zufriedenheit</text>
+</svg>
+<div class="caption">Beschwerdeparadoxon (qualitativ)</div>
+</div>
+</div>
+<p class="src">Quelle: Folien K04, S. 48–58; Skript Kap. 4.5, S. 66–74</p>
+
+<h3>4.6 Audit <span class="tag">wichtig (!)</span></h3>
+<div class="box" id="g-audit"><b>Definition Audit:</b> Besondere Form der Prüfung, bei der festgestellt wird, inwieweit eine Einheit (Produkt, Prozess, System) die an sie gestellten <b>Forderungen erfüllt</b>. Auditoren sind vom auditierten Bereich <b>unabhängig</b>. Ergebnisse zeigen Verbesserungsbedarf und sind Startpunkt für KVP. Leitfaden: <b>DIN EN ISO 19011</b>; risikobasiert auf kritische Prozesse fokussiert.</div>
+<h4>Auditarten nach Inhalt</h4>
+<div class="cards" style="font-size:8.8pt">
+  <div class="card" style="border-color:#1f4e8c"><div class="hd" style="background:#1f4e8c">Systemaudit</div><div class="bd"><p><b>alle Prozesse</b> des Systems in allen Bereichen, Stichproben</p><p>Nachweis eines funktionierenden Managementsystems → <b>Zertifikat</b> (ISO 9001, IATF 16949, ISO 14001 …)</p><div class="bar"><span style="width:100%;background:#1f4e8c"></span></div><p class="lvl">Umfang: ganzes Unternehmen</p></div></div>
+  <div class="card" style="border-color:#e08a1e"><div class="hd" style="background:#e08a1e">Prozessaudit</div><div class="bd"><p>ein einzelner <b>(Teil-)Prozess</b> in den zuständigen Bereichen</p><p>Voraussetzung: funktionierendes QMS. Anlässe: Neuanlauf, Verlagerung, neuer Lieferant, Q-Probleme. Standard Automobil: <b>VDA 6.3</b></p><div class="bar"><span style="width:55%;background:#e08a1e"></span></div><p class="lvl">Umfang: ein Prozess</p></div></div>
+  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">Produktaudit</div><div class="bd"><p>ein <b>konkretes Produkt</b> bzw. eine Dienstleistung gegen die Spezifikation</p><p>meist versandfertige Teile prüfen und messen, inkl. Aktualität der Dokumente; Absicherung gegen Haftungsfälle</p><div class="bar"><span style="width:20%;background:#2e7d5b"></span></div><p class="lvl">Umfang: ein Produkt</p></div></div>
+</div>
+<div class="twocol">
+<div>
+<h4>Auditarten nach Abhängigkeit</h4>
+<table class="left" style="font-size:8.8pt; margin-top:0">
+  <thead><tr><th style="width:26%">Art</th><th>Wer auditiert wen?</th><th style="width:26%">Ziel</th></tr></thead>
+  <tbody>
+    <tr><td class="k">1st party (intern)</td><td>eigenes Unternehmen</td><td>Absicherung, <b>Verbesserung</b></td></tr>
+    <tr><td class="k">2nd party (extern)</td><td>Kunde ↔ Lieferant</td><td><b>Nachweis</b></td></tr>
+    <tr><td class="k">3rd party (extern)</td><td>unabhängige Zertifizierungsstelle</td><td><b>Nachweis</b>, Zertifikat</td></tr>
+  </tbody>
+</table>
+<p class="note">Beides zusammen ergibt die <b>Qualitätsfähigkeit</b>.</p>
+</div>
+<div>
+<h4>VDA 6.3 Prozessaudit: P1–P7</h4>
+<table class="left" style="font-size:8.6pt; margin-top:0">
+  <tbody>
+    <tr><td class="k" style="width:12%">P1</td><td>Potenzialanalyse (neue Lieferanten, Technologien)</td></tr>
+    <tr><td class="k">P2–P4</td><td>Projektmanagement, Planung und Realisierung der Produkt- und Prozessentwicklung</td></tr>
+    <tr><td class="k">P5–P7</td><td>Lieferantenmanagement, Prozessanalyse Produktion, Kundenbetreuung/Service → Serie</td></tr>
+  </tbody>
+</table>
+</div>
+</div>
+<div class="box" id="g-layered-process-audit"><b>Definition Layered Process Audit (LPA):</b> Besondere Form des Prozessaudits (AIAG): kurze, häufige (oft tägliche) Überprüfung direkt am Arbeitsplatz durch <b>alle Führungsebenen (Layer)</b> nach festem Zeitplan, ob die entscheidenden Arbeitsschritte nach Standard ausgeführt werden – z. B. per <b>5-Cycle-Check</b> (5 Arbeitszyklen beobachten, dann den Werker befragen). Ursprung ca. 2000 bei DaimlerChrysler in Kokomo (Idee von Toyota).</div>
+<p><b>Nutzen von LPAs:</b> systematische Ursachen werden erkannt · mehr Prozessverständnis · mehr Verantwortung bei Mitarbeitenden und Führung · Fokus der Ursachenanalyse wechselt vom Menschen zu Organisation und Prozess · Standards werden eindeutig definiert · andere interne Audits teilweise ersetzbar.</p>
+
+<h4>Auditprozess</h4>
+<div class="steps" style="font-size:8.6pt">
+  <div class="step"><span class="nr">1</span><b>Veranlassung</b><br><small>Erstkontakt, Fragebogen, Umfang, Anforderungen, Terminplanung</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">2</span><b>Planung und Vorbereitung</b><br><small>Infos zum Unternehmen, Dokumente prüfen (Handbuch, VAs), Reklamationen, Auditplan</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">3</span><b>Durchführung vor Ort</b><br><small>Einführungsgespräch, Begehung, Interviews, Feststellungen, Abschlussgespräch</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">4</span><b>Nachbereitung</b><br><small>Bericht verteilen, Korrekturmaßnahmen verfolgen und verifizieren, ggf. Re-Audit</small></div>
+</div>
+<div class="twocol">
+<div><table style="font-size:8.6pt; margin-top:0">
+  <thead><tr><th>Punkte</th><th>Bedeutung</th></tr></thead>
+  <tbody>
+    <tr><td><b>10</b></td><td class="l">Vorgaben werden eingehalten</td></tr>
+    <tr><td><b>8</b></td><td class="l">Prozessschwächen, aber sofort erkannt und beseitigt</td></tr>
+    <tr><td><b>6</b></td><td class="l">Prozessstörungen, nicht prozesssicher</td></tr>
+    <tr><td><b>4</b></td><td class="l">nicht prozesssicher, Prozessfähigkeit nicht erreicht</td></tr>
+    <tr><td><b>0</b></td><td class="l">Anlagen ungeeignet, Reklamationen zu erwarten</td></tr>
+  </tbody>
+</table></div>
+<div>
+<table style="font-size:8.6pt; margin-top:0">
+  <thead><tr><th>Stufe</th><th>Erfüllungsgrad</th></tr></thead>
+  <tbody><tr><td style="color:#2e7d5b"><b>A</b></td><td>96–100 %</td></tr><tr><td><b>AB</b></td><td>90–95 %</td></tr><tr><td style="color:#e08a1e"><b>B</b></td><td>80–89 %</td></tr><tr><td style="color:#b3261e"><b>C</b></td><td>&lt; 80 %</td></tr></tbody>
+</table>
+</div>
+</div>
+<div class="box" id="g-abweichung"><b>Definition Abweichung (Audit):</b> tatsächlich <b>nachweisbare Feststellung</b>, z. B. nicht erfüllte Norm- oder Kundenforderungen, ungeeignete Vorgaben, Tätigkeiten nicht nach Vorgabe ausgeführt. Häufig bei Zertifizierungen: Projektmanagement, Managementbewertung, Kundenzufriedenheit, Dokumentenlenkung.</div>
+<div class="twocol">
+<div>
+<p><b>Auditor:</b> trifft Feststellungen und gibt Rückmeldung – präsentiert <b>keine Lösungen</b> (die erarbeiten die Fachverantwortlichen selbst). Prinzipien: Integrität · sachliche Darstellung · Sorgfalt · Vertraulichkeit · Unabhängigkeit · nachweisbasiert · risikobasiert.</p>
+<p><b>Fragetechnik:</b> Normforderung in kleine Interviewfragen zerlegen. <b>Offene W-Fragen</b> stellen; geschlossene Fragen nur zur Verständnisprüfung; <b>Suggestivfragen verboten</b>.</p>
+</div>
+<div class="box" style="margin-top:0"><b>Fallbeispiel Qualitätsaudit (Gruppenergebnis):</b><br>
+• sachlich bleiben, Bediener nicht beschuldigen<br>
+• offene Fragen: „Woher wissen Sie, was Sie wie oft prüfen?“, „Was ist in der roten Box?“<br>
+• Nachweise sammeln: Kalibrierstatus der Messuhr, Prüfaufzeichnungen, Stand von Zeichnung und Arbeitsplan<br>
+• größtes Risiko zuerst: defekte Messuhr sofort melden<br>
+• einordnen: fehlender Prüfplan, defektes Messmittel = <b>Abweichung</b>; rote Box ohne Kennzeichnung = Vermischungsgefahr; Unordnung = Hinweis; offener Bediener = positiv</div>
+</div>
+<p class="src">Quelle: Folien K04, S. 60–81 (Notizen S. 61–72); Skript Kap. 4.6, S. 75–81; Audit_Fallbeispiel_kurz.pdf</p>
+
+<h3>4.7 Six Sigma (Methode)</h3>
+<p>Six Sigma ist neben dem Qualitätsziel (Kap. 2.3) ein <b>systematisches Vorgehen zur Prozessverbesserung</b>, entwickelt bei Motorola (ab 1979): Wer in der Produktion viele Fehler korrigieren muss, hat später Frühausfälle beim Kunden → Fehlerrate schon in der Produktion senken, gestützt auf Messdaten.</p>
+<div class="steps">
+  <div class="step"><span class="nr">D</span><b>Define</b><br><small>Problem, Ziel, Kunde, Projektrahmen</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">M</span><b>Measure</b><br><small>Ist-Zustand messen, Daten sammeln</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">A</span><b>Analyze</b><br><small>Ursachen statistisch ermitteln</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">I</span><b>Improve</b><br><small>Lösungen entwickeln, testen, umsetzen</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">C</span><b>Control</b><br><small>Verbesserung absichern, standardisieren</small></div>
+</div>
+<div class="box" id="g-dmaic"><b>Definition DMAIC:</b> Kernelement jedes Six-Sigma-Projekts: Rahmenwerk aus fünf aufeinanderfolgenden Phasen (Define, Measure, Analyze, Improve, Control) für den systematischen Einsatz von Werkzeugen aus Statistik, Qualitäts- und Projektmanagement (Software z. B. <b>Minitab</b>). Für neue Produkte: Design for Six Sigma (DfSS).</div>
+<div class="twocol">
+<div class="fig" style="margin-top:0; flex:0 0 280px">
+<svg width="280" height="160" viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="140,6 175,46 105,46" fill="#333"/><text x="140" y="38" font-size="8" fill="#fff" text-anchor="middle">MBB</text>
+  <polygon points="105,46 175,46 205,82 75,82" fill="#555"/><text x="140" y="68" font-size="9" fill="#fff" text-anchor="middle">Black Belt</text>
+  <polygon points="75,82 205,82 235,118 45,118" fill="#2e7d5b"/><text x="140" y="104" font-size="9" fill="#fff" text-anchor="middle">Green Belt</text>
+  <polygon points="45,118 235,118 265,154 15,154" fill="#e8b020"/><text x="140" y="140" font-size="9" text-anchor="middle">Yellow Belt</text>
+</svg>
+<div class="caption">Six-Sigma-Belts (+ Champion als Führungskraft)</div>
+</div>
+<div><table class="left" style="font-size:8.6pt; margin-top:0">
+  <thead><tr><th style="width:24%">Rolle</th><th style="width:20%">Ausbildung</th><th>Aufgabe</th></tr></thead>
+  <tbody>
+    <tr><td class="k">Champion</td><td>ca. 0,5 Tage</td><td>Führungskraft im Steuerkreis, trägt Verantwortung, stellt Ressourcen</td></tr>
+    <tr><td class="k">Yellow Belt</td><td>1,5–2 Tage</td><td>Methodenüberblick, aktives Teammitglied</td></tr>
+    <tr><td class="k">Green Belt</td><td>ca. 5 Tage</td><td>z. T. Projekt-/Teamleitung, Dokumentation, teilweise freigestellt</td></tr>
+    <tr><td class="k">Black Belt</td><td>4 × 5 Tage + Projekt</td><td>Projektleitung, bringt Methodenkompetenz ins Team</td></tr>
+    <tr><td class="k">Master Black Belt</td><td>ca. 10 Tage + Projekt</td><td>koordiniert übergreifend, Coach, Qualifizierung</td></tr>
+  </tbody>
+</table></div>
+</div>
+<p><b>Projektorganisation:</b> wie normale Projekte, aber mit ausreichend Six-Sigma-Expertise; Laufzeit ca. <b>90 Tage</b>; messbare Ziele; Projektauswahl auf Basis von Zahlen, Daten, Fakten; Erfolg hängt am Engagement des Managements.</p>
+<p class="src">Quelle: Folien K04, S. 83–88, 106; Skript Kap. 4.7, S. 82–86</p>
+
+<h3>4.8 Bewusstsein und Wahrnehmung</h3>
+<p>Voraussetzung für das Verständnis des QM und aller Methoden: eine möglichst <b>eindeutige Definition der Begriffe</b> und ein gemeinsames Verständnis aller Beteiligten (Beispiel „Hornhaut“: Patient denkt an den Fuß, Ärztin ans Auge).</p>
+<h4>Vier-Ohren-Modell (Schulz von Thun) <span class="tag">Klausur!</span></h4>
+<div class="fig">
+<svg width="660" height="170" viewBox="0 0 660 170" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="k4d" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+  <g stroke="#333" stroke-width="1.6" fill="none"><circle cx="60" cy="52" r="13" fill="#fff"/><line x1="60" y1="65" x2="60" y2="110"/><line x1="40" y1="82" x2="80" y2="82"/><line x1="60" y1="110" x2="46" y2="140"/><line x1="60" y1="110" x2="74" y2="140"/>
+  <circle cx="600" cy="52" r="13" fill="#fff"/><line x1="600" y1="65" x2="600" y2="110"/><line x1="580" y1="82" x2="620" y2="82"/><line x1="600" y1="110" x2="586" y2="140"/><line x1="600" y1="110" x2="614" y2="140"/></g>
+  <text x="60" y="158" font-size="10.5" text-anchor="middle" font-weight="bold">Sender</text><text x="600" y="158" font-size="10.5" text-anchor="middle" font-weight="bold">Empfänger</text>
+  <text x="60" y="30" font-size="9" text-anchor="middle">„vier Schnäbel“</text><text x="600" y="30" font-size="9" text-anchor="middle">„vier Ohren“</text>
+  <!-- Nachricht als Quadrat mit 4 Seiten -->
+  <polygon points="330,20 410,85 330,150 250,85" fill="#fff" stroke="none"/>
+  <line x1="330" y1="20" x2="410" y2="85" stroke="#1f4e8c" stroke-width="6"/><line x1="410" y1="85" x2="330" y2="150" stroke="#b3261e" stroke-width="6"/>
+  <line x1="330" y1="150" x2="250" y2="85" stroke="#e8b020" stroke-width="6"/><line x1="250" y1="85" x2="330" y2="20" stroke="#2e7d5b" stroke-width="6"/>
+  <text x="330" y="82" font-size="11" text-anchor="middle" font-weight="bold">Nachricht</text><text x="330" y="96" font-size="9" text-anchor="middle">(Äußerung)</text>
+  <text x="392" y="40" font-size="10" fill="#1f4e8c" font-weight="bold">Sachinhalt</text><text x="392" y="52" font-size="8.6" fill="#1f4e8c">worüber ich informiere</text>
+  <text x="392" y="128" font-size="10" fill="#b3261e" font-weight="bold">Appell</text><text x="392" y="140" font-size="8.6" fill="#b3261e">was ich bei dir erreichen will</text>
+  <text x="268" y="40" font-size="10" fill="#2e7d5b" font-weight="bold" text-anchor="end">Selbstkundgabe</text><text x="268" y="52" font-size="8.6" fill="#2e7d5b" text-anchor="end">was ich von mir zeige</text>
+  <text x="268" y="128" font-size="10" fill="#c99400" font-weight="bold" text-anchor="end">Beziehungshinweis</text><text x="268" y="140" font-size="8.6" fill="#c99400" text-anchor="end">was ich von dir halte</text>
+  <line x1="84" y1="85" x2="240" y2="85" stroke="#333" stroke-width="1.6" marker-end="url(#k4d)"/><line x1="420" y1="85" x2="574" y2="85" stroke="#333" stroke-width="1.6" marker-end="url(#k4d)"/>
+</svg>
+</div>
+<div class="box" id="g-vier-ohren-modell"><b>Definition Vier-Ohren-Modell:</b> Jede Äußerung enthält – gewollt oder nicht – <b>vier Botschaften gleichzeitig</b>: <span style="color:#1f4e8c"><b>Sachinhalt</b></span>, <span style="color:#2e7d5b"><b>Selbstkundgabe</b></span>, <span style="color:#c99400"><b>Beziehungshinweis</b></span> und <span style="color:#b3261e"><b>Appell</b></span>. Der Empfänger kann mit jedem der „vier Ohren“ hören. Grundlage: Watzlawick (jede Nachricht enthält auch eine Beziehungsaussage), erweitert von Friedemann Schulz von Thun.</div>
+<div class="twocol">
+<div>
+<p><b>Mögliche Fehler in Kommunikation und Kooperation:</b></p>
+<div class="fig" style="margin-top:2pt">
+<svg width="320" height="118" viewBox="0 -8 320 118" xmlns="http://www.w3.org/2000/svg">
+  <g font-size="8.6" text-anchor="middle">
+  <rect x="2" y="86" width="56" height="20" fill="#eaf1fb" stroke="#1f4e8c"/><text x="30" y="100">gesagt</text>
+  <rect x="54" y="68" width="56" height="20" fill="#eaf1fb" stroke="#1f4e8c"/><text x="82" y="82">gehört</text>
+  <rect x="106" y="50" width="56" height="20" fill="#eaf1fb" stroke="#1f4e8c"/><text x="134" y="64">verstanden</text>
+  <rect x="158" y="32" width="56" height="20" fill="#eaf1fb" stroke="#1f4e8c"/><text x="186" y="46">einverstanden</text>
+  <rect x="210" y="14" width="56" height="20" fill="#eaf1fb" stroke="#1f4e8c"/><text x="238" y="28">gewusst wie</text>
+  <rect x="262" y="-4" width="56" height="20" fill="#e3f1ea" stroke="#2e7d5b"/>
+  </g>
+  <text x="290" y="10" font-size="7.6" text-anchor="middle">motiviert</text>
+  <g font-size="11" fill="#b3261e" font-weight="bold"><text x="52" y="82">≠</text><text x="104" y="64">≠</text><text x="156" y="46">≠</text><text x="208" y="28">≠</text><text x="260" y="12">≠</text></g>
+</svg>
+</div>
+</div>
+<div>
+<ul>
+  <li>Watzlawick: „<b>Man kann nicht nicht kommunizieren.</b>“ Körpersprache und Tonfall können klare Worte missverständlich machen.</li>
+  <li>Wir assoziieren, ergänzen, vermuten, hören selektiv, überhören Unerwünschtes und reden vage.</li>
+</ul>
+<div class="box red"><b>Merke:</b> Nicht wichtig ist, was gesagt wurde, sondern was beim <b>Empfänger ankommt</b>. Wahrnehmung hängt vom Kontext ab (optische Täuschungen, Würfel-Übung).</div>
+</div>
+</div>
+<p class="src">Quelle: Folien K04, S. 89–104 (Notiz S. 92 „Klausur!“); im Skript nicht enthalten</p>
