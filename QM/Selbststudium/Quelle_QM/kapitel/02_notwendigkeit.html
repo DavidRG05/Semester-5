@@ -42,10 +42,9 @@
 </ul>
 <div class="box" id="g-zehnerregel"><b>Definition Zehnerregel:</b> Die Kosten der Nichtkonformität (Fehlerkosten) steigen mit jeder Phase des Produktlebenszyklus, in der ein Fehler nicht entdeckt und behoben wird, um den <b>Faktor 10</b>.</div>
 <div class="box red"><b>Merke:</b> Je später ein Fehler entdeckt wird, desto teurer wird er (Reklamation, Rückruf, Imageschaden). Qualität lohnt sich durch ausbleibende Reklamationen und steigende Kundenzufriedenheit.</div>
-<p class="src">Quelle: Folien K02, S. 4–5; Skript Kap. 2.1, S. 20; eigene Zusammenfassung (Word)</p>
+<p class="src">Quelle: Folien K02, S. 4–5 (alle ★); Skript Kap. 2.1, S. 20</p>
 
 <h3>2.2 Kundenorientierung</h3>
-<p>„Qualität richtet sich nach den Anforderungen der Kunden.“ Bei mangelnder Qualität geht nicht nur der Kunde verloren – es bleiben auch <b>neue Kunden aus</b>, weil unzufriedene Kunden davon erzählen.</p>
 <div class="box" id="g-kunde"><b>Definition Kunde:</b> Personen, Organisationseinheiten oder Institutionen, die eine <b>Leistung empfangen</b> – egal ob sie dafür bezahlen oder nicht.</div>
 <div class="twocol">
   <div class="box" id="g-interner-kunde" style="margin-top:0"><b>Definition interner Kunde:</b> Jedes Mitglied der Organisation (Mitarbeitende oder Führungskraft), das auf ein anderes Mitglied (<b>interner Lieferant</b>) angewiesen ist und von ihm Leistungen empfängt.</div>
@@ -65,7 +64,6 @@
   <text x="330" y="98" font-size="9" text-anchor="middle" fill="#555">Jede Stelle ist Kunde der vorherigen und Lieferant der nächsten</text>
 </svg>
 </div>
-<p><b>Beispiel Lagerist (Kommissionierung):</b> Er optimiert gern nur seinen eigenen Bereich (kurze Wege, Stapelverarbeitung). Seine Kunden sind aber neben der Führungskraft auch der <b>Warenausgang</b> und letztlich der <b>Endkunde (OEM)</b>. Weiteres Beispiel: <b>produktionsgerechte Produktgestaltung</b> – Bauteile so konstruieren, dass der Werker (interner Kunde der Entwicklung) sie mühelos und richtig montieren kann. Eigene Beispiele: Vertrieb ist Kunde der Entwicklung, Entwicklung ist Kunde des Musterbaus.</p>
 <div class="box red"><b>Merke:</b> „<b>Interne Kundenorientierung ist die Voraussetzung für eine wirkungsvolle externe Kundenorientierung.</b>“ Der Kundenwunsch muss korrekt übersetzt werden und an den richtigen Stellen ankommen. Externe Kundenorientierung richtet sich nach den offenen <i>und</i> versteckten Bedürfnissen der Kunden.</div>
 
 <h3>2.2.2 Kano-Modell <span class="tag">prüfungsrelevant</span></h3>
@@ -112,67 +110,16 @@
 ② Mit der Zeit werden <b>Begeisterungseigenschaften zu Leistungs- und schließlich zu Grundanforderungen</b> (z. B. Klimaanlage im Auto).<br>
 ③ <b>Kundenbindung</b> ist nur durch die Erfüllung von <b>Begeisterungseigenschaften</b> möglich.</div>
 <p class="note">Kunden verbinden Qualität immer weniger mit dem Produkt und immer mehr mit dem ganzen Unternehmen (→ TQM).</p>
-<p class="src">Quelle: Folien K02, S. 6–17 und Notizen S. 67–68; Skript Kap. 2.2, S. 21–25; eigene Zusammenfassung (Word)</p>
+<p class="src">Quelle: Folien K02, S. 8–15 (Eingrenzung ★ S. 8, 12, 13, 15) und Notizen; Skript Kap. 2.2, S. 21–25</p>
 
-<h3>2.3 Null-Fehler-Strategie und Six Sigma</h3>
+<h3>2.3 Null-Fehler-Strategie</h3>
 <div class="box" id="g-null-fehler-strategie"><b>Definition Null-Fehler-Strategie:</b> Von Philip Crosby Anfang der 1960er-Jahre entwickelt: fehlerfreie Produktion ohne Ausschuss, sodass keine Nacharbeit nötig ist. Ziel ist der Ausschluss kleinster Mängel in <b>jedem</b> relevanten Prozess – bereits ab der Entwicklungsphase.</div>
 <div class="cards">
   <div class="card" style="border-color:#1f4e8c"><div class="hd" style="background:#1f4e8c">Grundannahme</div><div class="bd"><p>„Qualität kostet nichts, aber sie ist nicht geschenkt.“ Nicht die Produktion von Qualität kostet Geld, sondern die <b>Behebung von Fehlern</b>.</p></div></div>
   <div class="card" style="border-color:#e08a1e"><div class="hd" style="background:#e08a1e">Praxis: Null-Fehler-Philosophie</div><div class="bd"><p>Null Fehler wird selten erreicht. Entscheidend ist, dass Fehler <b>nicht hingenommen</b> und so viele wie möglich behoben werden.</p></div></div>
   <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">Weg dahin: KVP</div><div class="bd"><p>Im kontinuierlichen Verbesserungsprozess wird die Fehlerrate Schritt für Schritt gesenkt – Ziel 0 ppm.</p></div></div>
 </div>
-<div class="box" id="g-ppm"><b>Definition ppm (parts per million):</b> Fehlerrate je eine Million Teile. 1000 ppm = 0,1 % = 99,9 % Gutteile.</div>
-
-<h4>Komplexität und Ausfallrate</h4>
-<div class="twocol">
-<div>
-<p>Ein Automatikgetriebe hat 300 und mehr Komponenten. Hat jede nur 1000 ppm Ausschuss (99,9 % gut), funktioniert das ganze Getriebe nur mit:</p>
-<p class="formula"><b>R<sub>System</sub> = 0,999<sup>300</sup> ≈ 0,74 = 74 %</b></p>
-<p>→ Ausfallwahrscheinlichkeit 26 %, also könnte <b>jedes vierte Getriebe</b> ausfallen – inakzeptabel.</p>
-</div>
-<div class="box red" style="margin-top:4pt"><b>Merke:</b> Je komplexer ein System (viele Komponenten in Reihe), desto besser muss jede einzelne Komponente sein. Deshalb reichen 99,9 % nicht.</div>
-</div>
-
-<h4>Six-Sigma-Level</h4>
-<div class="fig">
-<svg width="660" height="168" viewBox="0 0 660 168" xmlns="http://www.w3.org/2000/svg">
-  <line x1="190" y1="130" x2="470" y2="130" stroke="#333" stroke-width="1.3"/>
-  <line x1="210" y1="22" x2="210" y2="134" stroke="#b3261e" stroke-width="2"/><line x1="450" y1="22" x2="450" y2="134" stroke="#b3261e" stroke-width="2"/>
-  <text x="210" y="16" font-size="9.5" text-anchor="middle" fill="#b3261e" font-weight="bold">UTG (LSL)</text><text x="450" y="16" font-size="9.5" text-anchor="middle" fill="#b3261e" font-weight="bold">OTG (USL)</text>
-  <path d="M240,130 C285,130 300,35 330,35 C360,35 375,130 420,130" fill="#eaf1fb" stroke="#1f4e8c" stroke-width="2"/>
-  <path d="M270,130 C315,130 330,35 360,35 C390,35 405,130 450,130" fill="none" stroke="#e08a1e" stroke-width="1.8" stroke-dasharray="5 3"/>
-  <line x1="330" y1="35" x2="330" y2="130" stroke="#1f4e8c" stroke-dasharray="3 3"/>
-  <g font-size="8.4" text-anchor="middle" fill="#555"><text x="210" y="144">−6σ</text><text x="250" y="144">−4σ</text><text x="290" y="144">−2σ</text><text x="330" y="144">Soll</text><text x="370" y="144">+2σ</text><text x="410" y="144">+4σ</text><text x="450" y="144">+6σ</text></g>
-  <text x="330" y="160" font-size="9" text-anchor="middle">Toleranzgrenze ≥ 6σ vom Mittelwert entfernt</text>
-  <text x="462" y="60" font-size="9" fill="#e08a1e">Mittelwert darf um ±1,5σ</text><text x="462" y="72" font-size="9" fill="#e08a1e">wandern (Langzeit-Drift)</text>
-  <text x="462" y="90" font-size="9" fill="#e08a1e">→ Rest 4,5σ ≈ 3,4 ppm</text>
-  <text x="12" y="60" font-size="9" fill="#1f4e8c">Normalverteilung der</text><text x="12" y="72" font-size="9" fill="#1f4e8c">Messwerte (Streuung σ)</text>
-  <text x="12" y="96" font-size="9" fill="#555">Varianz verringern</text><text x="12" y="108" font-size="9" fill="#555">→ Sigma-Niveau steigt</text>
-</svg>
-<div class="caption"><b>Six Sigma:</b> schmale Verteilung, große Sicherheitszone bis zur Toleranzgrenze</div>
-</div>
-<div class="box" id="g-six-sigma"><b>Definition Six Sigma (6σ):</b> Methode zur Prozessoptimierung und zugleich Qualitätsziel: Alle Messwerte liegen innerhalb von ±6 Standardabweichungen, d. h. die nächste Toleranzgrenze ist mindestens 6σ vom Mittelwert entfernt („Null-Fehler-Produktion“). Auch bei einer Verschiebung um 1,5σ bleiben Fehler höchst unwahrscheinlich.</div>
-<div class="twocol">
-<div><table style="font-size:8.8pt; margin-top:0">
-  <thead><tr><th>Sigma-Level</th><th>DPMO (= ppm)</th><th>fehlerfrei</th></tr></thead>
-  <tbody>
-    <tr><td>2</td><td>308 538</td><td>69,1 %</td></tr>
-    <tr><td>3</td><td>66 807</td><td>93,3 %</td></tr>
-    <tr><td>4</td><td>6 210</td><td>99,38 %</td></tr>
-    <tr><td>5</td><td>233</td><td>99,977 %</td></tr>
-    <tr class="hl"><td><b>6</b></td><td><b>3,4</b></td><td><b>99,99966 %</b></td></tr>
-  </tbody>
-</table></div>
-<div>
-<ul>
-  <li>Die meisten Unternehmen liegen im Schnitt bei <b>3σ–4σ</b>.</li>
-  <li>Beispiel: Bei ±4σ und einer Flugzeuglandung pro Tag würde etwa <b>alle 43 Jahre</b> eine Landung kritisch.</li>
-  <li>Bei Teilen mit mehreren Wertschöpfungsschritten gilt 6σ mit Drift = <b>3,4 ppm</b> (≙ 4,5σ ohne Drift).</li>
-  <li>Voraussetzung: <b>robuste, stabile Prozesse</b>, hoher Automatisierungsgrad, Standards.</li>
-</ul>
-</div>
-</div>
-<p class="src">Quelle: Folien K02, S. 18–23; Skript Kap. 2.3, S. 26–27; eigene Zusammenfassung (Word)</p>
+<p class="src">Quelle: Folien K02, S. 17 (nur für Reflexionsfrage 9); Skript Kap. 2.3, S. 26</p>
 
 <h3>2.4 KVP und Kaizen · 2.5 PDCA-Zyklus nach Deming</h3>
 <div class="box" id="g-kaizen"><b>Definition Kaizen / KVP:</b> Kaizen (jap.) = „Veränderung zum Besseren“: das Streben nach <b>kontinuierlicher Verbesserung in kleinen Schritten</b> als Geisteshaltung im täglichen Arbeitsleben. Deutsches Pendant: <b>KVP</b> (kontinuierlicher Verbesserungsprozess).</div>
@@ -212,8 +159,7 @@
   <div class="step"><span class="nr">A</span><b>Act</b><br><small>auswerten, standardisieren, neuen Zyklus starten</small></div>
 </div>
 <div class="box" id="g-pdca-zyklus"><b>Definition PDCA-Zyklus (Deming-Kreis):</b> Kreislauf der ständigen Verbesserung aus Plan – Do – Check – Act. Erfolgreiche Maßnahmen werden zum <b>Standard</b>, der durch einen neuen Plan wieder infrage gestellt wird. Ursprung bei Shewhart, bekannt gemacht durch Deming (ab 1950 in Japan, Deming-Prize seit 1951).</div>
-<p class="note">Praxis: Status von Fehlerabstell-Themen wird oft mit PDCA-Symbolen (Viertelkreisen) dokumentiert, z. B. bei Mercedes-Benz Powertrain.</p>
-<p class="src">Quelle: Folien K02, S. 24–31; Skript Kap. 2.4–2.5, S. 28; eigene Zusammenfassung (Word)</p>
+<p class="src">Quelle: Folien K02, S. 23–26 (Eingrenzung ★ S. 24, 25); Skript Kap. 2.4–2.5, S. 28</p>
 
 <h3>2.6 Qualitätspolitik</h3>
 <div class="twocol">
@@ -236,44 +182,9 @@
 </ul>
 </div>
 </div>
-<p class="note">Beispiel: Woodward L’Orange verspricht herausragende <b>SQDRC</b> (Safety, Quality, Delivery, Responsiveness, Cost). Alle Mitarbeitenden tragen Verantwortung, die Geschäftsführung stellt die Ressourcen bereit.</p>
-<h4>Wandel des Qualitätsverständnisses</h4>
-<table style="font-size:8.6pt">
-  <thead><tr><th>früher</th><th>ab ca. 1970 (AQL)</th><th>ab ca. 1980 (ppm)</th><th>ab ca. 1985 (SPC)</th><th>ab ca. 1990 (ISO 9000)</th><th>aktuell (TQM)</th></tr></thead>
-  <tbody>
-    <tr><td>sortieren</td><td>Fehleranteil begrenzen</td><td>null Fehler anstreben</td><td>fähige Prozesse beherrschen</td><td>System darlegen und nachweisen</td><td>Beherrschung aller Prozesse praktizieren</td></tr>
-    <tr><td colspan="2" style="background:#eaf1fb"><b>produktgerichtet</b> – Q-Kontrolle</td><td colspan="3" style="background:#fdf1e0"><b>prozess- und systemorientiert</b> – Q-Sicherung</td><td style="background:#e3f1ea"><b>unternehmensorientiert</b> – QM</td></tr>
-  </tbody>
-</table>
-<p class="src">Quelle: Folien K02, S. 32–36; Skript Kap. 2.6, S. 29–30; eigene Zusammenfassung (Word)</p>
-
-<h3>2.7 Missverständnisse zum QM</h3>
-<p>Sieben Missverständnisse nach Prof. Töpfer (Studie TU Dresden, 2011):</p>
-<table class="left" style="font-size:9pt">
-  <thead><tr><th style="width:4%"></th><th style="width:44%">Irrtum</th><th>Richtig ist …</th></tr></thead>
-  <tbody>
-    <tr><td class="k">1</td><td>QM liefert keinen Beitrag zur Wertsteigerung</td><td>QM <b>steigert den Unternehmenswert</b></td></tr>
-    <tr><td class="k">2</td><td>Null-Fehler-Qualität ist zu teuer</td><td>senkt Kosten, steigert Umsatz und Kundenbindung</td></tr>
-    <tr><td class="k">3</td><td>QM verändert nichts Wesentliches</td><td>QM treibt positive Veränderung an</td></tr>
-    <tr><td class="k">4</td><td>QM kann isoliert sein</td><td>QM koordiniert die Konzepte der Qualitätsorientierung im ganzen Unternehmen</td></tr>
-    <tr><td class="k">5</td><td>Qualität ist Sache des QM</td><td><b>Jeder</b> ist für die Qualität seiner Arbeit verantwortlich</td></tr>
-    <tr><td class="k">6</td><td>QM-Leute sind Bürokraten</td><td>manchmal notwendigerweise – aber Experten und Impulsgeber für Veränderung</td></tr>
-    <tr><td class="k">7</td><td>Gemessene = wahrgenommene Qualität</td><td>nur regelmäßiges <b>Kundenfeedback</b> zeigt die wahrgenommene Qualität</td></tr>
-  </tbody>
-</table>
-<p class="note">„Den Fortschritt verdanken die Menschen den Unzufriedenen.“ (Aldous Huxley)</p>
-<p class="src">Quelle: Folien K02, S. 37–39; Skript Kap. 2.7, S. 31; eigene Zusammenfassung (Word)</p>
+<p class="src">Quelle: Folien K02, S. 32 ★; Skript Kap. 2.6, S. 29</p>
 
 <h3>2.8 Rechtliche Aspekte</h3>
-<h4>Beispiele für mangelhafte Produktqualität</h4>
-<div class="cards" style="font-size:8.8pt">
-  <div class="card" style="border-color:#b3261e"><div class="hd" style="background:#b3261e">Boeing 737 Max 8</div><div class="bd"><p>2 Abstürze, 346 Tote. Fehler im Trimmsystem (MCAS). Flugverbot kostete fast 18 Mrd. $.</p></div></div>
-  <div class="card" style="border-color:#b3261e"><div class="hd" style="background:#b3261e">Samsung Galaxy Note 7</div><div class="bd"><p>Akkubrände (Design und Schweißfehler, Zeitdruck vor iPhone 7). Rückruf 2,2 Mio. Geräte, ca. 1,2 Mrd. €. Fehlerquote nur 14 ppm!</p></div></div>
-  <div class="card" style="border-color:#e08a1e"><div class="hd" style="background:#e08a1e">Mercedes A-Klasse</div><div class="bd"><p>Elchtest 1997 umgekippt. ESP serienmäßig (100 Mio. DM/Jahr). Offene Kommunikation → später Verkaufserfolg, ESP Branchenstandard.</p></div></div>
-  <div class="card" style="border-color:#b3261e"><div class="hd" style="background:#b3261e">Takata</div><div class="bd"><p>Billigerer Treibstoff (Ammoniumnitrat) → Airbag-Fehlauslösung, über 70 Mio. Rückrufe, mind. 15 Tote, Insolvenz 2017.</p></div></div>
-</div>
-<p>Resultat: Schaden an Menschen, Rückrufaktionen und hohe finanzielle Verluste für die Unternehmen.</p>
-
 <h4>Folgen fehlerhafter Produkte</h4>
 <div class="fig">
 <svg width="660" height="168" viewBox="0 0 660 168" xmlns="http://www.w3.org/2000/svg">
@@ -299,50 +210,11 @@
 <div class="caption">Strafrecht greift insbesondere bei <b>Körperverletzungsdelikten</b></div>
 </div>
 
-<h4>Verschuldensabhängige und -unabhängige Haftung</h4>
-<div class="twocol">
-<div class="fig" style="margin-top:0; flex:0 0 330px">
-<svg width="330" height="175" viewBox="0 0 330 175" xmlns="http://www.w3.org/2000/svg">
-  <g stroke="#888" stroke-width="1.3" fill="none">
-    <path d="M165,24 L165,32 L75,32 L75,42"/><path d="M165,32 L240,32 L240,42"/>
-    <path d="M75,74 L75,132"/><path d="M240,74 L240,82 L195,82 L195,90"/><path d="M240,82 L295,82 L295,90"/>
-    <path d="M195,108 L195,114 L170,114 L170,120"/><path d="M195,114 L220,114 L220,120"/>
-    <path d="M170,138 L170,146"/><path d="M220,138 L220,146"/><path d="M295,108 L295,146"/>
-  </g>
-  <rect x="115" y="6" width="100" height="18" rx="4" fill="#1f4e8c"/><text x="165" y="19" font-size="10" fill="#fff" text-anchor="middle">Fehlerfolge</text>
-  <rect x="10" y="42" width="130" height="32" rx="4" fill="#fdf1e0" stroke="#e08a1e"/><text x="75" y="55" font-size="9" text-anchor="middle">verschuldens-</text><text x="75" y="67" font-size="9" text-anchor="middle">unabhängige Haftung</text>
-  <rect x="180" y="42" width="130" height="32" rx="4" fill="#fbe5e3" stroke="#b3261e"/><text x="245" y="55" font-size="9" text-anchor="middle">verschuldens-</text><text x="245" y="67" font-size="9" text-anchor="middle">abhängige Haftung</text>
-  <rect x="155" y="90" width="80" height="18" rx="4" fill="#fbe5e3" stroke="#b3261e"/><text x="195" y="103" font-size="9" text-anchor="middle">Fahrlässigkeit</text>
-  <rect x="265" y="90" width="60" height="18" rx="4" fill="#fbe5e3" stroke="#b3261e"/><text x="295" y="103" font-size="9" text-anchor="middle">Vorsatz</text>
-  <rect x="148" y="120" width="44" height="18" rx="4" fill="#fff" stroke="#b3261e"/><text x="170" y="133" font-size="9" text-anchor="middle">leicht</text>
-  <rect x="198" y="120" width="44" height="18" rx="4" fill="#fff" stroke="#b3261e"/><text x="220" y="133" font-size="9" text-anchor="middle">grob</text>
-  <rect x="5" y="132" width="140" height="36" rx="4" fill="#e08a1e"/><text x="75" y="147" font-size="9" fill="#fff" text-anchor="middle">Gefährdungshaftung</text><text x="75" y="160" font-size="9" fill="#fff" text-anchor="middle">(Produkthaftung) – ProdHaftG</text>
-  <rect x="150" y="146" width="175" height="24" rx="4" fill="#b3261e"/><text x="237" y="162" font-size="9" fill="#fff" text-anchor="middle">Deliktische Haftung – BGB</text>
-</svg>
-</div>
-<div>
-<div class="box" id="g-produkthaftung" style="margin-top:0"><b>Definition Produkthaftung (ProdHaftG):</b> <b>Verschuldensunabhängige</b> Haftung des Herstellers für Folgeschäden durch fehlerhafte Produkte – an einer <b>Person</b> (Tod, Körper, Gesundheit) oder an einer <b>anderen Sache</b> als dem Produkt selbst (privat genutzt).</div>
+<div class="box" id="g-produkthaftung"><b>Definition Produkthaftung (ProdHaftG):</b> <b>Verschuldensunabhängige</b> Haftung des Herstellers für Folgeschäden durch fehlerhafte Produkte – an einer <b>Person</b> (Tod, Körper, Gesundheit) oder an einer <b>anderen Sache</b> als dem Produkt selbst (privat genutzt).</div>
 <div class="box" id="g-deliktische-haftung"><b>Definition Deliktische Haftung (BGB):</b> <b>Verschuldensabhängig</b> (Fahrlässigkeit oder Vorsatz). Das Unternehmen haftet für seine Mitarbeitenden, bei Organisationsverschulden auch die Geschäftsführung (z. B. Brand ohne Organisationsplan und Feuerlöscher).</div>
-</div>
-</div>
-<ul>
-  <li><b>Grundsatz:</b> Die geschädigte Person muss die Pflichtverletzung (mind. Fahrlässigkeit) beweisen – gegenüber großen Unternehmen kaum möglich.</li>
-  <li>Daher <b>Beweislastumkehr</b>: Der Schädiger muss beweisen, dass er alle Pflichten erfüllt hat (Entlastungsbeweis).</li>
-  <li>Ein gültiges <b>QM-Zertifikat</b> kann den entscheidenden Nachweis liefern, dass Organisations- und Sorgfaltspflichten nicht verletzt wurden.</li>
-</ul>
-<table class="left" style="font-size:8.8pt">
-  <thead><tr><th style="width:18%">ProdHaftG</th><th>Kerninhalt (sinngemäß)</th></tr></thead>
-  <tbody>
-    <tr><td class="k">§ 1 Haftung</td><td>Hersteller ersetzt Schäden durch Produktfehler (Tod, Körper, Gesundheit, andere privat genutzte Sache). <b>Ausgeschlossen</b> u. a., wenn Produkt nicht in Verkehr gebracht, Fehler beim Inverkehrbringen noch nicht vorhanden, zwingende Rechtsvorschriften eingehalten oder Fehler nach <b>Stand von Wissenschaft und Technik</b> nicht erkennbar war.</td></tr>
-    <tr><td class="k">§ 3 Fehler</td><td>Produkt bietet nicht die Sicherheit, die man unter Berücksichtigung von Darbietung, erwartbarem Gebrauch und Zeitpunkt des Inverkehrbringens berechtigterweise erwarten kann. Ein später verbessertes Produkt macht das alte nicht fehlerhaft.</td></tr>
-    <tr><td class="k">§ 4 Hersteller</td><td>Wer End-, Teilprodukt oder Grundstoff herstellt, wer seinen Namen/seine Marke anbringt, wer in den EWR importiert. Ist kein Hersteller feststellbar, gilt jeder Lieferant als Hersteller (außer er benennt ihn binnen eines Monats).</td></tr>
-  </tbody>
-</table>
-
 <h4>Spezialfall Produzentenhaftung <span class="tag">prüfungsrelevant</span></h4>
 <div class="box" id="g-produzentenhaftung"><b>Definition Produzentenhaftung:</b> Spezialfall der <b>deliktischen Haftung</b>: Die schädigende Handlung ist die Herstellung bzw. das Inverkehrbringen eines fehlerhaften Produkts. Es gilt <b>Beweislastumkehr</b> – der Produzent muss sich entlasten. Kernsatz: Der Hersteller muss <b>alle erforderlichen und zumutbaren Vorkehrungen</b> treffen, um Schäden durch sein Produkt zu vermeiden.</div>
 <div class="box" id="g-verkehrssicherungspflicht"><b>Definition Verkehrssicherungspflicht:</b> Wer eine Gefahrenquelle schafft oder beherrscht oder gefährliche Sachen in Verkehr bringt, muss alle Vorkehrungen gegen <b>voraussehbare Gefahren</b> bei bestimmungsgemäßer Benutzung treffen (gesetzlich nicht geregelt, Einzelfall-Rechtsprechung).</div>
-<p>Die geschädigte Person muss: Schaden nach Art und Umfang benennen · Produktfehler ermitteln · objektive Verletzung einer Verkehrssicherungspflicht nachweisen · Ursache-Wirkungs-Zusammenhang herstellen.</p>
 <div class="cards" style="font-size:8.8pt">
   <div class="card" style="border-color:#1f4e8c"><div class="hd" style="background:#1f4e8c">① Konstruktionsfehler</div><div class="bd"><p><b>Fehler:</b> Produkt erfüllt schon nach seiner Konzeption nicht die berechtigten Sicherheitserwartungen.</p><p><b>Vorbeugung:</b> Stand von Wissenschaft und Technik, Erprobung unter Anwendungsbedingungen (Validierung), vollständige Zeichnungen, Fertigungs-, Montage- und Prüfpläne.</p></div></div>
   <div class="card" style="border-color:#1f4e8c"><div class="hd" style="background:#1f4e8c">② Fabrikationsfehler</div><div class="bd"><p><b>Fehler:</b> einzelne Stücke weichen planwidrig von der vereinbarten Beschaffenheit ab.</p><p><b>Vorbeugung:</b> Aufzeichnungen und Nachweise zu Fertigung, Montage, Prüfung, Überwachung – <b>10 Jahre</b> aufbewahren (§ 13 ProdHaftG).</p></div></div>
@@ -350,7 +222,7 @@
   <div class="card" style="border-color:#1f4e8c"><div class="hd" style="background:#1f4e8c">④ Produktbeobachtung</div><div class="bd"><p><b>Fehler:</b> Risiken im Gebrauch werden nicht erkannt, nötige Warnung oder Rückruf bleibt aus.</p><p><b>Vorbeugung:</b> Markt über Fachpresse, Verkauf und Service beobachten; ggf. Warnhinweis, Änderung, Rückruf.</p></div></div>
 </div>
 
-<h4>Gewährleistung, Garantie und Mängel</h4>
+<h4>Gewährleistung und Garantie</h4>
 <table class="left" style="font-size:9pt">
   <thead><tr><th style="width:15%"></th><th>Gewährleistung</th><th>Garantie</th></tr></thead>
   <tbody>
@@ -360,21 +232,24 @@
     <tr><td class="k">Ziel</td><td>Schutz des Käufers</td><td>Vertrauen in Produkt bzw. Hersteller stärken</td></tr>
   </tbody>
 </table>
-<div class="twocol">
-<div class="box" id="g-sachmangel" style="margin-top:0"><b>Definition Sachmangel (§ 434 BGB):</b> Sache hat bei Gefahrübergang nicht die vereinbarte Beschaffenheit. Dazu zählen auch Eigenschaften aus Werbeaussagen, unsachgemäße Montage oder mangelhafte Montageanleitung, Falsch- und Zuweniglieferung.</div>
-<div class="box" id="g-rechtsmangel" style="margin-top:0"><b>Definition Rechtsmangel (§ 435 BGB):</b> Dritte können Rechte an der Sache gegen den Käufer geltend machen, die nicht im Kaufvertrag übernommen wurden (z. B. falscher Grundbucheintrag).</div>
-</div>
 <div class="steps">
   <div class="step"><span class="nr">1</span><b>Nacherfüllung</b><br><small>Mangel beseitigen oder neue Sache liefern (§ 439) – Vorrang</small></div><div class="sarr">→</div>
   <div class="step"><span class="nr">2</span><b>Minderung oder Rücktritt</b><br><small>erst wenn Nachbesserung nach Fristsetzung 2× fehlschlägt (§§ 440, 441)</small></div><div class="sarr">+</div>
   <div class="step"><span class="nr">3</span><b>Schadensersatz</b><br><small>§§ 280 ff. BGB</small></div>
 </div>
-<ul>
-  <li>Sach- und Rechtsmängel werden bei den Rechtsfolgen <b>gleich behandelt</b>.</li>
-  <li><b>Verjährung:</b> 2 Jahre ab Kauf (gebrauchte Sachen mind. 1 Jahr, Baustoffe 5 Jahre).</li>
-  <li><b>Beweislast:</b> In den ersten <b>12 Monaten</b> wird vermutet, dass der Mangel schon beim Kauf bestand – der Verkäufer muss das Gegenteil beweisen.</li>
-</ul>
+<p class="src">Quelle: Folien K02, S. 45–63 (Eingrenzung ★ S. 45, 53, 54, 62, 63); Skript Kap. 2.8</p>
 
-<h4>Wer haftet?</h4>
-<p>Ersatzpflichtig ist zunächst der <b>Hersteller</b>, aber auch verantwortlich handelnde <b>Personen</b> (Geschäftsleitung, leitende Mitarbeitende). Beispiel: Ingenieur Peter Emsig erkennt einen Fehler in der Bremselektronik und meldet ihn nicht → er kann persönlich und unbegrenzt auf Schadensersatz verklagt werden. In der Praxis richten sich Ansprüche meist gegen das Unternehmen (Liquidität, Versicherung, leichtere Beweisführung).</p>
-<p class="src">Quelle: Folien K02, S. 40–65; Skript Kap. 2.8, S. 31–40; eigene Zusammenfassung (Word)</p>
+<div class="box"><b>Reflexionsfragen K02 (★ nur Teil 1, Fragen 1–9):</b>
+<ol style="margin:2pt 0 0 0">
+  <li>Qualität-Kosten-Zeit-Dreieck beschreiben. Warum früher „Spannungsdreieck“, heute „Wirkungsdreieck“?</li>
+  <li>Was besagt die Zehnerregel?</li>
+  <li>Was ist ein interner Kunde?</li>
+  <li>Was versteht man unter interner Kundenorientierung?</li>
+  <li>Je zwei interne und externe Kunden im eigenen Unternehmen nennen.</li>
+  <li>Lückentext: „Interne Kundenorientierung ist die Voraussetzung für eine wirkungsvolle <b>externe</b> Kundenorientierung.“</li>
+  <li>Kano-Modell erläutern (mit Skizze) und je ein Beispiel für Grund-, Leistungs- und Begeisterungsanforderung nennen.</li>
+  <li>Richtig oder falsch? a) Fehlen Grund- und Begeisterungseigenschaften → starke Unzufriedenheit (<b>falsch</b>: Grund- und Leistungsanforderungen). b) Begeisterung wird mit der Zeit zu Leistung und Grund (<b>richtig</b>). c) Kundenbindung nur durch Leistungsanforderungen (<b>falsch</b>: durch Begeisterung).</li>
+  <li>Was versteht man unter einer Null-Fehler-Strategie?</li>
+</ol>
+<p class="note" style="margin:2pt 0 0 0">Die Fragen 10–22 (Six Sigma, Missverständnisse, Haftungsdetails, Fristen) tragen keinen Stern.</p></div>
+<p class="src">Quelle: Folien K02, S. 65 ★ (S. 66 ohne Stern)</p>

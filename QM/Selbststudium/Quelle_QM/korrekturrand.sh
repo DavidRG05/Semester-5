@@ -5,7 +5,7 @@
 # Finale Version ohne Rand: bash $H/scripts/build.sh <quellordner> <ziel.pdf>
 set -euo pipefail
 Q="$(cd "$(dirname "$0")" && pwd)"; Z="$1"; R="${2:-80}"
-H="$HOME/.claude/skills/handschrift-zu-druckschrift/scripts"
+H="${H_SKILL:-$HOME/.claude/skills/handschrift-zu-druckschrift/scripts}"
 mkdir -p "$(dirname "$Z")"; ZA="$(cd "$(dirname "$Z")" && pwd)/$(basename "$Z")"
 bash "$H/build.sh" "$Q" "$Q/.a4_tmp.pdf" >/dev/null; rm -f "$Q/.a4_tmp.pdf"
 W=$((210 + R)); MR=$((17 + R))

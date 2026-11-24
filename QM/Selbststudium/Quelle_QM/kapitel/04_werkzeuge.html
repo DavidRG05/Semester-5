@@ -2,13 +2,17 @@
 
 <h3>4.1 Einleitung und Übersicht</h3>
 <div class="box red"><b>Gemeinsames Ziel aller Q-Werkzeuge:</b> ein Endprodukt, das den Kunden zufriedenstellt, mit angemessenem Aufwand bereitstellen und die eigene Wirtschaftlichkeit sichern. Welche Werkzeuge sinnvoll sind, hängt von Markt, Stückzahl und Kundenanforderungen ab.</div>
-<p>Werkzeuge entfalten ihre Wirkung erst <b>im Zusammenspiel</b>: eine (Team-)Aufgabe, ein systematisches Vorgehen, aufeinander aufbauender Einsatz mehrerer Werkzeuge, Kreativität und Fachwissen der Beteiligten sowie das Beachten von Widerständen. Eine mögliche Ordnung ist die Zuordnung zum PDCA-Zyklus:</p>
-<div class="cards" style="font-size:8.8pt">
-  <div class="card" style="border-color:#1f4e8c"><div class="hd" style="background:#1f4e8c">Plan – Qualitätsplanung</div><div class="bd"><p>Qualität von Produkten und Prozessen planen (z. B. QFD, FMEA, DoE)</p></div></div>
-  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">Do – Realisierung</div><div class="bd"><p>Produkte realisieren oder den Prozess unterstützen (z. B. Poka Yoke, 5S)</p></div></div>
-  <div class="card" style="border-color:#e08a1e"><div class="hd" style="background:#e08a1e">Check – Auswertung</div><div class="bd"><p>Prozesse und Ergebnisse prüfen (z. B. Q7, SPC, Audit)</p></div></div>
-  <div class="card" style="border-color:#b3261e"><div class="hd" style="background:#b3261e">Act – Verbesserung</div><div class="bd"><p>Potenziale finden und umsetzen (z. B. 8D, Six Sigma, KVP)</p></div></div>
-</div>
+<h4>Übersicht: Methoden im Produktlebenszyklus</h4>
+<table class="left" style="font-size:8.6pt">
+  <thead><tr><th style="width:22%">Phase</th><th>typische Methoden</th></tr></thead>
+  <tbody>
+    <tr><td class="k">Definition, Entwicklung/Konstruktion</td><td>QFD, System-FMEA, K-FMEA, Design Review, Fehlerbaumanalyse (FTA), ESI (Early Supplier Involvement), DoE</td></tr>
+    <tr><td class="k">Produktionsplanung</td><td>P-FMEA, ESI, DoE, Lieferantenbewertung, MFU/PFU/MSA (Fähigkeitsuntersuchungen)</td></tr>
+    <tr><td class="k">Produktion und Prüfung</td><td>Stichproben- bzw. 100-%-Prüfung, SPC (statistische Prozesskontrolle)</td></tr>
+    <tr><td class="k">Nutzung</td><td>Reklamationsbearbeitung, Felddatenauswertung</td></tr>
+    <tr><td class="k">durchgängig</td><td><b>Werkzeuge:</b> die 7 elementaren Q-Werkzeuge (Q7) · <b>Prinzip:</b> Poka Yoke / Error-proofed Design</td></tr>
+  </tbody>
+</table>
 
 <h3>4.2 Motivation zum Einsatz von Q-Werkzeugen</h3>
 <div class="twocol">
@@ -28,7 +32,7 @@
 <div class="box red"><b>Merke:</b> Je früher und je genauer Fehler gefunden werden, desto geringer die Fehlerbehebungskosten. Dazu braucht es objektiv messbare Größen, die ausgewertet und dokumentiert werden.</div>
 </div>
 </div>
-<p class="src">Quelle: Folien K04, S. 4–13; Skript Kap. 4.1–4.2, S. 53–55</p>
+<p class="src">Quelle: Folien K04, S. 4–12 (Eingrenzung ★ S. 9, 11); Skript Kap. 4.1–4.2, S. 53–55</p>
 
 <h3>4.3 Die 7 elementaren Q-Werkzeuge (Q7)</h3>
 <p>Von der Gruppe um <b>Kaoru Ishikawa</b> zusammengestellt: leicht verständlich, arbeiten vorwiegend mit Zahlen, einfach im Team anwendbar und in jeder Phase des Produktlebenszyklus nutzbar (statt Flussdiagramm wird manchmal Brainstorming genannt).</p>
@@ -88,20 +92,6 @@
   </tbody>
 </table>
 
-<h4>Pareto-Beispiel: Fehlerursachen Winkeltrieb</h4>
-<div class="fig">
-<svg width="620" height="160" viewBox="0 0 620 160" xmlns="http://www.w3.org/2000/svg">
-  <line x1="40" y1="120" x2="580" y2="120" stroke="#333"/><line x1="40" y1="120" x2="40" y2="10" stroke="#333"/>
-  <g fill="#1f4e8c"><rect x="50" y="42" width="50" height="78"/><rect x="108" y="62" width="50" height="58"/><rect x="166" y="94" width="50" height="26"/><rect x="224" y="106" width="50" height="14"/><rect x="282" y="112" width="50" height="8"/><rect x="340" y="114" width="50" height="6"/><rect x="398" y="116" width="50" height="4"/><rect x="456" y="118" width="50" height="2"/><rect x="514" y="118" width="50" height="2"/></g>
-  <polyline points="75,42 133,26 191,19 249,16 307,14 365,12 423,11 481,10.5 539,10" fill="none" stroke="#b3261e" stroke-width="2"/>
-  <g font-size="9" text-anchor="middle" fill="#fff" font-weight="bold"><text x="75" y="58">39 %</text><text x="133" y="78">29 %</text><text x="191" y="110">13 %</text></g>
-  <g font-size="8.4" text-anchor="middle"><text x="75" y="132">Rost</text><text x="133" y="132">Maßabweich.</text><text x="191" y="132">fehlende</text><text x="191" y="142">Dokument.</text><text x="249" y="132">Transport-</text><text x="249" y="142">schaden</text><text x="307" y="132">Oberfläche</text><text x="365" y="132">Beschädig.</text><text x="423" y="132">porös</text><text x="481" y="132">Funktion</text><text x="539" y="132">Risse</text></g>
-  <path d="M40,120 L40,120" /><line x1="160" y1="154" x2="40" y2="154" stroke="#2e7d5b" stroke-width="2"/>
-  <text x="168" y="157" font-size="9" fill="#2e7d5b">2 von 9 Ursachen ≈ 68 % aller fehlerhaften Teile → hier ansetzen</text>
-  <text x="560" y="24" font-size="9" fill="#b3261e" text-anchor="end">Summenkurve</text>
-</svg>
-</div>
-
 <h4>Ishikawa-Diagramm (Ursache-Wirkungs-Diagramm)</h4>
 <div class="fig">
 <svg width="660" height="200" viewBox="0 0 660 200" xmlns="http://www.w3.org/2000/svg">
@@ -121,21 +111,13 @@
 <div class="caption">Ishikawa mit den <b>5M</b> am Übungsbeispiel „Pizza in FN kalt geliefert“ (Ursachen beispielhaft ergänzt)</div>
 </div>
 <div class="box" id="g-ishikawa-diagramm"><b>Definition Ishikawa-Diagramm:</b> Werkzeug zur Fehleranalyse, das mögliche Ursachen eines Problems (Wirkung im „Kopf“) strukturiert als Gräten nach Hauptgruppen darstellt – meist <b>5M: Mensch, Maschine, Methode, Material, Mitwelt</b> (oft ergänzt um Messung, Management).</div>
-<div class="steps" style="font-size:8.8pt">
-  <div class="step"><span class="nr">1</span><b>Problem beschreiben</b><br><small>Ort, Zeit, Inhalt, Ausmaß</small></div><div class="sarr">→</div>
-  <div class="step"><span class="nr">2</span><b>in den Kopf schreiben</b><br><small>für alle sichtbar</small></div><div class="sarr">→</div>
-  <div class="step"><span class="nr">3</span><b>Kategorien</b><br><small>meist 5M</small></div><div class="sarr">→</div>
-  <div class="step"><span class="nr">4</span><b>Ursachen sammeln</b><br><small>Brainstorming</small></div><div class="sarr">→</div>
-  <div class="step"><span class="nr">5</span><b>zuordnen</b><br><small>„Warum?“ → Nebenursachen</small></div><div class="sarr">→</div>
-  <div class="step"><span class="nr">6</span><b>gewichten</b><br><small>Prioritäten setzen</small></div>
-</div>
-<p class="src">Quelle: Folien K04, S. 15–33, 105; Skript Kap. 4.3, S. 55–63</p>
+<p class="src">Quelle: Folien K04, S. 15–32 (Eingrenzung ★ S. 15–17, 19, 22, 28–30, 32); Skript Kap. 4.3, S. 55–63</p>
 
 <h3>4.4 Weitere Q-Werkzeuge</h3>
 <div class="twocol">
 <div>
 <div class="box" id="g-gemba" style="margin-top:0"><b>Definition Gemba („Go &amp; See“):</b> jap. „Ort des Geschehens“. Informationen direkt dort holen, wo ein Problem entsteht – ungefilterte Echtzeit-Information statt Annahmen am Schreibtisch. Toyota: „Go see, ask why, show respect.“</div>
-<p>Setzt voraus, dass das <b>Management</b> regelmäßig vor Ort ist (<b>Gemba-Walk</b>). Praxisbeispiel 5M-Gemba-Walk (Fa. Kugler) mit Checkliste: <b>M1</b> Mitarbeitende beteiligen · <b>M2</b> Material bewirtschaften · <b>M3</b> Maschinen instand halten · <b>M4</b> Methoden entwickeln · <b>M5</b> Medien einsetzen – Ziel: Fehler und Verschwendung im dokumentierten Prozess vermeiden.</p>
+<p>Setzt voraus, dass das <b>Management</b> regelmäßig vor Ort ist (<b>Gemba-Walk</b>): Thema wählen → Team vorbereiten (alle einbeziehen, KVP) → dort sein, wo der Materialfluss ist → Fokus auf den <b>Prozess</b>, nicht auf die Mitarbeitenden → Beobachtungen dokumentieren → Ergebnisse nachverfolgen. Respektvoller Umgang mit den Mitarbeitenden ist Pflicht.</p>
 </div>
 <div>
 <div class="box" id="g-5-why" style="margin-top:0"><b>Definition 5-Why:</b> Fragetechnik, bei der eine Antwort so lange mit „Warum?“ hinterfragt wird (nicht starr 5-mal), bis die <b>Kernursache (root cause)</b> statt nur des Symptoms gefunden ist. Noch besser: <b>3 × 5 Why</b> (Entstehung, Nicht-Entdeckung, Nicht-Verhinderung).</div>
@@ -160,7 +142,6 @@
 <div class="twocol">
 <div>
 <div class="box" id="g-fehlerbaumanalyse" style="margin-top:0"><b>Definition Fehlerbaumanalyse (FTA):</b> Vom <b>unerwünschten Ereignis</b> ausgehend werden in einer <b>Rückwärtssuche</b> alle Ursachen als Baum mit UND-/ODER-Verknüpfungen (Boolesche Algebra) dargestellt. Damit lässt sich auch die Ausfallwahrscheinlichkeit eines Systems bestimmen.</div>
-<p class="note">Entwickelt Anfang der 1960er von H. A. Watson (Bell Labs) für die Minuteman-Rakete; später Luftfahrt, Kernkraftwerke.</p>
 <div class="box" id="g-radar-diagramm"><b>Radar-Diagramm (Spinnennetz):</b> kreisförmiges Vergleichsdiagramm mit Achsen wie Radspeichen; Werte werden zu einer geschlossenen Kurve verbunden – gut, um auffällige Werte oder Profile zu vergleichen.</div>
 </div>
 <div class="fig" style="margin-top:0">
@@ -180,12 +161,11 @@
 <div class="caption">FTA am Beispiel „Suppe kochen“ (vereinfacht)</div>
 </div>
 </div>
-<p class="src">Quelle: Folien K04, S. 35–46; Skript Kap. 4.4, S. 63–66</p>
+<p class="src">Quelle: Folien K04, S. 36–46 (Eingrenzung ★ S. 36, 37, 41, 44; Radar-Diagramm für Reflexionsfrage 11); Skript Kap. 4.4, S. 63–66</p>
 
 <h3>4.5 Dokumentation der Fehleranalyse</h3>
-<p>Das Problem in der Praxis ist selten ein Mangel an Methoden, sondern <b>zu schnelle Maßnahmen</b>: oberflächliche Analyse → Symptombeseitigung → teure Wiederholfehler. Abhängig vom Umfang dokumentiert man mit:</p>
 <div class="cards" style="font-size:8.8pt">
-  <div class="card" style="border-color:#1f4e8c"><div class="hd" style="background:#1f4e8c">4D-Blatt</div><div class="bd"><p>schnelle, standardisierte Information des <b>Managements</b> über ein Qualitätsproblem auf einer Seite (Beispiel Mercedes-Benz Powertrain)</p></div></div>
+  <div class="card" style="border-color:#1f4e8c"><div class="hd" style="background:#1f4e8c">4Q-Blatt</div><div class="bd"><p>schnelle, standardisierte Information des <b>Managements</b> über ein Qualitätsproblem auf einer Seite (Beispiel Mercedes-Benz Powertrain)</p></div></div>
   <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">Problemlösungsblatt</div><div class="bd"><p><b>firmenintern</b>, oft A3 im Shopfloor; verknüpft mehrere Tools in fester Reihenfolge und erzwingt die Analyse, <b>bevor</b> Maßnahmen beschlossen werden; Maßnahmen bleiben im Fokus, bis ihre Wirksamkeit belegt ist</p></div></div>
   <div class="card" style="border-color:#b3261e"><div class="hd" style="background:#b3261e">8D-Report</div><div class="bd"><p>Standard im <b>Reklamationsmanagement</b> zwischen Kunde und Lieferant (VDA-Rotband „8D“); auch intern nutzbar; vertrauensbildend</p></div></div>
 </div>
@@ -207,27 +187,7 @@
 </svg>
 <div class="caption"><b>Die 8 Disziplinen</b> eines 8D-Reports</div>
 </div>
-<div class="box red"><b>Merke:</b> Den <b>Mitarbeitenden</b> als Ursache zu nennen, ist zu einfach – immer auch ein mögliches <b>Organisationsverschulden</b> prüfen (Kap. 3.3). Eine menschliche 100-%-Prüfung ist keine nachhaltige Abstellmaßnahme: Statistisch schlüpft bei 10 gefundenen n.i.O.-Teilen eines durch. Umsetzung einer Maßnahme ist <b>kein Beleg</b> für ihre Wirksamkeit.</div>
-<div class="twocol">
-<div>
-<p><b>Typische Probleme mit 8D-Reports (MTU, 100 Lieferanten-8Ds, 2009):</b></p>
-<ul>
-  <li><b>Inhalt:</b> unvollständig, nur offensichtliche Ursachen, Maßnahmen nicht detailliert</li>
-  <li><b>Handling:</b> nicht termingerecht, keine Analyse durch den Kunden, keine Terminüberwachung</li>
-</ul>
-<div class="box" id="g-beschwerdeparadoxon"><b>Definition Beschwerdeparadoxon:</b> Kunden, deren Reklamation <b>sehr gut</b> bearbeitet wurde, sind danach zufriedener als Kunden ohne Reklamation; schlecht bearbeitete Reklamationen machen unzufriedener. Ein guter 8D ist die <b>Visitenkarte des Lieferanten</b>.</div>
-</div>
-<div class="fig" style="margin-top:0">
-<svg width="300" height="150" viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg">
-  <line x1="30" y1="120" x2="290" y2="120" stroke="#333"/><line x1="30" y1="120" x2="30" y2="10" stroke="#333"/>
-  <rect x="45" y="50" width="60" height="70" fill="#9a9a9a"/><rect x="125" y="22" width="60" height="98" fill="#2e7d5b"/><rect x="205" y="88" width="60" height="32" fill="#b3261e"/>
-  <g font-size="8.6" text-anchor="middle"><text x="75" y="132">keine</text><text x="75" y="143">Reklamation</text><text x="155" y="132">Reklamation sehr</text><text x="155" y="143">gut bearbeitet</text><text x="235" y="132">Reklamation schlecht</text><text x="235" y="143">bearbeitet</text></g>
-  <text x="16" y="66" font-size="8.6" text-anchor="middle" transform="rotate(-90 16 66)">Zufriedenheit</text>
-</svg>
-<div class="caption">Beschwerdeparadoxon (qualitativ)</div>
-</div>
-</div>
-<p class="src">Quelle: Folien K04, S. 48–58; Skript Kap. 4.5, S. 66–74</p>
+<p class="src">Quelle: Folien K04, S. 49–58 (Eingrenzung ★ S. 51, 54; Problemlöse- und 4Q-Blatt für Reflexionsfragen 13–14); Skript Kap. 4.5</p>
 
 <h3>4.6 Audit <span class="tag">wichtig (!)</span></h3>
 <div class="box" id="g-audit"><b>Definition Audit:</b> Besondere Form der Prüfung, bei der festgestellt wird, inwieweit eine Einheit (Produkt, Prozess, System) die an sie gestellten <b>Forderungen erfüllt</b>. Auditoren sind vom auditierten Bereich <b>unabhängig</b>. Ergebnisse zeigen Verbesserungsbedarf und sind Startpunkt für KVP. Leitfaden: <b>DIN EN ISO 19011</b>; risikobasiert auf kritische Prozesse fokussiert.</div>
@@ -250,16 +210,6 @@
 </table>
 <p class="note">Beides zusammen ergibt die <b>Qualitätsfähigkeit</b>.</p>
 </div>
-<div>
-<h4>VDA 6.3 Prozessaudit: P1–P7</h4>
-<table class="left" style="font-size:8.6pt; margin-top:0">
-  <tbody>
-    <tr><td class="k" style="width:12%">P1</td><td>Potenzialanalyse (neue Lieferanten, Technologien)</td></tr>
-    <tr><td class="k">P2–P4</td><td>Projektmanagement, Planung und Realisierung der Produkt- und Prozessentwicklung</td></tr>
-    <tr><td class="k">P5–P7</td><td>Lieferantenmanagement, Prozessanalyse Produktion, Kundenbetreuung/Service → Serie</td></tr>
-  </tbody>
-</table>
-</div>
 </div>
 <div class="box" id="g-layered-process-audit"><b>Definition Layered Process Audit (LPA):</b> Besondere Form des Prozessaudits (AIAG): kurze, häufige (oft tägliche) Überprüfung direkt am Arbeitsplatz durch <b>alle Führungsebenen (Layer)</b> nach festem Zeitplan, ob die entscheidenden Arbeitsschritte nach Standard ausgeführt werden – z. B. per <b>5-Cycle-Check</b> (5 Arbeitszyklen beobachten, dann den Werker befragen). Ursprung ca. 2000 bei DaimlerChrysler in Kokomo (Idee von Toyota).</div>
 <p><b>Nutzen von LPAs:</b> systematische Ursachen werden erkannt · mehr Prozessverständnis · mehr Verantwortung bei Mitarbeitenden und Führung · Fokus der Ursachenanalyse wechselt vom Menschen zu Organisation und Prozess · Standards werden eindeutig definiert · andere interne Audits teilweise ersetzbar.</p>
@@ -271,72 +221,11 @@
   <div class="step"><span class="nr">3</span><b>Durchführung vor Ort</b><br><small>Einführungsgespräch, Begehung, Interviews, Feststellungen, Abschlussgespräch</small></div><div class="sarr">→</div>
   <div class="step"><span class="nr">4</span><b>Nachbereitung</b><br><small>Bericht verteilen, Korrekturmaßnahmen verfolgen und verifizieren, ggf. Re-Audit</small></div>
 </div>
-<div class="twocol">
-<div><table style="font-size:8.6pt; margin-top:0">
-  <thead><tr><th>Punkte</th><th>Bedeutung</th></tr></thead>
-  <tbody>
-    <tr><td><b>10</b></td><td class="l">Vorgaben werden eingehalten</td></tr>
-    <tr><td><b>8</b></td><td class="l">Prozessschwächen, aber sofort erkannt und beseitigt</td></tr>
-    <tr><td><b>6</b></td><td class="l">Prozessstörungen, nicht prozesssicher</td></tr>
-    <tr><td><b>4</b></td><td class="l">nicht prozesssicher, Prozessfähigkeit nicht erreicht</td></tr>
-    <tr><td><b>0</b></td><td class="l">Anlagen ungeeignet, Reklamationen zu erwarten</td></tr>
-  </tbody>
-</table></div>
-<div>
-<table style="font-size:8.6pt; margin-top:0">
-  <thead><tr><th>Stufe</th><th>Erfüllungsgrad</th></tr></thead>
-  <tbody><tr><td style="color:#2e7d5b"><b>A</b></td><td>96–100 %</td></tr><tr><td><b>AB</b></td><td>90–95 %</td></tr><tr><td style="color:#e08a1e"><b>B</b></td><td>80–89 %</td></tr><tr><td style="color:#b3261e"><b>C</b></td><td>&lt; 80 %</td></tr></tbody>
-</table>
-</div>
-</div>
-<div class="box" id="g-abweichung"><b>Definition Abweichung (Audit):</b> tatsächlich <b>nachweisbare Feststellung</b>, z. B. nicht erfüllte Norm- oder Kundenforderungen, ungeeignete Vorgaben, Tätigkeiten nicht nach Vorgabe ausgeführt. Häufig bei Zertifizierungen: Projektmanagement, Managementbewertung, Kundenzufriedenheit, Dokumentenlenkung.</div>
-<div class="twocol">
-<div>
-<p><b>Auditor:</b> trifft Feststellungen und gibt Rückmeldung – präsentiert <b>keine Lösungen</b> (die erarbeiten die Fachverantwortlichen selbst). Prinzipien: Integrität · sachliche Darstellung · Sorgfalt · Vertraulichkeit · Unabhängigkeit · nachweisbasiert · risikobasiert.</p>
-<p><b>Fragetechnik:</b> Normforderung in kleine Interviewfragen zerlegen. <b>Offene W-Fragen</b> stellen; geschlossene Fragen nur zur Verständnisprüfung; <b>Suggestivfragen verboten</b>.</p>
-</div>
-<div class="box" style="margin-top:0"><b>Fallbeispiel Qualitätsaudit (Gruppenergebnis):</b><br>
-• sachlich bleiben, Bediener nicht beschuldigen<br>
-• offene Fragen: „Woher wissen Sie, was Sie wie oft prüfen?“, „Was ist in der roten Box?“<br>
-• Nachweise sammeln: Kalibrierstatus der Messuhr, Prüfaufzeichnungen, Stand von Zeichnung und Arbeitsplan<br>
-• größtes Risiko zuerst: defekte Messuhr sofort melden<br>
-• einordnen: fehlender Prüfplan, defektes Messmittel = <b>Abweichung</b>; rote Box ohne Kennzeichnung = Vermischungsgefahr; Unordnung = Hinweis; offener Bediener = positiv</div>
-</div>
-<p class="src">Quelle: Folien K04, S. 60–81 (Notizen S. 61–72); Skript Kap. 4.6, S. 75–81; Audit_Fallbeispiel_kurz.pdf</p>
+<p class="src">Quelle: Folien K04, S. 60–75 (Eingrenzung ★ S. 61–65, 70, 72–75); Skript Kap. 4.6, S. 75–81</p>
 
 <h3>4.7 Six Sigma (Methode)</h3>
-<p>Six Sigma ist neben dem Qualitätsziel (Kap. 2.3) ein <b>systematisches Vorgehen zur Prozessverbesserung</b>, entwickelt bei Motorola (ab 1979): Wer in der Produktion viele Fehler korrigieren muss, hat später Frühausfälle beim Kunden → Fehlerrate schon in der Produktion senken, gestützt auf Messdaten.</p>
-<div class="steps">
-  <div class="step"><span class="nr">D</span><b>Define</b><br><small>Problem, Ziel, Kunde, Projektrahmen</small></div><div class="sarr">→</div>
-  <div class="step"><span class="nr">M</span><b>Measure</b><br><small>Ist-Zustand messen, Daten sammeln</small></div><div class="sarr">→</div>
-  <div class="step"><span class="nr">A</span><b>Analyze</b><br><small>Ursachen statistisch ermitteln</small></div><div class="sarr">→</div>
-  <div class="step"><span class="nr">I</span><b>Improve</b><br><small>Lösungen entwickeln, testen, umsetzen</small></div><div class="sarr">→</div>
-  <div class="step"><span class="nr">C</span><b>Control</b><br><small>Verbesserung absichern, standardisieren</small></div>
-</div>
-<div class="box" id="g-dmaic"><b>Definition DMAIC:</b> Kernelement jedes Six-Sigma-Projekts: Rahmenwerk aus fünf aufeinanderfolgenden Phasen (Define, Measure, Analyze, Improve, Control) für den systematischen Einsatz von Werkzeugen aus Statistik, Qualitäts- und Projektmanagement (Software z. B. <b>Minitab</b>). Für neue Produkte: Design for Six Sigma (DfSS).</div>
-<div class="twocol">
-<div class="fig" style="margin-top:0; flex:0 0 280px">
-<svg width="280" height="160" viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg">
-  <polygon points="140,6 175,46 105,46" fill="#333"/><text x="140" y="38" font-size="8" fill="#fff" text-anchor="middle">MBB</text>
-  <polygon points="105,46 175,46 205,82 75,82" fill="#555"/><text x="140" y="68" font-size="9" fill="#fff" text-anchor="middle">Black Belt</text>
-  <polygon points="75,82 205,82 235,118 45,118" fill="#2e7d5b"/><text x="140" y="104" font-size="9" fill="#fff" text-anchor="middle">Green Belt</text>
-  <polygon points="45,118 235,118 265,154 15,154" fill="#e8b020"/><text x="140" y="140" font-size="9" text-anchor="middle">Yellow Belt</text>
-</svg>
-<div class="caption">Six-Sigma-Belts (+ Champion als Führungskraft)</div>
-</div>
-<div><table class="left" style="font-size:8.6pt; margin-top:0">
-  <thead><tr><th style="width:24%">Rolle</th><th style="width:20%">Ausbildung</th><th>Aufgabe</th></tr></thead>
-  <tbody>
-    <tr><td class="k">Champion</td><td>ca. 0,5 Tage</td><td>Führungskraft im Steuerkreis, trägt Verantwortung, stellt Ressourcen</td></tr>
-    <tr><td class="k">Yellow Belt</td><td>1,5–2 Tage</td><td>Methodenüberblick, aktives Teammitglied</td></tr>
-    <tr><td class="k">Green Belt</td><td>ca. 5 Tage</td><td>z. T. Projekt-/Teamleitung, Dokumentation, teilweise freigestellt</td></tr>
-    <tr><td class="k">Black Belt</td><td>4 × 5 Tage + Projekt</td><td>Projektleitung, bringt Methodenkompetenz ins Team</td></tr>
-    <tr><td class="k">Master Black Belt</td><td>ca. 10 Tage + Projekt</td><td>koordiniert übergreifend, Coach, Qualifizierung</td></tr>
-  </tbody>
-</table></div>
-</div>
-<p><b>Projektorganisation:</b> wie normale Projekte, aber mit ausreichend Six-Sigma-Expertise; Laufzeit ca. <b>90 Tage</b>; messbare Ziele; Projektauswahl auf Basis von Zahlen, Daten, Fakten; Erfolg hängt am Engagement des Managements.</p>
-<p class="src">Quelle: Folien K04, S. 83–88, 106; Skript Kap. 4.7, S. 82–86</p>
+<div class="box" id="g-six-sigma"><b>Definition Six Sigma (6σ):</b> systematisches Vorgehen zur <b>Prozessverbesserung</b> mit analytischen und statistischen Methoden. Der Name kommt von der Standardabweichung σ: Liegen bei Normalverteilung alle Messwerte innerhalb von <b>±6σ</b> um den Mittelwert, ist die Fehlerquote &lt; 1 ppm. Mit der zulässigen Verschiebung des Mittelwerts um ±1,5σ ergeben sich <b>3,4 ppm</b>.</div>
+<p class="src">Quelle: Folien K04, S. 83 ★ (DMAIC und Belts S. 84–91 ohne Stern); Skript Kap. 4.7, S. 82</p>
 
 <h3>4.8 Bewusstsein und Wahrnehmung</h3>
 <p>Voraussetzung für das Verständnis des QM und aller Methoden: eine möglichst <b>eindeutige Definition der Begriffe</b> und ein gemeinsames Verständnis aller Beteiligten (Beispiel „Hornhaut“: Patient denkt an den Fuß, Ärztin ans Auge).</p>
@@ -361,30 +250,24 @@
 </svg>
 </div>
 <div class="box" id="g-vier-ohren-modell"><b>Definition Vier-Ohren-Modell:</b> Jede Äußerung enthält – gewollt oder nicht – <b>vier Botschaften gleichzeitig</b>: <span style="color:#1f4e8c"><b>Sachinhalt</b></span>, <span style="color:#2e7d5b"><b>Selbstkundgabe</b></span>, <span style="color:#c99400"><b>Beziehungshinweis</b></span> und <span style="color:#b3261e"><b>Appell</b></span>. Der Empfänger kann mit jedem der „vier Ohren“ hören. Grundlage: Watzlawick (jede Nachricht enthält auch eine Beziehungsaussage), erweitert von Friedemann Schulz von Thun.</div>
-<div class="twocol">
-<div>
-<p><b>Mögliche Fehler in Kommunikation und Kooperation:</b></p>
-<div class="fig" style="margin-top:2pt">
-<svg width="320" height="118" viewBox="0 -8 320 118" xmlns="http://www.w3.org/2000/svg">
-  <g font-size="8.6" text-anchor="middle">
-  <rect x="2" y="86" width="56" height="20" fill="#eaf1fb" stroke="#1f4e8c"/><text x="30" y="100">gesagt</text>
-  <rect x="54" y="68" width="56" height="20" fill="#eaf1fb" stroke="#1f4e8c"/><text x="82" y="82">gehört</text>
-  <rect x="106" y="50" width="56" height="20" fill="#eaf1fb" stroke="#1f4e8c"/><text x="134" y="64">verstanden</text>
-  <rect x="158" y="32" width="56" height="20" fill="#eaf1fb" stroke="#1f4e8c"/><text x="186" y="46">einverstanden</text>
-  <rect x="210" y="14" width="56" height="20" fill="#eaf1fb" stroke="#1f4e8c"/><text x="238" y="28">gewusst wie</text>
-  <rect x="262" y="-4" width="56" height="20" fill="#e3f1ea" stroke="#2e7d5b"/>
-  </g>
-  <text x="290" y="10" font-size="7.6" text-anchor="middle">motiviert</text>
-  <g font-size="11" fill="#b3261e" font-weight="bold"><text x="52" y="82">≠</text><text x="104" y="64">≠</text><text x="156" y="46">≠</text><text x="208" y="28">≠</text><text x="260" y="12">≠</text></g>
-</svg>
-</div>
-</div>
-<div>
-<ul>
-  <li>Watzlawick: „<b>Man kann nicht nicht kommunizieren.</b>“ Körpersprache und Tonfall können klare Worte missverständlich machen.</li>
-  <li>Wir assoziieren, ergänzen, vermuten, hören selektiv, überhören Unerwünschtes und reden vage.</li>
-</ul>
 <div class="box red"><b>Merke:</b> Nicht wichtig ist, was gesagt wurde, sondern was beim <b>Empfänger ankommt</b>. Wahrnehmung hängt vom Kontext ab (optische Täuschungen, Würfel-Übung).</div>
-</div>
-</div>
-<p class="src">Quelle: Folien K04, S. 89–104 (Notiz S. 92 „Klausur!“); im Skript nicht enthalten</p>
+<p class="src">Quelle: Folien K04, S. 92–94 (alle ★, Notiz „Klausur!“); im Skript nicht enthalten</p>
+
+<div class="box"><b>Reflexionsfragen K04 (★ klausurrelevant):</b>
+<ol style="margin:2pt 0 0 0">
+  <li>Wofür dienen Q-Werkzeuge und -Methoden, was ist die Motivation für ihren Einsatz?</li>
+  <li>Richtig oder falsch? „Je später Fehler gefunden werden, umso geringer die Behebungskosten.“ (<b>falsch</b>)</li>
+  <li>Vier-Ohren-Modell nach Schulz von Thun beschreiben, Grundaussage nennen.</li>
+  <li>Richtig oder falsch? „Sender und Empfänger sind beide für die Qualität der Kommunikation verantwortlich.“ (<b>richtig</b>)</li>
+  <li>Welches sind die 7 klassischen Q-Werkzeuge (Q7)?</li>
+  <li>Warum ist für QM und Q7 zuerst eine eindeutige Definition der Begriffe nötig?</li>
+  <li>Drei Q-Werkzeuge/-Methoden nennen und ihren Einsatzzweck beschreiben.</li>
+  <li>Elemente des 8D-Reports beschreiben, wofür wird er eingesetzt?</li>
+  <li>Was versteht man unter dem Gemba-Ansatz?</li>
+  <li>Inwiefern kann man sich bei der 5-Why-Methode verzetteln?</li>
+  <li>Was ist ein Radar-Diagramm?</li>
+  <li>Was ist das Ziel einer Pareto-Analyse?</li>
+  <li>Wozu dient das Problemlöseblatt, wo kann es eingesetzt werden?</li>
+  <li>Wozu kann man ein 4Q-Blatt verwenden?</li>
+</ol></div>
+<p class="src">Quelle: Folien K04, S. 107 ★</p>
