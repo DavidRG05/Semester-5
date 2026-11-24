@@ -1,0 +1,643 @@
+% Karteikarten aus der Zusammenfassung QM (Stand: eingegrenzt 24.11.2026)
+% Format: # Nr Titel · F: Frage · A: Antwort (HTML erlaubt, Leerzeile = Absatz)
+% Kap. 1–5 und 9 sind auf die Stern-Folien eingegrenzt, Kap. 7, 10, 11 noch nicht.
+
+# 1 Qualität, was ist das?
+F: Wie definiert die ISO 9000:2015 Qualität?
+A: Qualität ist der <b>Grad, in dem ein Satz inhärenter Merkmale</b> eines Objekts <b>Anforderungen erfüllt</b>.
+
+Praxis: „Qualität ist, wenn der Kunde zurückkommt und nicht das Produkt.“
+
+F: Was ist die Beschaffenheit einer Einheit?
+A: Die <b>Gesamtheit der inhärenten (innewohnenden) Merkmale</b> einer Einheit und der zugehörigen Merkmalswerte.
+
+Einheit = Tätigkeit, Prozess, Produkt, Organisation, Person oder System. „Qualität“ kommt von lat. <i>qualis</i> = wie beschaffen.
+
+F: Objektive und subjektive Qualitätsmerkmale – Unterschied und Beispiele?
+A: <table><tr><td class="k">objektiv</td><td>einfach zu messen und zu bewerten: Länge, Durchmesser, Zugfestigkeit, Beschichtung, Preis</td></tr>
+<tr><td class="k">subjektiv</td><td>schwer zu messen und zu bewerten: Design eines Autos, Etikett einer Weinflasche</td></tr></table>
+
+F: Warum ist Qualität relativ und subjektiv?
+A: <b>Relativ:</b> Qualität ist nichts Absolutes, sondern die <b>Übereinstimmung (Konformität)</b> mit Anforderungen.
+
+<b>Subjektiv:</b> Sie wird unterschiedlich wahrgenommen, sie „liegt im Auge des Betrachters“ (auch kaufmännische, ökologische, humane Sicht).
+
+F: Nenne vier weitere Definitionen von Qualität.
+A: <table><tr><td class="k">Aristoteles</td><td>alle Eigenschaften, die in Summe das „Typische“ und „Unverwechselbare“ ausmachen</td></tr>
+<tr><td class="k">ISO 8402 (alt)</td><td>Gesamtheit von Merkmalen bezüglich ihrer Eignung, festgelegte und vorausgesetzte Erfordernisse zu erfüllen</td></tr>
+<tr><td class="k">Crosby</td><td>Einhaltung der Anforderungen</td></tr>
+<tr><td class="k">Deming</td><td>gegenwärtige und zukünftige Kundenwünsche erfüllen</td></tr></table>
+
+F: Was ist Taylorismus, und welche Folgen hat er für die Qualität?
+A: Prozesssteuerung durch <b>starke Arbeitsteilung</b> in kleine Teilaufgaben, vom Management vorgegeben (Scientific Management, F. W. Taylor, 19. Jh.).
+<ul><li>Produzieren und Kontrollieren sind getrennt</li><li>keine Rückmeldung von Fehlern an die Verursacher</li><li>Qualität nur durch <b>Endkontrolle</b> → viel Ausschuss und Nacharbeit</li><li>wenig Identifikation und Motivation</li></ul>
+
+F: Wann entstanden ISO 9001, FMEA, Six Sigma, EFQM-Modell und TQM?
+A: Alle im <b>20. Jahrhundert</b>:
+<ul><li>FMEA: 1960er (Apollo-Programm)</li><li>Six Sigma: 1985 (Motorola)</li><li>erste ISO 9001: 1987</li><li>EFQM-Modell: 1988</li><li>TQM: 1990er</li></ul>
+
+F: Nenne sieben der 14 Punkte von Deming.
+A: <ul><li>feststehendes Ziel: ständige Verbesserung</li><li>keine Sortier- bzw. Vollkontrollen</li><li>nicht nur das billigste Angebot nehmen</li><li>Training am Arbeitsplatz</li><li>Atmosphäre der Angst beseitigen</li><li>Grenzen zwischen Abteilungen beseitigen</li><li>Verbesserung ist Aufgabe der Unternehmensleitung</li></ul>
+
+F: Welche QM-Pioniere kennst du, und was haben sie „erfunden“?
+A: Die meisten kommen aus den <b>USA</b> und <b>Japan</b>.
+<table><tr><td class="k">Shewhart</td><td>Qualitätsregelkarte, Ursprung PDCA</td></tr>
+<tr><td class="k">Deming</td><td>14 Punkte, PDCA</td></tr>
+<tr><td class="k">Juran</td><td>Qualitätstrilogie (Planung, Regelung, Verbesserung)</td></tr>
+<tr><td class="k">Ishikawa</td><td>Ursache-Wirkungs-Diagramm, Q7, Qualitätszirkel</td></tr>
+<tr><td class="k">Crosby</td><td>Null-Fehler-Konzept</td></tr>
+<tr><td class="k">Taguchi · Akao · Kano</td><td>Versuchsplanung · QFD · Kano-Modell</td></tr></table>
+
+F: Was unterscheidet Qualitätskontrolle, Qualitätssicherung und Qualitätsmanagement?
+A: <table><tr><td class="k">QK</td><td>Soll-Ist-Vergleich mit Ergebnis „gut“ oder „schlecht“</td></tr>
+<tr><td class="k">QS</td><td>alle flankierenden Maßnahmen, die Qualität aus Kundensicht erzeugen oder Mängeln vorbeugen (inkl. QK)</td></tr>
+<tr><td class="k">QM</td><td>Leiten und Steuern der <b>gesamten Organisation</b> bezüglich aller Aspekte der Qualität</td></tr></table>
+<span class="f">QK ⊂ QS ⊂ QM</span>
+
+# 2 QM als unternehmerische Notwendigkeit
+F: Qualität-Kosten-Zeit-Dreieck: Spannungsdreieck vs. Wirkungsdreieck?
+A: Qualität, Kosten und Zeit sind die wesentlichen Erfolgsfaktoren.
+
+<b>Spannungsdreieck (früher):</b> Ein Ziel lässt sich nur zulasten der anderen verbessern.
+
+<b>Wirkungsdreieck (heute):</b> Qualität ist das wichtigste Ziel. Hohe Qualität <b>spart</b> Zeit und Kosten, weil weniger nachgebessert werden muss.
+
+F: Was besagt die Zehnerregel?
+A: Die Kosten der Nichtkonformität (Fehlerkosten) steigen mit <b>jeder Phase</b> des Produktlebenszyklus, in der ein Fehler nicht entdeckt wird, um den <b>Faktor 10</b>.
+<span class="f">1 € → 10 € → 100 € → 1000 €</span>
+(Entwicklung → Planung → Fertigung → Nutzung beim Kunden)
+
+F: Was ist ein Kunde, ein interner Kunde, ein externer Kunde?
+A: <table><tr><td class="k">Kunde</td><td>empfängt eine Leistung, egal ob er dafür bezahlt</td></tr>
+<tr><td class="k">interner Kunde</td><td>Mitglied der Organisation, das auf ein anderes Mitglied (<b>interner Lieferant</b>) angewiesen ist und von ihm Leistungen empfängt</td></tr>
+<tr><td class="k">externer Kunde</td><td>alle Einheiten außerhalb des Unternehmens: Endkunde, Händler, Dienstleister</td></tr></table>
+
+F: Was ist interne Kundenorientierung, und warum ist sie wichtig?
+A: Sie sorgt dafür, dass der <b>Kundenwunsch an die richtigen Stellen</b> im Unternehmen gelangt, dort korrekt übersetzt und berücksichtigt wird.
+
+<span class="r">Merksatz:</span> „Interne Kundenorientierung ist die Voraussetzung für eine wirkungsvolle <b>externe</b> Kundenorientierung.“
+
+F: Kano-Modell: Welche drei Anforderungsarten gibt es? (mit Beispiel)
+A: Achsen: Erfüllungsgrad (x) und Kundenzufriedenheit (y).
+<table><tr><td class="k">Grund</td><td>vorausgesetzt; Fehlen macht stark unzufrieden, Erfüllung nicht zufrieden (Heizung im Auto)</td></tr>
+<tr><td class="k">Leistung</td><td>bewusst gefordert; Zufriedenheit steigt <b>linear</b> (Verbrauch)</td></tr>
+<tr><td class="k">Begeisterung</td><td>unerwartet; begeistert, Fehlen stört nicht (Head-up-Display)</td></tr></table>
+
+F: Welche drei Folgerungen ergeben sich aus dem Kano-Modell?
+A: <ul><li>Fehlen <b>Grund- und Leistungsanforderungen</b>, sind Kunden stark unzufrieden.</li><li>Mit der Zeit werden Begeisterungs- zu Leistungs- und schließlich zu <b>Grundanforderungen</b> (Klimaanlage im Auto).</li><li><b>Kundenbindung</b> gibt es nur durch <b>Begeisterungseigenschaften</b>.</li></ul>
+
+F: Was ist die Null-Fehler-Strategie?
+A: Von <b>Philip Crosby</b> (1960er): fehlerfreie Produktion ohne Ausschuss, sodass keine Nacharbeit nötig ist, schon ab der Entwicklung.
+
+Grundannahme: „Qualität kostet nichts.“ Teuer ist die <b>Fehlerbehebung</b>.
+
+Praxis: Fehler werden nicht hingenommen, die Fehlerrate wird per KVP Schritt für Schritt gesenkt.
+
+F: Was bedeutet Kaizen bzw. KVP, und welche Prinzipien hat der KVP?
+A: Kaizen (jap.) = „<b>Veränderung zum Besseren</b>“, deutsch <b>KVP</b> (kontinuierlicher Verbesserungsprozess).
+<ul><li>jede Schwachstelle kann beseitigt werden</li><li>Transparenz und Information</li><li>Beteiligung <b>aller</b> Mitarbeitenden</li><li>Verbesserung in <b>kleinen Schritten</b></li><li><b>keine Schuldzuweisung</b>, Fehler als Erfahrung nutzen</li></ul>
+
+F: Erkläre den PDCA-Zyklus.
+A: Kreislauf der ständigen Verbesserung (Deming-Kreis, Ursprung Shewhart):
+<table><tr><td class="k">Plan</td><td>Ist-Situation untersuchen, Verbesserung planen</td></tr>
+<tr><td class="k">Do</td><td>Maßnahme umsetzen (im Kleinen)</td></tr>
+<tr><td class="k">Check</td><td>Wirkung prüfen</td></tr>
+<tr><td class="k">Act</td><td>auswerten, <b>standardisieren</b>, neuen Zyklus starten</td></tr></table>
+Der Standard verhindert, dass das „PDCA-Rad“ zurückrollt.
+
+F: Was ist eine Qualitätspolitik?
+A: Teil der Unternehmenspolitik, abgeleitet aus der <b>Unternehmensstrategie</b>. Ziel: Kundeninteressen berücksichtigen, ohne die Ressourcen zu überfordern.
+<ul><li>Qualität betrifft das <b>gesamte Unternehmen</b></li><li>muss von der <b>Geschäftsleitung</b> gemanagt werden, nicht delegierbar</li></ul>
+
+F: Welche Folgen können fehlerhafte Produkte haben?
+A: <b>Rechtlich:</b>
+<ul><li>Zivilrecht: Haftung aus Vertrag (Gewährleistung, Garantie), deliktische Haftung (Verschulden), Produkthaftung (Gefährdung)</li><li>Strafrecht: Geld- oder Freiheitsstrafe, v. a. bei Körperverletzung</li></ul>
+<b>Nicht rechtlich:</b> wirtschaftliche Verluste wie Imageschaden und Umsatzeinbußen.
+
+F: Produkthaftung vs. deliktische Haftung?
+A: <table><tr><td class="k">Produkthaftung (ProdHaftG)</td><td><b>verschuldensunabhängig</b>; Hersteller haftet für Folgeschäden an Personen oder anderen (privat genutzten) Sachen</td></tr>
+<tr><td class="k">deliktische Haftung (BGB)</td><td><b>verschuldensabhängig</b> (Fahrlässigkeit, Vorsatz); Unternehmen haftet für Mitarbeitende, bei Organisationsverschulden auch die Geschäftsführung</td></tr></table>
+
+F: Was ist die Produzentenhaftung, und was ist die Verkehrssicherungspflicht?
+A: <b>Produzentenhaftung:</b> Spezialfall der deliktischen Haftung für fehlerhafte Produkte, mit <b>Beweislastumkehr</b>: Der Produzent muss sich entlasten.
+
+<b>Verkehrssicherungspflicht:</b> Wer gefährliche Sachen in Verkehr bringt, muss alle erforderlichen und zumutbaren Vorkehrungen gegen voraussehbare Gefahren treffen.
+
+F: Welche vier Pflichtverletzungen (Fehlerarten) gibt es bei der Produzentenhaftung?
+A: <table><tr><td class="k">Konstruktionsfehler</td><td>schon die Konzeption erfüllt die Sicherheitserwartungen nicht</td></tr>
+<tr><td class="k">Fabrikationsfehler</td><td>einzelne Stücke weichen planwidrig ab</td></tr>
+<tr><td class="k">Instruktionsfehler</td><td>keine ausreichende Warnung vor Risiken (auch bei naheliegendem Fehlgebrauch)</td></tr>
+<tr><td class="k">Produktbeobachtungsfehler</td><td>Risiken im Gebrauch nicht erkannt, Warnung oder Rückruf bleibt aus</td></tr></table>
+
+F: Gewährleistung vs. Garantie?
+A: <table><tr><td class="k"></td><td><b>Gewährleistung</b></td><td><b>Garantie</b></td></tr>
+<tr><td class="k">Grundlage</td><td>gesetzlich, nicht einschränkbar</td><td>freiwilliges Versprechen</td></tr>
+<tr><td class="k">gegenüber</td><td>Vertragspartner (Händler)</td><td>meist Hersteller</td></tr>
+<tr><td class="k">Ziel</td><td>Schutz des Käufers</td><td>Vertrauen stärken</td></tr></table>
+Bei Mängeln zuerst <b>Verbesserung oder Austausch</b>, erst danach Preisminderung oder Wandlung (Geld zurück).
+
+# 3 QM-System
+F: Warum braucht ein Unternehmen ein QM-System? (4 Gründe)
+A: <ul><li><b>Vertrauen der Kunden</b>: Wettbewerbsvorteil, oft Voraussetzung für Ausschreibungen</li><li><b>bessere Abläufe</b> und Dokumentation, Schwachstellen erkennen</li><li><b>Vertrauen in eigene Prozesse</b>: weniger Fehlleistung und Schnittstellenprobleme</li><li><b>Entlastung bei Produkthaftung</b>: Nachweis der Sorgfaltspflicht</li></ul>
+
+F: Was ist ein Prozess, und welche Merkmale hat er?
+A: „Das, was zwischen <b>Input und Output</b> passiert“: Tätigkeiten, die Eingaben in Ergebnisse umwandeln.
+<ul><li>Anfang (Input) und Ende (Output), ein oder mehrere Auslöser</li><li>Prozessverantwortlicher (Owner), detaillierte Vorgaben</li><li>interne und/oder externe Kunden</li><li>Ziele mit KPIs, Verbesserungspotenzial</li></ul>
+
+F: Wozu dient das Turtle-Modell, und welche vier Fragen stellt es?
+A: Zur <b>Beschreibung und Visualisierung eines Prozesses</b>: Eingabe → Prozess → Ergebnis, dazu vier „Beine“:
+<table><tr><td class="k">Womit?</td><td>Mittel, Ausstattung</td></tr>
+<tr><td class="k">Mit wem?</td><td>Personal, Kompetenz</td></tr>
+<tr><td class="k">Wie?</td><td>Methoden, Anweisungen</td></tr>
+<tr><td class="k">Welche Indikatoren?</td><td>Kennzahlen, Ziele</td></tr></table>
+
+F: Warum stellt man Prozesse als Flussdiagramm dar, und welche Symbole gibt es?
+A: Der Ablauf wird <b>sichtbar</b>, Fehler und Schwachstellen fallen leichter auf.
+<table><tr><td class="k">Kasten</td><td>Tätigkeit</td><td class="k">Raute</td><td>Entscheidung (ja/nein)</td></tr>
+<tr><td class="k">Oval</td><td>Start/Ende</td><td class="k">Dokument</td><td>Ein-/Ausgabe eines Dokuments</td></tr>
+<tr><td class="k">Pfeil</td><td>Ablaufrichtung</td><td class="k">gestrichelt</td><td>Informationsfluss</td></tr></table>
+
+F: Führungs-, Leistungs- und Unterstützungsprozesse?
+A: <table><tr><td class="k">Führung</td><td>sichern den <b>langfristigen Bestand</b> (Strategie, Finanzen, Personal)</td></tr>
+<tr><td class="k">Leistung</td><td><b>direkte Leistungserbringung</b> für den externen Kunden</td></tr>
+<tr><td class="k">Unterstützung</td><td>ermöglichen alle anderen Prozesse, meist ohne Kontakt zum externen Kunden (Instandhaltung, Einkauf, IT, Audits)</td></tr></table>
+
+F: Was steht am Anfang und am Ende jeder Geschäftsbeziehung (Prozesslandkarte)?
+A: Am Anfang: der <b>Kunde mit seiner Erwartungshaltung</b>.
+
+Am Ende: der <b>zufriedengestellte Kunde</b> (nachhaltige Zufriedenheit, Kundenbindung, Gewinn).
+
+Dazwischen die Leistungsprozesse, eingerahmt von Führungs- und Unterstützungsprozessen.
+
+F: Nenne die 7 Grundsätze des QM (ISO 9000).
+A: <ul><li>Kundenorientierung</li><li>Führung</li><li>Engagement von Personen</li><li>prozessorientierter Ansatz</li><li>(ständige) Verbesserung</li><li>faktengestützte Entscheidungsfindung</li><li>Beziehungsmanagement</li></ul>
+
+F: Was regeln ISO 9000, 9001, 9002, 9004 und 19011?
+A: <table><tr><td class="k">9000</td><td>Grundlagen und Begriffe, QM-Grundsätze</td></tr>
+<tr><td class="k">9001</td><td>Anforderungen an QM-Systeme, <b>zertifizierbar</b>, branchenunabhängig</td></tr>
+<tr><td class="k">TS 9002</td><td>Leitfaden zur Anwendung der ISO 9001 (keine Norm)</td></tr>
+<tr><td class="k">9004</td><td>nachhaltiger Erfolg, nicht zertifizierbar</td></tr>
+<tr><td class="k">19011</td><td>Leitfaden für Audits</td></tr></table>
+
+F: Welche Fehler macht man oft bei der Einführung eines QM-Systems?
+A: <ul><li>Geschäftsleitung steht nicht dahinter, keine Vorbildfunktion</li><li>Mitarbeitende nicht eingebunden oder geschult</li><li>zu viel Bürokratie, System als Selbstzweck</li><li>unklare Verantwortung, Ziele, Zeitplan</li><li>nur für das Zertifikat eingeführt, nicht gelebt</li></ul>
+
+# 4 Q-Werkzeuge und -Methoden
+F: Warum lohnt sich der Einsatz von Q-Werkzeugen? (Zahlen)
+A: Ca. <b>75 % der Fehler entstehen</b> in Entwicklung und Planung, ca. <b>80 % werden</b> erst in Fertigung, Prüfung oder beim Kunden <b>behoben</b>, also dort, wo es am teuersten ist (Zehnerregel).
+
+<span class="r">Merke:</span> Je früher ein Fehler gefunden wird, desto billiger ist er.
+
+F: Welche Methoden setzt man in welcher Phase des Produktlebenszyklus ein?
+A: <table><tr><td class="k">Entwicklung</td><td>QFD, System-/K-FMEA, Design Review, FTA, DoE, ESI</td></tr>
+<tr><td class="k">Produktionsplanung</td><td>P-FMEA, Lieferantenbewertung, Fähigkeitsuntersuchungen (MSA, MFU, PFU)</td></tr>
+<tr><td class="k">Produktion</td><td>Stichproben-/100-%-Prüfung, SPC</td></tr>
+<tr><td class="k">Nutzung</td><td>Reklamationsbearbeitung, Felddaten</td></tr>
+<tr><td class="k">immer</td><td>Q7, Poka Yoke</td></tr></table>
+
+F: Welches sind die 7 elementaren Q-Werkzeuge (Q7)?
+A: <ul><li>Datensammelblatt / Strichliste</li><li>Histogramm</li><li>Pareto-Diagramm</li><li>Ishikawa-Diagramm</li><li>Flussdiagramm</li><li>Korrelations- / Streudiagramm</li><li>Qualitätsregelkarte</li></ul>
+Zusammengestellt von der Gruppe um Kaoru Ishikawa.
+
+F: Histogramm: Wie bestimmt man Klassen und Klassenbreite?
+A: <span class="f">Klassenzahl k ≥ √n</span>
+<span class="f">Datenbreite R = b − a &nbsp;(größter − kleinster Wert)</span>
+<span class="f">Klassenbreite H = R / k</span>
+Schon die Form verrät viel: zweigipflig = zwei Einflüsse, abgeschnitten = aussortiert.
+
+F: Rechenaufgabe Histogramm: n = 100 Messwerte zwischen 9,2 mm und 10,8 mm. Wie viele Klassen, welche Breite?
+A: <span class="f">k ≥ √100 = 10 Klassen</span>
+<span class="f">R = 10,8 − 9,2 = 1,6 mm</span>
+<span class="f">H = 1,6 mm / 10 = 0,16 mm</span>
+
+F: Was zeigt ein Pareto-Diagramm?
+A: Nach Häufigkeit oder Kosten <b>sortierte Balken</b> plus Summenkurve.
+
+<b>80/20-Regel:</b> ca. 20 % der Ursachen bewirken ca. 80 % der Wirkung. Ziel: die wenigen wesentlichen Ursachen zuerst angehen.
+
+Variante: ABC-Analyse (Ressourcen auf Klasse A konzentrieren).
+
+F: Was ist ein Ishikawa-Diagramm, und was sind die 5M?
+A: Ursache-Wirkungs- bzw. Fischgräten-Diagramm: Die Wirkung steht im „Kopf“, mögliche Ursachen werden als Gräten nach Hauptgruppen gesammelt.
+
+<b>5M:</b> Mensch · Maschine · Methode · Material · Mitwelt (oft ergänzt um Messung, Management).
+
+F: Wie geht man beim Korrelationsdiagramm vor?
+A: <ul><li>① zuerst einen Zusammenhang <b>vermuten</b></li><li>② mindestens 30, besser 50 Datenpaare sammeln</li><li>③ Streudiagramm zeichnen</li><li>④ Korrelation bewerten</li><li>⑤ die Vermutung ggf. infrage stellen</li></ul>
+Achtung: Korrelation beweist keine Ursache.
+
+F: Wozu dient eine Qualitätsregelkarte?
+A: Stichproben werden regelmäßig entnommen, ihre Kennwerte (z. B. x̄ und s) eingetragen.
+<ul><li>Warngrenzen bei <b>±2σ</b>, Eingriffsgrenzen bei <b>±3σ</b></li><li>Ziel: Prozess lenken, Trends und systematische Einflüsse <b>früh erkennen</b>, bevor Fehler entstehen</li></ul>
+
+F: Was ist Gemba?
+A: Jap. „<b>Ort des Geschehens</b>“ („Go &amp; See“): Informationen dort holen, wo das Problem entsteht, statt am Schreibtisch zu vermuten.
+
+<b>Gemba-Walk:</b> Thema wählen → Team einbeziehen → dort sein, wo der Materialfluss ist → auf den <b>Prozess</b>, nicht die Person schauen → dokumentieren → nachverfolgen.
+
+F: Was ist die 5-Why-Methode, und wo liegt ihre Grenze?
+A: So lange „<b>Warum?</b>“ fragen (nicht starr 5-mal), bis die <b>Kernursache</b> (root cause) statt eines Symptoms gefunden ist. Besser: 3 × 5 Why (Entstehung, Nicht-Entdeckung, Nicht-Verhinderung).
+
+<span class="r">Grenze:</span> In komplexen Systemen kann man im Kreis fragen, sich verzweigen oder zu stark vereinfachen.
+
+F: Was ist eine Fehlerbaumanalyse (FTA)?
+A: Vom <b>unerwünschten Ereignis</b> ausgehend werden rückwärts alle Ursachen als Baum mit <b>UND-/ODER-Verknüpfungen</b> (Boolesche Algebra) dargestellt.
+
+Damit lässt sich die <b>Ausfallwahrscheinlichkeit</b> eines Systems bestimmen (Zuverlässigkeitsanalyse).
+
+F: Was ist ein Radar-Diagramm?
+A: Ein <b>kreisförmiges Vergleichsdiagramm</b> (Spinnennetz-, Netz-, Polardiagramm): Achsen wie Radspeichen, die Werte werden zu einer Fläche verbunden.
+
+Gut, um Profile zu vergleichen und auffällige Werte zu erkennen.
+
+F: 4Q-Blatt, Problemlöseblatt und 8D-Report – wofür jeweils?
+A: <table><tr><td class="k">4Q-Blatt</td><td>schnelle, standardisierte Information des <b>Managements</b> auf einer Seite</td></tr>
+<tr><td class="k">Problemlöseblatt</td><td><b>intern</b>, oft A3 im Shopfloor: verknüpft mehrere Tools in fester Reihenfolge, erzwingt Analyse vor Maßnahmen</td></tr>
+<tr><td class="k">8D-Report</td><td>Standard für <b>Reklamationen</b> zwischen Kunde und Lieferant</td></tr></table>
+
+F: Nenne die 8 Disziplinen des 8D-Reports.
+A: <table><tr><td class="k">D1</td><td>Team</td><td class="k">D5</td><td>geplante Abstellmaßnahmen</td></tr>
+<tr><td class="k">D2</td><td>Problembeschreibung</td><td class="k">D6</td><td>Wirksamkeitsprüfung</td></tr>
+<tr><td class="k">D3</td><td>Sofortmaßnahmen</td><td class="k">D7</td><td>Wiederholung verhindern</td></tr>
+<tr><td class="k">D4</td><td>Fehlerursachen</td><td class="k">D8</td><td>Abschluss, Würdigung</td></tr></table>
+
+F: Was ist ein Audit?
+A: Besondere Form der <b>Prüfung</b>: Inwieweit erfüllt eine Einheit (Produkt, Prozess, System) die an sie gestellten Forderungen?
+<ul><li>Auditoren sind vom auditierten Bereich <b>unabhängig</b></li><li>Ergebnisse sind Startpunkt für KVP</li><li>Leitfaden: DIN EN ISO 19011</li></ul>
+
+F: Welche Auditarten unterscheidet man nach Inhalt und nach Abhängigkeit?
+A: <b>Inhalt:</b> Systemaudit (alle Prozesse) · Prozessaudit (ein Prozess) · Produktaudit (konkretes Produkt).
+<table><tr><td class="k">1st party</td><td>intern, eigenes Unternehmen → Verbesserung</td></tr>
+<tr><td class="k">2nd party</td><td>Kunde auditiert Lieferant → Nachweis</td></tr>
+<tr><td class="k">3rd party</td><td>unabhängige Zertifizierungsstelle → Zertifikat</td></tr></table>
+
+F: Was ist ein Layered Process Audit (LPA), und welchen Nutzen hat es?
+A: Kurze, häufige (oft tägliche) Prozessaudits <b>direkt am Arbeitsplatz</b> durch <b>alle Führungsebenen</b> (Layer) nach festem Plan.
+<ul><li>systematische Ursachen werden erkannt</li><li>mehr Prozessverständnis und Verantwortung</li><li>Fokus wandert vom Menschen zu Organisation und Prozess</li><li>Standards werden eindeutig definiert</li></ul>
+
+F: Nenne die vier Phasen eines Auditprozesses.
+A: <ul><li>① <b>Veranlassung:</b> Erstkontakt, Umfang, Termine</li><li>② <b>Planung und Vorbereitung:</b> Dokumente prüfen, Auditplan</li><li>③ <b>Durchführung vor Ort:</b> Einführungsgespräch, Begehung, Interviews, Abschlussgespräch</li><li>④ <b>Nachbereitung:</b> Bericht, Korrekturmaßnahmen verfolgen</li></ul>
+
+F: Was ist Six Sigma, und woher kommen die 3,4 ppm?
+A: Systematisches Vorgehen zur <b>Prozessverbesserung</b> mit statistischen Methoden.
+
+Liegen bei Normalverteilung alle Werte innerhalb <b>±6σ</b>, ist die Fehlerquote &lt; 1 ppm. Mit der zulässigen Mittelwertverschiebung um <b>±1,5σ</b> ergeben sich <b>3,4 ppm</b>.
+
+F: Was besagt das Vier-Ohren-Modell (Schulz von Thun)?
+A: Jede Äußerung enthält gleichzeitig <b>vier Botschaften</b>:
+<table><tr><td class="k">Sachinhalt</td><td>worüber ich informiere</td></tr>
+<tr><td class="k">Selbstkundgabe</td><td>was ich von mir zeige</td></tr>
+<tr><td class="k">Beziehung</td><td>was ich von dir halte</td></tr>
+<tr><td class="k">Appell</td><td>was ich erreichen will</td></tr></table>
+Entscheidend ist, was beim <b>Empfänger ankommt</b>.
+
+F: Warum ist eine eindeutige Definition der Begriffe im QM so wichtig?
+A: Nur wenn alle unter einem Begriff dasselbe verstehen, gibt es keine Missverständnisse (Beispiel „Hornhaut“: Fuß oder Auge?).
+
+Die Q7 arbeiten mit Zahlen: Wer Fehler zählt, muss vorher eindeutig festlegen, <b>was als Fehler gilt</b>.
+
+Sender <b>und</b> Empfänger sind für gute Kommunikation verantwortlich (Rückfragen!).
+
+# 5 QM im Produktentstehungsprozess
+F: Was ist der PEP, und warum liegt dort der Hauptstellhebel für Qualität?
+A: Der <b>Produktentstehungsprozess</b> reicht von der Idee bis zur Freigabe und zum Produktionsstart.
+
+<b>75 % der Fehler entstehen im PEP</b>, ein großer Teil der Garantiekosten ist konzeptbedingt. Fehler, die nicht gemacht werden, müssen nicht behoben werden.
+
+F: Was ist APQP, und welche fünf Phasen hat es?
+A: <b>Advanced Product Quality Planning:</b> strukturierter Entwicklungsprozess mit standardisierten Methoden der Qualitätsplanung (GM, Ford, Chrysler).
+<ul><li>① Qualitätsanforderung und -planung</li><li>② Produktentwicklung</li><li>③ Prozessentwicklung</li><li>④ Produkt- und Prozessvalidierung</li><li>⑤ Rückmeldung, Beurteilung, Korrektur</li></ul>
+
+F: Was ist QFD, und was ist sein Ziel?
+A: <b>Quality Function Deployment</b> (Yoji Akao): Planungs- und Kommunikationsmethode, die <b>Kundenwünsche in technische Merkmale</b> übersetzt (House of Quality).
+
+Ziel: Das Produkt trifft die Kundenerwartungen möglichst genau und ist trotzdem <b>wirtschaftlich</b> herstellbar.
+
+F: Lastenheft vs. Pflichtenheft?
+A: <table><tr><td class="k"></td><td><b>Lastenheft</b></td><td><b>Pflichtenheft</b></td></tr>
+<tr><td class="k">von</td><td>Auftraggeber</td><td>Auftragnehmer</td></tr>
+<tr><td class="k">Frage</td><td>WAS und WOFÜR?</td><td>WIE und WOMIT?</td></tr>
+<tr><td class="k">Umfang</td><td>kleiner</td><td>enthält das Lastenheft, umfangreicher</td></tr></table>
+
+F: Was ist eine FMEA, und welche Ziele hat sie?
+A: <b>Fehlermöglichkeits- und Einflussanalyse:</b> präventive Risikoanalyse im Team (5–7 Experten), um Fehler gar nicht erst zu machen.
+<ul><li>Funktionssicherheit und Zuverlässigkeit steigern</li><li>Garantie- und Kulanzkosten senken</li><li>Entlastung im Produkthaftungsfall</li><li>kürzere Entwicklung, störungsarme Anläufe</li></ul>
+
+F: Welche drei FMEA-Arten gibt es?
+A: <table><tr><td class="k">System-FMEA</td><td>Zusammenspiel der Komponenten im System (z. B. Bremssystem), Basis: Produktkonzept</td></tr>
+<tr><td class="k">Konstruktions-FMEA</td><td>Fehler einzelner Bauteile (Funktion, Material, Geometrie), Basis: Zeichnungen</td></tr>
+<tr><td class="k">Prozess-FMEA</td><td>Fertigungs-, Montage-, Dienstleistungsprozesse, Basis: Arbeitspläne</td></tr></table>
+
+F: Wann empfiehlt sich eine FMEA?
+A: <ul><li>Neuentwicklung von Produkten</li><li>Produkt- oder Prozessänderungen, neue Maschinen oder Werkzeuge</li><li>eingeschränkte Prüfbarkeit (z. B. Prüfung zerstört das Teil)</li><li>(vermutete) Sicherheitsprobleme</li><li>hoher Ausschuss in der Serie</li></ul>
+
+F: Wie wird in der FMEA bewertet (RPZ), und wie senkt man die Werte?
+A: <span class="f">RPZ = B · A · E &nbsp;(je 1–10)</span>
+<table><tr><td class="k">B Bedeutung</td><td>nur durch Konstruktionsänderung senkbar</td></tr>
+<tr><td class="k">A Auftreten</td><td>Konstruktions- oder Prozessverbesserung</td></tr>
+<tr><td class="k">E Entdeckung</td><td>Prüfplanung, Prüftechnik, Prüfmittel</td></tr></table>
+1 = gut, 10 = schlecht.
+
+F: Rechenaufgabe FMEA: B = 8, A = 4, E = 6. Wie hoch ist die RPZ? Welche Bewertung lässt sich nur konstruktiv senken?
+A: <span class="f">RPZ = 8 · 4 · 6 = 192</span>
+Die <b>Bedeutung B</b> lässt sich nur durch eine <b>Konstruktionsänderung</b> senken. Das Auftreten senkt man durch bessere Konstruktion oder Prozesse, die Entdeckung durch bessere Prüfung.
+
+F: Was ist ein Design Review, und wann findet es statt?
+A: Eine <b>geplante, dokumentierte, unabhängige Bewertung</b> einer Konstruktion: Sind die Anforderungen ermittelt, und werden sie erfüllt? Keine Kritik an den Entwicklern, sondern Hilfe.
+
+<b>Zeitpunkte:</b> Festlegung der Spezifikation · Abschluss Vorentwicklung · Abschluss Konstruktion · Prototyp · Ende der Nullserie.
+
+F: Was ist die PPF, und was wird mit ihr bestätigt?
+A: <b>Produktionsprozess- und Produktfreigabe:</b> Abschluss der Methodenkette, unabhängige Freigabe nach dem <b>Vier-Augen-Prinzip</b>.
+<ul><li>Serienprodukt erfüllt die Anforderungen</li><li>Fertigungslinien im Serienstatus, prozesssicher in der Taktzeit</li><li>alle Subkomponenten freigegeben</li><li>Normen und Gesetze eingehalten</li><li>Nachweisdokumentation liegt vor</li></ul>
+
+F: Simultaneous Engineering und ESI – was ist das, mit Vor- und Nachteilen?
+A: <b>Simultaneous Engineering:</b> Entwicklungsschritte mehrerer Partner laufen <b>überlappend</b> statt nacheinander. <b>ESI:</b> künftiger Lieferant wird früh in die Entwicklung eingebunden.
+
+<b>+</b> kürzere Entwicklungszeit, Know-how des Lieferanten, weniger Herstellprobleme
+
+<b>−</b> hoher Abstimmungsaufwand, Serienpreis noch nicht kalkulierbar, bei Fehlschlägen teurer
+
+F: Wann ist eine Zuverlässigkeits- und Sicherheitsplanung ratsam?
+A: Wenn bei Ausfällen <b>hohe Kosten oder gefährliche Situationen</b> drohen. Dann soll das Langzeitverhalten im Betrieb (Inbetriebnahme bis Stilllegung) nicht dem Zufall überlassen werden.
+
+Kenngrößen u. a.: Ausfallrate λ, MTBF, Verfügbarkeit.
+
+# 7 QM in der Produktion (noch nicht eingegrenzt)
+F: Was ist das Toyota-Produktionssystem (TPS)?
+A: Bei Toyota entwickeltes Produktionssystem (u. a. Taiichi Ohno), das <b>jede Art von Verschwendung</b> vermeiden soll.
+
+Ziel: hohe Produktivität bei höchster Qualität und pünktlicher Lieferung.
+
+F: Was sind die 3 Mu?
+A: Grundlage der Verlustphilosophie im TPS:
+<table><tr><td class="k">Muda</td><td>Verschwendung (offensichtlichste Verlustursache)</td></tr>
+<tr><td class="k">Mura</td><td>Unausgeglichenheit, Abweichungen in den Prozessen</td></tr>
+<tr><td class="k">Muri</td><td>Überlastung von Menschen und Maschinen</td></tr></table>
+
+F: Nenne die 7 Arten der Verschwendung (TIM WOOD).
+A: <table><tr><td class="k">T</td><td>Transport</td><td class="k">W</td><td>Warten</td></tr>
+<tr><td class="k">I</td><td>Bestände (Inventory)</td><td class="k">O</td><td>Überproduktion</td></tr>
+<tr><td class="k">M</td><td>unnötige Bewegung</td><td class="k">O</td><td>Over-Engineering</td></tr>
+<tr><td class="k">D</td><td>Fehler (Defects)</td><td></td><td></td></tr></table>
+
+F: Warum sind hohe Bestände ein Problem?
+A: <ul><li>Bestände <b>verdecken Probleme</b> (Engpässe, Maschinenausfälle, Qualitätsmängel)</li><li>kosten Geld und Fläche</li><li>verhindern echte Prozesssteuerung und verführen zu Bequemlichkeit</li></ul>
+Senkt man sie, werden die Probleme sichtbar und lösbar.
+
+F: Was ist die 5S-Methode?
+A: Programm für Ordnung und Sauberkeit am Arbeitsplatz:
+<ul><li>① <b>Sortieren</b> (Unnötiges entfernen, „Rote Karte“)</li><li>② <b>Systematisieren</b> (fester Platz für alles)</li><li>③ <b>Säubern</b> (Sauberkeit macht Mängel sichtbar)</li><li>④ <b>Standardisieren</b></li><li>⑤ <b>Selbstdisziplin</b> (einhalten, 5S-Audits)</li></ul>
+
+F: Was ist Poka Yoke? Unterschied hartes und weiches Poka Yoke?
+A: Jap. „Vermeidung unbeabsichtigter Fehler“: Der Prozess wird so gestaltet, dass Fehlhandlungen <b>verhindert oder sofort erkannt</b> werden.
+<table><tr><td class="k">hart</td><td>Fehlhandlung unmöglich (Formschluss: USB-Stecker, Schuko mit Nase), sehr sicher</td></tr>
+<tr><td class="k">weich</td><td>Fehlhandlung wird gemeldet (Licht, Ton, z. B. <b>Pick-by-Light</b>), keine 100-%-Sicherheit</td></tr></table>
+
+F: Was zeichnet eine gute Poka-Yoke-Lösung aus?
+A: <ul><li>mit den Mitarbeitenden erarbeitet</li><li>günstig und einfach</li><li>Teil des Prozesses, kein Extra-Schritt</li><li>keine zusätzliche Kontrolle nötig</li><li>für eine konkrete Fehlhandlung</li><li>so einleuchtend, dass alle fragen „Warum nicht schon immer so?“</li></ul>
+
+F: Prüfen, Messen und Lehren – was ist der Unterschied?
+A: <b>Prüfen:</b> feststellen, ob ein Prüfgegenstand die Forderungen erfüllt. Zwei Arten:
+<table><tr><td class="k">Messen</td><td>Vergleich mit einer <b>Maßverkörperung</b> → Zahlenwert, Abweichung genau bekannt</td></tr>
+<tr><td class="k">Lehren</td><td>Vergleich mit einer Verkörperung des Sollzustands (Grenzlehrdorn) → nur „gut / zu klein / zu groß“</td></tr></table>
+
+F: Was ist eine Maßverkörperung?
+A: Ein Messmittel, das eine <b>Maßeinheit verkörpert</b>, also einen oder mehrere feste Werte einer Größe darstellt (DIN 1319).
+
+Beispiele: Parallelendmaße, Gewichtsstücke, früher Urmeter und Urkilogramm. Dient als <b>Vergleichsnormal zum Kalibrieren</b>.
+
+F: Was ist die Messunsicherheit, und wann ist sie vernachlässigbar?
+A: Bereich um den Messwert, in dem der <b>wahre Wert</b> liegt (immer positiv, meist normalverteilt).
+<span class="f">Messergebnis = wahrer Wert ± Messunsicherheit</span>
+Vernachlässigbar, wenn <b>U ≤ 10 % der Toleranz</b> T = OT − UT. „Messfehler“ ist ein veralteter Begriff.
+
+F: Systematische vs. zufällige Messabweichungen?
+A: <table><tr><td class="k">systematisch</td><td>gleicher Betrag und Vorzeichen, reproduzierbar, schwer zu finden → Vergleichsmessung mit anderem Gerät</td></tr>
+<tr><td class="k">zufällig</td><td>streuen in Betrag und Vorzeichen, meist normalverteilt</td></tr></table>
+Einflüsse: Mensch (meist Haupteinfluss), Messgerät, Umgebung (Temperatur), Werkstück.
+
+F: Welche Prüfstrategien gibt es?
+A: <table><tr><td class="k">Mehrfachprüfung</td><td>Teil mehrmals prüfen (Hochsicherheit)</td></tr>
+<tr><td class="k">Vollprüfung</td><td>100 %, z. B. solange Prozessfähigkeit fehlt</td></tr>
+<tr><td class="k">Stichprobe</td><td>Stück pro Los oder pro Zeit</td></tr>
+<tr><td class="k">Nullprüfung</td><td>Skip Lot: Lieferant weist Konformität nach</td></tr></table>
+<span class="r">Merke:</span> Mit jeder Prüfung muss eine Entscheidung verbunden sein.
+
+F: Was ist Prüfmittelmanagement? (Ablauf)
+A: Auswahl, Überwachung und Verwaltung aller Prüfmittel, damit nur <b>geprüfte, freigegebene</b> Prüfmittel mit bekannter Unsicherheit im Einsatz sind.
+<ul><li>① Planung ② Beschaffung ③ Erstprüfung</li><li>④ Einsatz (gekennzeichnet, Prüfplakette)</li><li>⑤ periodisch <b>kalibrieren</b> gegen Normale</li><li>⑥ Wartung oder Aussonderung</li></ul>
+Fehlerhaftes Prüfmittel → sofort sperren.
+
+F: Was legt ein Prüfplan je Merkmal fest?
+A: <table><tr><td class="k">Was?</td><td>Prüfmerkmal</td><td class="k">Womit?</td><td>Prüfmittel</td></tr>
+<tr><td class="k">Wie oft?</td><td>Prüfhäufigkeit</td><td class="k">Wann?</td><td>Prüfzeitpunkt</td></tr>
+<tr><td class="k">Wie viel?</td><td>Prüfumfang</td><td class="k">Wer?</td><td>Prüfer</td></tr>
+<tr><td class="k">Wie?</td><td>Prüfanweisung</td><td class="k">Wo?</td><td>Prüfort</td></tr></table>
+Basis ist der Produktionslenkungsplan (PLP).
+
+F: Was ist SPC?
+A: <b>Statistical Process Control:</b> laufende, begleitende Überwachung der Fertigung, indem alle qualitätsrelevanten Kennzahlen erfasst werden.
+
+Ziel: Prozesse beherrschen, Schwachstellen erkennen und ständig verbessern. Werkzeug: die <b>Qualitätsregelkarte</b>.
+
+F: Normalverteilung: Wie viel liegt innerhalb von ±1s, ±2s, ±3s, ±4s?
+A: <table><tr><td class="k">±1s</td><td>68,26 %</td><td>cpk 0,33</td></tr>
+<tr><td class="k">±2s</td><td>95,44 %</td><td>cpk 0,67</td></tr>
+<tr><td class="k">±3s</td><td>99,73 % (2 700 ppm außerhalb)</td><td>cpk 1,00</td></tr>
+<tr><td class="k">±4s</td><td>99,994 % (60 ppm)</td><td>cpk 1,33</td></tr>
+<tr><td class="k">±5s</td><td>≈ 1 ppm außerhalb</td><td>cpk 1,67</td></tr></table>
+
+F: Wie berechnet man Cp und Cpk, und was ist der Unterschied?
+A: <span class="f">Cp = (OGW − UGW) / 6σ</span>
+<span class="f">Cpk = min( (μ − UGW) / 3σ ; (OGW − μ) / 3σ )</span>
+Cp betrachtet nur die <b>Streuung</b>, Cpk zusätzlich die <b>Lage</b> des Mittelwerts. Stand der Technik: ≥ 1,33 (Automobil oft ≥ 1,67).
+
+F: Rechenaufgabe: μ = 120 µm, σ = 10 µm, UGW = 100 µm, OGW = 220 µm. Berechne Cp und Cpk. Ist der Prozess fähig?
+A: <span class="f">Cp = (220 − 100) / 60 = 2,0</span>
+<span class="f">Cpu = (120 − 100) / 30 = 0,67 · Cpo = (220 − 120) / 30 = 3,33</span>
+<span class="f">Cpk = 0,67</span>
+<span class="r">Nicht fähig:</span> Die Streuung wäre gut, aber der Mittelwert liegt zu nah an der unteren Grenze → Prozess zentrieren.
+
+F: MSA, MFU und PFU – was wird jeweils untersucht?
+A: <table><tr><td class="k">MSA (Cg, Cgk)</td><td>Ist das <b>Messsystem</b> fähig? Immer zuerst, ≥ 1,33</td></tr>
+<tr><td class="k">MFU (cm, cmk)</td><td><b>Maschine</b> allein, 50 Teile, ≥ 1,67</td></tr>
+<tr><td class="k">vorläufig (Pp, Ppk)</td><td>neuer Prozess vor Serienfreigabe, ≥ 100 Teile</td></tr>
+<tr><td class="k">PFU (Cp, Cpk)</td><td>laufende Serie, alle 5M, ca. 20 Tage, ≥ 1,33</td></tr></table>
+
+F: Was sind Qualitätsregelkreise?
+A: Gestaffelte interne Prüfsysteme: Fehler sollen gar nicht entstehen bzw. vor der Auslieferung entdeckt werden.
+
+Beispiel Mercedes-Benz Vans: RK 1 Absicherung am Entstehungsort (Werkerselbstprüfung) → RK 2 Abschnittsprüfungen → RK 3 Stations- und Prozessaudits → RK 4 Produktaudit aus Kundensicht.
+
+F: Was ist CAQ, und welchen Nutzen hat es?
+A: <b>Computer Aided Quality:</b> rechnergestütztes QM, nötig für die Auswertung großer Datenmengen (Prüfungen, FMEA, Reklamationen, Prüfmittel).
+
+<b>Nutzen:</b> aktuelle, vollständige Informationen · Transparenz und schnellere Reaktion · weniger Routinearbeit · Vernetzung mit Kunden und Lieferanten. <b>Nachteil:</b> hohe Investition.
+
+# 9 ISO 9001
+F: Was bedeuten die Teile der Bezeichnung DIN EN ISO 9001 : 2015-11?
+A: <table><tr><td class="k">DIN</td><td>Deutsches Institut für Normung</td></tr>
+<tr><td class="k">EN</td><td>Europäische Norm</td></tr>
+<tr><td class="k">ISO</td><td>Internationale Organisation für Normung</td></tr>
+<tr><td class="k">9001</td><td>Name der Norm</td></tr>
+<tr><td class="k">2015 · 11</td><td>Erscheinungsjahr · Erscheinungsmonat</td></tr></table>
+
+F: Was ist die High Level Structure (HLS)?
+A: Einheitliche Grundstruktur aller ISO-Managementsystemnormen: <b>gleiche 10 Kapitel</b>, gemeinsame Begriffe, teils identische Texte.
+
+Vorteil: integrierte Managementsysteme (z. B. ISO 9001 + 14001 + 45001) und kombinierte Audits werden einfacher. Heute „Harmonized Structure“.
+
+F: Wie sind die Kapitel der ISO 9001 aufgebaut, und welche sind zertifizierungsrelevant?
+A: <table><tr><td class="k">1–3</td><td>Anwendungsbereich, Verweise, Begriffe (keine Anforderungen)</td></tr>
+<tr><td class="k">4–6</td><td>Kontext, <b>Führung</b> (Zentrum), Planung → Plan</td></tr>
+<tr><td class="k">7–8</td><td>Unterstützung, Betrieb → Do</td></tr>
+<tr><td class="k">9</td><td>Bewertung der Leistung → Check</td></tr>
+<tr><td class="k">10</td><td>Verbesserung → Act</td></tr></table>
+Zertifizierungsrelevant: <b>Kapitel 4–10</b>.
+
+F: Was sind interessierte Parteien? (mit Beispielen)
+A: Alle, die <b>Erwartungen an das Unternehmen</b> haben:
+<table><tr><td class="k">Kunden</td><td>Qualität der Produkte</td></tr>
+<tr><td class="k">Mitarbeitende</td><td>Qualität des Arbeitslebens</td></tr>
+<tr><td class="k">Anteilseigner</td><td>nachhaltiges Wachstum</td></tr>
+<tr><td class="k">Lieferanten</td><td>nachhaltige Partnerschaft</td></tr>
+<tr><td class="k">Gesellschaft</td><td>Umweltschutz, soziale Verantwortung</td></tr></table>
+
+F: Welche Aufgaben hat die oberste Leitung nach ISO 9001 Kapitel 5?
+A: Das QMS muss <b>kundenorientiert geführt</b> werden, die Verantwortung liegt bei der obersten Leitung:
+<ul><li>Q-Politik und Q-Ziele festlegen und kommunizieren</li><li>prozessorientiertes und risikobasiertes Denken fördern</li><li>Ressourcen bereitstellen</li><li>Kunden- und gesetzliche Anforderungen erfüllen</li></ul>
+
+F: Was ist eine SWOT-Analyse?
+A: Strategiemodell: Bewertung von
+<table><tr><td class="k">intern</td><td><b>S</b>trengths (Stärken) · <b>W</b>eaknesses (Schwächen)</td></tr>
+<tr><td class="k">extern</td><td><b>O</b>pportunities (Chancen) · <b>T</b>hreats (Risiken)</td></tr></table>
+Daraus werden strategische Ziele und Initiativen abgeleitet.
+
+F: Welche Methoden der Entscheidungsfindung gibt es? (Vor- und Nachteile)
+A: <table><tr><td class="k">Einzel</td><td>Projektleitung allein</td><td>+ schnell · − Akzeptanz unsicher</td></tr>
+<tr><td class="k">Mehrheit</td><td>Team stimmt ab (⅔ besser)</td><td>+ zeitsparend · − Unterlegene ziehen evtl. nicht mit</td></tr>
+<tr><td class="k">Konsens</td><td>Team entscheidet gemeinsam</td><td>+ hohe Akzeptanz, motivierend · − zeitaufwendig</td></tr></table>
+
+F: Was bedeutet Delegieren?
+A: Übertragen von <span class="f">Aufgabe + Befugnis + Verantwortung</span>
+Befugnis (Rechte) und Verantwortung (Pflicht) müssen im <b>Gleichgewicht</b> sein.
+
+<span class="r">Merke:</span> Wer eine Aufgabe abgibt, muss auch die Verantwortung vollständig mitgeben.
+
+F: Was ist eine angemessene Aufgabe für Mitarbeitende?
+A: Die Schwierigkeit muss zu den <b>Fähigkeiten</b> passen:
+<table><tr><td class="k">zu schwer</td><td>Überforderung → Angst, Demotivation</td></tr>
+<tr><td class="k">passend</td><td>Herausforderung → <b>Motivation</b></td></tr>
+<tr><td class="k">zu leicht</td><td>Unterforderung → Langeweile, Demotivation</td></tr></table>
+
+F: Nenne die Stufen der Bedürfnispyramide nach Maslow (von unten).
+A: <ul><li>① physiologische Grundbedürfnisse</li><li>② Sicherheit (Angstfreiheit, Schutz)</li><li>③ soziale Bedürfnisse (Zugehörigkeit, Kontakte)</li><li>④ Wertschätzung (Status, Anerkennung, Gehalt)</li><li>⑤ Selbstverwirklichung (Unabhängigkeit, Entfaltung)</li></ul>
+Im Beruf besonders relevant: die oberen Stufen.
+
+F: Materielle und immaterielle Anreize – Beispiele?
+A: <table><tr><td class="k">materiell</td><td>Leistungsprämie, Erfolgsbeteiligung, Gehaltserhöhung, Sozialleistungen, Werkverkauf, Sonderurlaub</td></tr>
+<tr><td class="k">immateriell</td><td>Lob, Anerkennung, Titel, Beförderung, interessante Aufgaben, bessere Ausstattung, Weiterbildung</td></tr></table>
+
+F: Was sind Risiken und Chancen nach ISO 9001 Kapitel 6?
+A: Risiko = <b>Auswirkung von Unsicherheit</b>; sie müssen identifiziert und ihr Umgang geplant werden (QMS als vorbeugendes Instrument).
+
+<b>Risiken:</b> Anlaufprobleme, Datensicherheit, Demografie, kürzere Produktzyklen. <b>Chancen:</b> neue Märkte, weniger Ausschuss.
+
+F: Was bedeutet SMART bei Qualitätszielen?
+A: <table><tr><td class="k">S</td><td>spezifisch</td></tr>
+<tr><td class="k">M</td><td>messbar</td></tr>
+<tr><td class="k">A</td><td>ausführbar</td></tr>
+<tr><td class="k">R</td><td>realistisch</td></tr>
+<tr><td class="k">T</td><td>terminiert</td></tr></table>
+
+F: Was bedeutet „Bewusstsein“ in ISO 9001 Kapitel 7, und ist ein QM-Handbuch gefordert?
+A: <b>Bewusstsein:</b> Mitarbeitende kennen Q-Politik, Q-Ziele, ihren eigenen Beitrag und die Folgen, wenn Anforderungen nicht erfüllt werden.
+
+<b>QM-Handbuch:</b> seit 2015 <b>nicht mehr zwingend</b> gefordert, nur „dokumentierte Information“.
+
+F: Wie ist die QM-Dokumentation aufgebaut (Dokumentenpyramide)?
+A: <table><tr><td class="k">Ebene 1</td><td>QM-Handbuch: strategisch, Grundsätze</td></tr>
+<tr><td class="k">Ebene 2</td><td>Verfahrensanweisung: operativ, <b>wer, was, wann</b></td></tr>
+<tr><td class="k">Ebene 3</td><td>Arbeitsanweisung: Detail, <b>wie</b></td></tr>
+<tr><td class="k">Ebene 4</td><td>Sonstige: Nachweise, Prüfergebnisse, Zeichnungen</td></tr></table>
+
+F: Wie werden Auditbefunde bewertet?
+A: <table><tr><td class="k">(Haupt-)Abweichung</td><td><b>Systemversagen:</b> systematische Nichterfüllung von Normforderungen</td></tr>
+<tr><td class="k">Nebenabweichung</td><td><b>Beeinträchtigung:</b> punktuelle Nichterfüllung</td></tr>
+<tr><td class="k">Verbesserungspotenzial</td><td><b>Systemkonformität:</b> erfüllt, aber Effektivität oder Effizienz steigerbar</td></tr></table>
+
+# 10 Andere Normen und Regelwerke (noch nicht eingegrenzt)
+F: Nenne branchenspezifische QM- und Managementnormen.
+A: <table><tr><td class="k">IATF 16949</td><td>Automobil</td><td class="k">EN 9100</td><td>Luft- und Raumfahrt</td></tr>
+<tr><td class="k">ISO 13485</td><td>Medizinprodukte</td><td class="k">ISO 22163</td><td>Bahn (IRIS)</td></tr>
+<tr><td class="k">ISO 14001</td><td>Umwelt</td><td class="k">ISO 45001</td><td>Arbeitsschutz</td></tr>
+<tr><td class="k">ISO 50001</td><td>Energie</td><td class="k">ISO 27001</td><td>Informationssicherheit</td></tr></table>
+
+F: Was ist die IATF 16949?
+A: Internationaler <b>QM-Standard der Automobilindustrie</b> der International Automotive Task Force (u. a. BMW, VW, Mercedes-Benz, Ford, GM, VDA).
+
+Kein eigenständiger Standard, sondern <b>Ergänzung der ISO 9001</b>: zertifiziert werden immer beide.
+
+F: Was regeln die Bände der VDA-6-Familie?
+A: <table><tr><td class="k">6.1</td><td>Systemaudit Serienteile</td></tr>
+<tr><td class="k">6.2</td><td>Systemaudit Dienstleistung</td></tr>
+<tr><td class="k">6.3</td><td>Prozessaudit</td></tr>
+<tr><td class="k">6.4</td><td>Systemaudit Produktionsmittel</td></tr>
+<tr><td class="k">6.5</td><td>Produktaudit</td></tr></table>
+
+F: Was ist PPAP?
+A: <b>Production Part Approval Process:</b> Produktionsteil-Freigabe in fünf Vorlagestufen, Muss-Forderung bei jeder Änderung.
+
+Eines der Referenzhandbücher aus der QS-9000, zusammen mit APQP, FMEA, SPC und MSA.
+
+F: Was ist TQM?
+A: <b>Total Quality Management:</b> „umfassendes QM“, also Ausweitung des QM auf <b>alle Bereiche</b> der Organisation, weil punktuelle Optimierungen nicht reichen.
+
+Qualität wird zum Systemziel aller Einheiten: Kunden-, Mitarbeiter-, Prozess- und Zielorientierung.
+
+F: ISO 9001 vs. TQM/EFQM – Unterschiede?
+A: <table><tr><td class="k"></td><td><b>ISO 9001</b></td><td><b>TQM / EFQM</b></td></tr>
+<tr><td class="k">Art</td><td>internationaler Standard</td><td>unternehmensinternes Konzept</td></tr>
+<tr><td class="k">Methoden</td><td>Audit, Zertifizierung</td><td>Selbstbewertung, Punkte 0–1000</td></tr>
+<tr><td class="k">Verpflichtung</td><td>je nach Branche stark</td><td>freiwillig</td></tr></table>
+
+F: Was ist das EFQM-Modell?
+A: TQM-Modell der European Foundation for Quality Management (1988/89), das <b>alle Managementbereiche</b> abdeckt. Bewertung auf <b>0–1000 Punkten</b>.
+
+Neues Modell: drei Hauptkriterien <b>Ausrichtung</b> (200) → <b>Realisierung</b> (400) → <b>Ergebnisse</b> (400); Diagnosewerkzeug RADAR.
+
+F: Was ist eine Selbstbewertung (Self Assessment), und welchen Nutzen hat sie?
+A: Systematische Beurteilung der Tätigkeiten und Ergebnisse anhand eines Modells (z. B. EFQM), Aussage über <b>Reifegrad</b> des QM-Systems.
+
+<b>Nutzen:</b> Fakten statt Wahrnehmung · Fortschritt durch Wiederholung sichtbar · motivierend · internes Benchmarking.
+
+# 11 QM und Kosten (noch nicht eingegrenzt)
+F: Welche Bedeutung haben Qualitätskosten? (Zahlen)
+A: <ul><li>Qualitätskosten können bis zu <b>8 % der Gesamtkosten</b> ausmachen</li><li><b>80–85 %</b> aller Fehler werden durch unzureichende Verfahren und Abläufe verursacht (systembedingt)</li><li>Fehlerkosten steigen je Phase um den Faktor 10</li></ul>
+<span class="r">Merke:</span> Ungelöste Qualitätsprobleme sind Geldvernichter.
+
+F: Kosten der Übereinstimmung vs. Kosten der Abweichung?
+A: <table><tr><td class="k">Übereinstimmung (Konformität)</td><td>„Dinge <b>richtig</b> machen“: Fehlerverhütung, geplante Prüfungen, Schulung, Audits; planbar</td></tr>
+<tr><td class="k">Abweichung (Nichtkonformität)</td><td>„Dinge <b>falsch</b> machen“: Ausschuss, Nacharbeit, Gewährleistung, Rückruf, Haftung; nicht planbar</td></tr></table>
+
+F: Welche drei klassischen Qualitätskostenarten gibt es?
+A: <table><tr><td class="k">Fehlerverhütung</td><td>vorbeugend: Schulungen, Audits, Qualitätsplanung, Fähigkeitsuntersuchungen, Lieferantenbewertung</td></tr>
+<tr><td class="k">Prüfkosten</td><td>Prüfpersonal, Eingangs-/End-Prüfung, Prüfmittel, SPC</td></tr>
+<tr><td class="k">Fehlerkosten</td><td><b>intern:</b> Nacharbeit, Ausschuss · <b>extern:</b> Garantie, Kulanz, Haftung</td></tr></table>
+
+F: Warum stehen Prüfkosten ständig unter Druck, und was sind Prüffolgekosten?
+A: Prüfkosten schaffen nach außen <b>keine erkennbare Wertschöpfung</b>, deshalb sollen sie dauernd gesenkt werden.
+
+<b>Prüffolgekosten:</b> Transport- und Liegezeiten, höhere Bestände durch lange Durchlaufzeiten, Störungen im Materialfluss.
+
+F: Rechenaufgabe Prüfkosten: Fixkosten 39 500 €/a, nutzbar 560 h/a, variable Kosten 68 €/h, Prüfleistung 12 Stück/h. Kosten je Prüfung?
+A: <span class="f">Fix je Stunde = 39 500 / 560 = 70,53 €/h</span>
+<span class="f">Stundensatz = 70,53 + 68,00 = 138,53 €/h</span>
+<span class="f">je Prüfung = 138,53 / 12 = 11,54 €</span>
+(Im Angebot mit Zuschlagsfaktor 3,14: 36,20 € je Prüfung.)
+
+F: Warum strebt man nicht immer 100 % Konformität an – oder doch?
+A: <b>Traditioneller Ansatz:</b> Verhütungs- und Prüfkosten steigen gegen 100 % stark an, das Kostenoptimum liegt darunter (z. B. bei unkritischen Merkmalen).
+
+<b>Moderner Ansatz:</b> Werden die Fehlerkosten vollständig erfasst (Rückruf, Image, Kundenverlust), ist <b>Null-Fehler</b> auch wirtschaftlich das Ziel.
