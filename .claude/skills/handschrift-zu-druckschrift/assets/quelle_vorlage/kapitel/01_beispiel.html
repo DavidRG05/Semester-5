@@ -1,0 +1,76 @@
+<h2>1&nbsp; Kapitelname</h2>
+
+<h3>Zwischenüberschrift</h3>
+<p>Fließtext mit <b>Fachbegriff</b>.</p>
+<ul>
+  <li><b>Begriff:</b> Erklärung.</li>
+  <li>Punkt mit Unterpunkten
+    <ul class="sub"><li>Unterpunkt</li></ul>
+  </li>
+</ul>
+
+<!-- Definition -->
+<div class="box"><b>Definition X:</b> Text der Definition.</div>
+<!-- Merksatz / Warnung -->
+<div class="box red"><b>Merke:</b> Wichtiger Hinweis.</div>
+<!-- Formel -->
+<p class="formula"><b>Risiko = Wahrscheinlichkeit × Schaden</b></p>
+
+<!-- Gegenüberstellung mit Kopfspalte -->
+<table>
+  <thead><tr><th style="width:13%"></th><th>Variante A</th><th>Variante B</th></tr></thead>
+  <tbody>
+    <tr><td class="k">Merkmal 1</td><td>…</td><td>…</td></tr>
+    <tr><td class="k">Merkmal 2</td><td>…</td><td>…</td></tr>
+  </tbody>
+</table>
+
+<!-- Tabelle mit markierter Zeile (für handschriftliche Randnotiz) -->
+<table>
+  <thead><tr><th style="width:30%">Norm</th><th>Anwendungsbereich</th></tr></thead>
+  <tbody>
+    <tr class="hl"><td><b>IEC 61508</b></td><td>Text <span class="tag">→ Randnotiz des Nutzers</span></td></tr>
+    <tr><td><b>ISO 13849</b></td><td>Text</td></tr>
+  </tbody>
+</table>
+
+<!-- Prozesskette als Text -->
+<div class="chain">
+  <div><div class="t">Schritt 1</div><div class="h">Eingang</div>Beispiele</div>
+  <div class="arr">⟶</div>
+  <div><div class="t">Schritt 2</div><div class="h">Logik</div>Beispiele</div>
+  <div class="arr">⟶</div>
+  <div><div class="t">Schritt 3</div><div class="h">Ausgang</div>Beispiele</div>
+</div>
+
+<!-- Zwei Bilder nebeneinander -->
+<div class="figs">
+  <div><img src="img/bild1.png"><div class="caption"><b>Titel:</b> Bildunterschrift.</div></div>
+  <div><img src="img/bild2.png"><div class="caption"><b>Titel:</b> Bildunterschrift.</div></div>
+</div>
+
+<!-- Text neben Grafik -->
+<div class="twocol">
+  <div><div class="box"><b>Definition:</b> …</div></div>
+  <div class="fig" style="margin-top:0">
+    <!-- SVG aus references/svg_bausteine.md einsetzen -->
+    <div class="caption">Bildunterschrift</div>
+  </div>
+</div>
+
+<!-- Karten (Fälle nebeneinander) -->
+<div class="cards">
+  <div class="card" style="border-color:#2e7d5b"><div class="hd" style="background:#2e7d5b">1 · Fall A</div>
+    <div class="bd"><p><b>Fehler:</b> …</p><p><b>Reaktion:</b> …</p><div class="bar"><span style="width:100%; background:#2e7d5b"></span></div><p class="lvl" style="color:#2e7d5b">volle Leistung</p></div></div>
+  <div class="card" style="border-color:#b3261e"><div class="hd" style="background:#b3261e">2 · Fall B</div>
+    <div class="bd"><p><b>Fehler:</b> …</p><p><b>Reaktion:</b> …</p><div class="bar"><span style="width:0%"></span></div><p class="lvl" style="color:#b3261e">gestoppt</p></div></div>
+</div>
+
+<!-- Nummerierte Schritte -->
+<div class="steps">
+  <div class="step"><span class="nr">1</span><b>Vorbeugen</b><br><small>Entwicklung</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">2</span><b>Entfernen</b><br><small>vor Auslieferung</small></div><div class="sarr">→</div>
+  <div class="step"><span class="nr">3</span><b>Diagnose</b><br><small>Betrieb</small></div>
+</div>
+
+<p class="src">Quelle: Skript Teil 1, § X „Titel“</p>
