@@ -125,28 +125,48 @@ async function icon(Comp, color = "#FFFFFF") {
     }
     T(s, items.map((it, k) => ({ text: it[0], options: { bullet: true, bold: !!it[1], breakLine: false } })).flatMap((o, k) => [o, { text: items[k][1] || "", options: { breakLine: k < items.length - 1 } }]), { x: x + 0.2, y: y + 0.6, w: 4.0, h: 1.2, fontSize: 12, color: txtCol, valign: "top", paraSpaceAfter: 2 });
   };
-  cell(0.5, 1.05, "Contract arrangements", "5B6270", SOFT, [["Licensing"], ["Franchising"], ["Contract manufacturing"], ["Management contracts"]], MUTED);
+  const grey = (x, y, title) => {
+    box(s, x, y, 4.4, 1.9, SOFT, title);
+    T(s, title, { x, y, w: 4.4, h: 1.9, fontSize: 19, bold: true, color: "5B6270", align: "center", valign: "middle" });
+  };
+  grey(0.5, 1.05, "Contract arrangements");
   cell(5.1, 1.05, "Direct investment", WHITE, "003DA5", [["Joint venture", " – China 1988"], ["Building up", " (greenfield) – Canada 1915"], ["Buying out", " – Hedley 1930, Gillette 2005, Thorne 2026"], ["Buying in", " – equity alliances"]], WHITE, ["P&G: main way", WHITE, 1.45, "003DA5"]);
-  cell(0.5, 3.1, "Indirect export", "5B6270", SOFT, [["Piggyback arrangements"], ["Cooperative organization"], ["Domestic-based export merchant"], ["Domestic-based export agent"]], MUTED);
-  cell(5.1, 3.1, "Direct export", "B85C00", ORSOFT, [["Foreign-based distributors", " – Nigeria 2023, Argentina 2024, Pakistan 2025"], ["Traveling export salesmen"], ["Domestic-based export department"], ["Overseas sales subsidiary"]], C.text1, ["P&G: new since 2023", "B85C00", 1.75, WHITE], { color: "B85C00", width: 2.5 });
-  notes(s, ["Matrix from the script: bottom left → top right = more investment, profit, risk", "Main way: direct investment (top right) – subsidiaries (sub-SID-ee-air-ee), plants, JV, acquisitions", "Why? Brands → full control over quality, marketing, distribution", "New: direct export (bottom right) – distributors in crisis markets", "Licensing / indirect export: hardly used → loss of control", "Message: P&G uses the matrix in both directions"]);
+  grey(0.5, 3.1, "Indirect export");
+  cell(5.1, 3.1, "Direct export", "B85C00", ORSOFT, [["Foreign-based distributors", " – Nigeria 2023, Argentina 2024, Pakistan 2025"]], C.text1, ["P&G: new since 2023", "B85C00", 1.75, WHITE], { color: "B85C00", width: 2.5 });
+  notes(s, ["Matrix from the script: bottom left → top right = more investment, profit, risk", "Main way: direct investment (top right) – subsidiaries (sub-SID-ee-air-ee), plants, JV, acquisitions", "Why? Brands → full control over quality, marketing, distribution", "New: direct export (bottom right) – distributors in crisis markets", "Licensing / indirect export: hardly used → loss of control", "Backup if asked: contract = licensing, franchising, contract manufacturing, management contracts; indirect export = piggyback, export merchant/agent", "Message: P&G uses the matrix in both directions"]);
 
   // 6 Anpassung
   pres.addSection({ title: "2 Adaptation" });
   s = content("2 Adaptation", "What did P&G have to adapt?");
   T(s, "“As much standardization as possible, as little localization as necessary” – P&G’s Euro-balancing rule", { x: 0.5, y: 0.95, w: 9, h: 0.35, fontSize: 13, italic: true, color: MUTED });
-  [[I.bulb, "Product", "003DA5", [["Gillette Guard (India, 2010): ", "a new low-cost razor for Indian men who often shave with little water – a real product invention"], ["Sachets: ", "single-use shampoo packs for low incomes"]]],
-   [I.tag, "Brand name", "B85C00", [["Tide (USA) = Ariel ", "(Europe, Asia) – same detergent, different brand"], ["Vicks → “Wick” ", "in Germany – easier and safer to pronounce"], ["Pert Plus → “Wash & Go” ", "(Europe), “Rejoice” (Asia)"]]],
-   [I.users, "Product range", "2E7D4F", [["Premium in rich markets: ", "SK-II (skin care, China/Japan), Gillette Labs"], ["Basic in emerging markets: ", "cheaper versions and small pack sizes"]]]].forEach(([img, t, col, items], i) => {
+  const pill = (x, y, text, col, w) => {
+    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w, h: 0.27, rectRadius: 0.13, fill: { color: col }, line: { color: col }, objectName: "tag " + text });
+    T(s, text, { x, y, w, h: 0.27, fontSize: 10.5, bold: true, color: WHITE, align: "center", valign: "middle" });
+  };
+  const runs = (items) => items.flatMap(([b, r], k) => [{ text: b, options: { bold: true, breakLine: false } }, { text: r, options: { breakLine: k < items.length - 1 } }]);
+  const tx = (x, y, h, items) => T(s, runs(items), { x: x + 0.15, y, w: 2.6, h, fontSize: 11.5, color: C.text1, valign: "top", paraSpaceAfter: 5 });
+  [[I.bulb, "Product", "003DA5"], [I.tag, "Brand name", "B85C00"], [I.users, "Product range", "2E7D4F"]].forEach(([img, t, col], i) => {
     const x = 0.5 + i * 3.05;
-    box(s, x, 1.45, 2.85, 2.8, SOFT, "adapt " + t);
-    circ(s, img, x + 0.15, 1.57, 0.5, col, t);
-    T(s, t, { x: x + 0.75, y: 1.57, w: 2.0, h: 0.5, fontSize: 16, bold: true, color: col, valign: "middle" });
-    T(s, items.flatMap(([b, r], k) => [{ text: b, options: { bold: true, breakLine: false } }, { text: r, options: { breakLine: k < items.length - 1 } }]), { x: x + 0.15, y: 2.2, w: 2.6, h: 1.95, fontSize: 12, color: C.text1, valign: "top", paraSpaceAfter: 6 });
+    box(s, x, 1.4, 2.85, 2.9, SOFT, "adapt " + t);
+    circ(s, img, x + 0.15, 1.5, 0.5, col, t);
+    T(s, t, { x: x + 0.75, y: 1.5, w: 2.0, h: 0.5, fontSize: 16, bold: true, color: col, valign: "middle" });
   });
-  box(s, 0.5, 4.4, 9, 0.65, "003DA5", "rule of thumb");
-  T(s, [{ text: "Rule of thumb: ", options: { bold: true } }, { text: "technology global – product, name, size and price local." }], { x: 0.7, y: 4.4, w: 8.6, h: 0.65, fontSize: 14, color: WHITE, valign: "middle" });
-  notes(s, ["Rule: as much standardization as possible, as little localization as necessary", "Product: Gillette Guard – Indian men shave with a cup of water, little money → new cheap razor, easy to rinse = REAL invention", "Names: Tide (US) = Ariel (EU/Asia) · Vicks → Wick (pronunciation) · Pert Plus → Wash & Go", "Range: premium (SK-II) in rich markets, sachets / small packs in emerging markets"]);
+  // Product
+  pill(0.65, 2.1, "Product invention", "003DA5", 1.35);
+  tx(0.5, 2.42, 0.95, [["Gillette Guard (India, 2010): ", "a new low-cost razor for Indian men who often shave with little water – a real product invention"]]);
+  pill(0.65, 3.4, "Product adaptation", "003DA5", 1.42);
+  tx(0.5, 3.72, 0.55, [["Sachets: ", "single-use shampoo packs for low incomes"]]);
+  // Brand name
+  pill(3.7, 2.1, "Communication adaptation", "B85C00", 1.95);
+  tx(3.55, 2.42, 1.85, [["Tide (USA) = Ariel ", "(Europe, Asia) – same detergent, different brand"], ["Vicks → “Wick” ", "in Germany – easier and safer to pronounce"], ["Pert Plus → “Wash & Go” ", "(Europe), “Rejoice” (Asia)"]]);
+  // Product range
+  pill(6.75, 2.1, "Straight extension", "2E7D4F", 1.42);
+  tx(6.6, 2.42, 0.7, [["Premium in rich markets: ", "SK-II (skin care, China/Japan), Gillette Labs"]]);
+  pill(6.75, 3.2, "Product adaptation", "2E7D4F", 1.42);
+  tx(6.6, 3.52, 0.7, [["Basic in emerging markets: ", "cheaper versions and small pack sizes"]]);
+  box(s, 0.5, 4.42, 9, 0.63, "003DA5", "rule of thumb");
+  T(s, [{ text: "Rule of thumb: ", options: { bold: true } }, { text: "technology global – product, name, size and price local." }], { x: 0.7, y: 4.42, w: 8.6, h: 0.63, fontSize: 14, color: WHITE, valign: "middle" });
+  notes(s, ["Rule: as much standardization as possible, as little localization as necessary", "Product: Gillette Guard – Indian men shave with a cup of water, little money → new cheap razor, easy to rinse = REAL invention", "Names: Tide (US) = Ariel (EU/Asia) · Vicks → Wick (pronunciation) · Pert Plus → Wash & Go", "Range: premium (SK-II) in rich markets, sachets / small packs in emerging markets", "Razor contrast: Gillette Guard (India, cheap, safe) vs. GilletteLabs heated razor (US/Europe, luxury)", "Keegan: Gillette Guard = product invention, sachets = product adaptation, Tide/Ariel + Vicks/Wick = communication adaptation (product stays, name + message change), SK-II = straight extension", "Overall: glocal – standardize where possible, adapt where needed"]);
 
   // 7 Werbung
   s = content("2 Adaptation", "Same product, different message");
