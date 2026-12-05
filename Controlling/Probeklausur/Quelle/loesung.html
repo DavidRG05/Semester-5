@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Lösung – Probeklausur Controlling (SmartBike GmbH)</title>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<div class="fusstitel">Lösung zur Probeklausur Controlling · Fallstudie SmartBike GmbH</div>
+
+<!-- ===================== EINLEITUNG ===================== -->
+<p class="note" style="margin-top:0">DHBW · Wirtschaftsingenieurwesen · Modul Controlling · 5. Semester</p>
+<h1>Lösung zur Probeklausur Controlling</h1>
+<div class="subtitle">Musterlösung mit Rechenweg, Punkteverteilung und typischen Fehlern · 90 Punkte · 90 Minuten</div>
+
+<div class="box">
+  <p><b>So nutzt du die Lösung:</b> Erst die Klausur in 90 Minuten ohne Unterlagen bearbeiten, dann hier korrigieren. Grüne Kästen = Musterlösung, orange Kästen = Bewertung (wofür es Punkte gibt), rote Kästen = typische Fehler. Bei Folgefehlern gibt es für den richtigen Rechenweg trotzdem Punkte.</p>
+  <p class="note">Selbst erstellte Übungsklausur, keine Originalklausur. Grundlage: Einheiten 1–7, Übungsaufgaben, Prüfungssimulation (Blöcke A–C) und Formelübersicht aus der Einheit Prüfungsvorbereitung sowie deine Notizen daraus.</p>
+</div>
+
+<h4>Welche Aufgabe deckt welchen Schwerpunkt ab?</h4>
+<table class="left">
+  <thead><tr><th style="text-align:left;width:22%">Einheit</th><th style="text-align:left">Hinweis aus deinen Notizen (Prüfungsvorbereitung)</th><th style="text-align:left;width:22%">Aufgabe</th></tr></thead>
+  <tbody>
+    <tr><td>E1 Einführung</td><td>„Verständnis / Definition“ (Horváth, Kernaufgaben, Koordination)</td><td>A1</td></tr>
+    <tr><td>E2 Kostenrechnung</td><td>Kostenarten, -stellen, -träger; Einzel/Gemein; fix/variabel (Aufgabe 1 der Prüfungsvorbereitung)</td><td>A2, MC 1–2, B1 a–b</td></tr>
+    <tr><td>E3 Deckungsbeitrag</td><td>„Vollkostenrechnung“ (Grenzen der Vollkostenrechnung), DB, Break-even, Engpass</td><td>B1 c–e, B2, MC 3</td></tr>
+    <tr><td>E4 Planung</td><td>„Was Budget – was Plan“, „Forecast vs. Planung“, „Unterschied Forecast vs. Rolling“</td><td>A3, MC 4</td></tr>
+    <tr><td>E5 Abweichungen</td><td>„Berechnungen“ (Preis-/Mengeneffekt, flexibles Soll, Satz/Effizienz)</td><td>B3</td></tr>
+    <tr><td>E5/E6 Performance &amp; Reporting</td><td>KPIs, BSC, Leading/Lagging, Management-Kommentar (Aufgaben 7/8, Block C)</td><td>C1, C2</td></tr>
+    <tr><td>Sondereinheit Power BI</td><td>„Oberflächliche Fragen“</td><td>MC 5–7</td></tr>
+    <tr><td>E7 Controlling 4.0</td><td>nicht im Rückblick der Prüfungsvorbereitung → nur am Rand</td><td>C1 b, C1 d</td></tr>
+  </tbody>
+</table>
+
+<h4>Ergebnisse auf einen Blick</h4>
+<table>
+  <thead><tr><th style="width:9%">Aufgabe</th><th class="l" style="text-align:left">Wichtigste Ergebnisse</th></tr></thead>
+  <tbody>
+    <tr><td class="k">B1</td><td class="l">HK 3.000 € · SK 3.450 € · Barverkaufspreis 3.864 € · Umsatzrendite 10,71 % · Sonderauftrag: PUG 2.600 €, DB 550 €/Bike, Gesamt-DB 82.500 € → annehmen</td></tr>
+    <tr><td class="k">B2</td><td class="l">DB I 8.090.000 € · DB II 5.310.000 € · DB III 4.310.000 € · Betriebsergebnis 810.000 € · CargoMax Vollkosten −660.000 €, Einstellung senkt das Ergebnis auf 770.000 € bzw. 620.000 € · Break-even 1.200 → 1.486 Stück</td></tr>
+    <tr><td class="k">B3.1</td><td class="l">Umsatz +178.500 € (+2,13 %) = Menge +630.000 € + Preis −451.500 € · DB −196.500 € (−5,78 %)</td></tr>
+    <tr><td class="k">B3.2</td><td class="l">Material: Preis +3.150 €, Menge +3.600 € · Fertigung: Satz +5.600 €, Effizienz +10.800 € · gesamt +23.150 € ungünstig zum flexiblen Soll</td></tr>
+    <tr><td class="k">C2</td><td class="l">EBIT −200 T€ (−25 %) · erklärtes Ist 640 T€ · Restabweichung −40 T€ · Rabattaktion netto −50 T€</td></tr>
+  </tbody>
+</table>
+
+<h4>Notenschlüssel (Orientierung, linear, 50 % = bestanden, nicht offiziell)</h4>
+<table>
+  <thead><tr><th>Note</th><th>1,0</th><th>1,3</th><th>1,7</th><th>2,0</th><th>2,3</th><th>2,7</th><th>3,0</th><th>3,3</th><th>3,7</th><th>4,0</th><th>5,0</th></tr></thead>
+  <tbody><tr><td class="k">Punkte</td><td>≥ 85,5</td><td>≥ 81</td><td>≥ 76,5</td><td>≥ 72</td><td>≥ 67,5</td><td>≥ 63</td><td>≥ 58,5</td><td>≥ 54</td><td>≥ 49,5</td><td>≥ 45</td><td>&lt; 45</td></tr></tbody>
+</table>
+
+<!-- ===================== TEIL A ===================== -->
+<h2 class="pb">Teil A · Systematik und Verständnis <span style="float:right;font-size:11pt">28 Punkte</span></h2>
+
+<h3>A1 · Controlling-Verständnis <span class="pkt">7 Punkte</span></h3>
+<h4>a) Definition und Abgrenzung (2 P)</h4>
+<div class="loes-box">
+  <p><b>Horváth:</b> „Controlling ist das <b>Subsystem der Führung</b>, das <b>Planung, Kontrolle und Informationsversorgung koordiniert</b>.“</p>
+  <p><b>Controlling ≠ Kontrolle:</b> „to control“ heißt steuern und lenken, nicht nur überwachen. Controlling ist zukunftsgerichtet und verbindet Ziele, Informationen und Entscheidungen. Kontrolle (Soll-Ist-Vergleich) ist nur ein Baustein. Controlling entscheidet nicht selbst: <b>Das Management entscheidet</b> (Pilot), <b>Controlling schafft Transparenz</b> und zeigt Alternativen (Navigator).</p>
+</div>
+<div class="bew"><b>Bewertung:</b> 1 P Definition mit „Subsystem der Führung“ und den drei koordinierten Aufgaben · 1 P Abgrenzung (steuern statt überwachen oder Management entscheidet, Controlling schafft Transparenz).</div>
+
+<h4>b) Drei Kernaufgaben (3 P)</h4>
+<table>
+  <thead><tr><th>Kernaufgabe</th><th>Leitfrage</th><th>Instrument</th></tr></thead>
+  <tbody>
+    <tr><td class="k">Planung</td><td>Wohin wollen wir?</td><td>Budget (auch: Planungsrechnung, Forecast)</td></tr>
+    <tr><td class="k">Kontrolle</td><td>Sind wir auf Kurs?</td><td>Soll-Ist-Vergleich, Abweichungsanalyse</td></tr>
+    <tr><td class="k">Informationsversorgung</td><td>Was müssen wir wissen?</td><td>Management Reporting (auch: Dashboard, KPI-Scorecard)</td></tr>
+  </tbody>
+</table>
+<div class="bew"><b>Bewertung:</b> je Zeile 1 P (0,5 P Leitfrage, 0,5 P Instrument).</div>
+
+<h4>c) Koordinationsfunktion am SmartBike-Beispiel (2 P)</h4>
+<div class="loes-box">
+  <p><b>Zielkonflikte:</b></p>
+  <ul>
+    <li>Vertrieb +20 % Absatz ↔ Produktion nur +5 % Kapazität → Mehrabsatz ist nicht lieferbar, Liefertreue sinkt.</li>
+    <li>Einkauf senkt Bestände ↔ mehr Produktion → Materialengpässe.</li>
+    <li>Einstellungsstopp ↔ Mehrproduktion → Personalengpass, Überstunden, Qualitätsrisiko.</li>
+  </ul>
+  <p>Jeder Bereich optimiert sein eigenes Ziel (lokales Optimum). Zusammen ist der Plan nicht umsetzbar und schadet dem Gesamtergebnis: <b>Lokale Optima ≠ Unternehmensoptimum</b>.</p>
+  <p><b>Koordination nach Horváth: Ziele → Pläne → Informationen.</b> Controlling legt mit der Führung ein gemeinsames Ziel fest, stimmt die Teilpläne (Absatz, Produktion, Beschaffung, Personal) aufeinander ab, z. B. im Gegenstromverfahren mit der Kapazität als Engpass, und liefert gemeinsame Kennzahlen (z. B. Lieferfähigkeit, Deckungsbeitrag).</p>
+</div>
+<div class="bew"><b>Bewertung:</b> 1 P zwei passende Zielkonflikte · 1 P Koordinationslogik (Teilpläne abstimmen, Ziele → Pläne → Informationen).</div>
+
+<h3>A2 · Kosten richtig einordnen <span class="pkt">7 Punkte</span></h3>
+<h4>a) Zuordnung (6 P)</h4>
+<table>
+  <thead><tr><th style="width:4%">Nr.</th><th style="width:20%">Position</th><th>Kostenstelle (Typ)</th><th style="width:22%">Einzel / Gemein / Sondereinzel</th><th style="width:16%">fix / variabel</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td class="l">Akkus MountainPro</td><td class="l">Montage (Hauptkostenstelle, Verbrauchsort); vertretbar: Materialwirtschaft/Lager</td><td class="l"><b>Einzelkosten</b> (Materialeinzelkosten, je Bike direkt zurechenbar)</td><td><b>variabel</b></td></tr>
+    <tr><td>2</td><td class="l">Montagepersonal</td><td class="l">Montage (Hauptkostenstelle)</td><td class="l"><b>Einzelkosten</b> (Fertigungseinzelkosten, da Zeit je Bike erfasst)</td><td><b>fix</b> (Festgehalt)</td></tr>
+    <tr><td>3</td><td class="l">Werksmiete</td><td class="l">Allgemeine Kostenstelle (Gebäude/Verwaltung); im BAB über die Fläche verteilt</td><td class="l"><b>Gemeinkosten</b></td><td><b>fix</b></td></tr>
+    <tr><td>4</td><td class="l">Sondertransport CargoMax</td><td class="l">Vertrieb/Logistik (Hauptkostenstelle Vertrieb)</td><td class="l"><b>Sondereinzelkosten</b> (des Vertriebs, direkt dem Auftrag zurechenbar)</td><td><b>variabel</b> (entsteht nur durch den Auftrag)</td></tr>
+  </tbody>
+</table>
+<div class="bew"><b>Bewertung:</b> je Zelle 0,5 P (12 Zellen). Andere plausible Kostenstellen mit Begründung über den Entstehungsort voll werten („Mehrere Lösungen sind möglich“).</div>
+<h4>b) Grenzfall Montagepersonal (1 P)</h4>
+<div class="loes-box">
+  <p>Das Montagepersonal ist über die erfassten Montagezeiten dem einzelnen Bike <b>direkt zurechenbar</b> → Einzelkosten. Vom <b>Kostenverhalten</b> ist es aber <b>fix</b>: Das Festgehalt fällt auch an, wenn weniger Bikes montiert werden. Merke: <b>Direkt zurechenbar ist nicht automatisch variabel; Gemeinkosten sind nicht automatisch fix.</b> (Ohne Zeiterfassung je Bike wären es Gemeinkosten, bei Akkordlohn oder Leiharbeit variable Kosten.)</p>
+</div>
+<div class="fehler"><b>Typischer Fehler:</b> „Einzelkosten = variabel“ und „Gemeinkosten = fix“ gleichsetzen. Zurechenbarkeit und Kostenverhalten immer getrennt prüfen.</div>
+
+<h3>A3 · Planung, Budget und Forecast <span class="pkt">7 Punkte</span></h3>
+<h4>a) Abgrenzung (3 P)</h4>
+<table>
+  <thead><tr><th style="width:13%">Begriff</th><th style="width:27%">Leitfrage</th><th>Kennzeichen</th></tr></thead>
+  <tbody>
+    <tr><td class="k">Planung</td><td>Was wollen wir erreichen und wie?</td><td class="l">Legt Ziele, Maßnahmen, Mengen fest. Strategisch (langfristig, Erfolgspotenziale) oder operativ (Mengen, Preise, Kosten, Ressourcen).</td></tr>
+    <tr><td class="k">Budget</td><td>Welche Ziele und Ressourcen werden vereinbart?</td><td class="l"><b>Finanzielle Konkretisierung des Plans</b>: verbindlich verabschiedeter Ziel- und Ressourcenplan für eine Periode. Referenz für den Soll-Ist-Vergleich, bleibt grundsätzlich bestehen.</td></tr>
+    <tr><td class="k">Forecast</td><td>Was wird voraussichtlich passieren?</td><td class="l"><b>Aktualisierte Erwartung</b> auf Basis neuer Informationen: Best Estimate = bereits realisiertes Ist + realistische Erwartung für die Restperiode. Keine neue Wunschplanung, ersetzt das Budget nicht.</td></tr>
+  </tbody>
+</table>
+<div class="box red"><p><b>Merksatz:</b> Budget = vereinbartes Ziel. Forecast = aktuelle Erwartung. Die Lücke zwischen beiden zeigt Handlungsbedarf (E4: Budget 10,0 Mio. €, Forecast 9,2 Mio. € → Maßnahmen einleiten oder Ziel neu bewerten).</p></div>
+<div class="bew"><b>Bewertung:</b> je Begriff 1 P (Kern: Plan = Ziele/Wege, Budget = verbindlich + finanziell + Ressourcen, Forecast = aktuelle Erwartung/Best Estimate).</div>
+
+<h4>b) Forecast vs. Rolling Forecast (3 P)</h4>
+<div class="fig keep" style="text-align:center;margin:6pt 0">
+<svg width="640" height="132" viewBox="0 0 640 132">
+  <text x="278" y="12" font-size="10" text-anchor="middle" font-weight="bold">2027</text>
+  <text x="530" y="12" font-size="10" text-anchor="middle" font-weight="bold">2028</text>
+  <g font-size="9" text-anchor="middle" fill="#333">
+    <text x="124" y="27">J</text><text x="152" y="27">F</text><text x="180" y="27">M</text><text x="208" y="27">A</text><text x="236" y="27">M</text><text x="264" y="27">J</text>
+    <text x="292" y="27">J</text><text x="320" y="27">A</text><text x="348" y="27">S</text><text x="376" y="27">O</text><text x="404" y="27">N</text><text x="432" y="27">D</text>
+    <text x="460" y="27">J</text><text x="488" y="27">F</text><text x="516" y="27">M</text><text x="544" y="27">A</text><text x="572" y="27">M</text><text x="600" y="27">J</text>
+  </g>
+  <text x="0" y="52" font-size="10" font-weight="bold" fill="#1f4e8c">Klassisch</text>
+  <rect x="110" y="36" width="168" height="24" fill="#cfcfcf" stroke="#fff"/>
+  <rect x="278" y="36" width="168" height="24" fill="#1f4e8c"/>
+  <rect x="446" y="36" width="168" height="24" fill="none" stroke="#bbb" stroke-dasharray="3,3"/>
+  <text x="194" y="52" font-size="9" text-anchor="middle">Ist Jan–Jun</text>
+  <text x="362" y="52" font-size="9" text-anchor="middle" fill="#fff">Forecast Jul–Dez 2027</text>
+  <text x="530" y="52" font-size="9" text-anchor="middle" fill="#999">nicht betrachtet</text>
+  <text x="0" y="86" font-size="10" font-weight="bold" fill="#c46a00">Rolling</text>
+  <rect x="110" y="70" width="168" height="24" fill="#cfcfcf"/>
+  <rect x="278" y="70" width="336" height="24" fill="#c46a00"/>
+  <text x="194" y="86" font-size="9" text-anchor="middle">Ist Jan–Jun</text>
+  <text x="446" y="86" font-size="9" text-anchor="middle" fill="#fff">immer die nächsten 12 Monate: Jul 2027 – Jun 2028</text>
+  <line x1="446" y1="32" x2="446" y2="100" stroke="#b3261e" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="446" y="112" font-size="9" text-anchor="middle" fill="#b3261e">Geschäftsjahresende</text>
+  <text x="278" y="112" font-size="9" text-anchor="middle" fill="#333">Stichtag Ende Juni</text>
+  <line x1="278" y1="32" x2="278" y2="100" stroke="#333" stroke-width="1"/>
+</svg>
+</div>
+<div class="loes-box">
+  <p><b>Klassischer Forecast:</b> Horizont endet am Geschäftsjahresende. Ende Juni: Ist Januar–Juni 2027 + Erwartung Juli–Dezember 2027 = Best Estimate für das Geschäftsjahr 2027. Der Ausblick schrumpft mit jedem Monat (im November nur noch ein Monat).</p>
+  <p><b>Rolling Forecast:</b> <b>konstanter Zukunftshorizont</b>, immer die nächsten 12 Monate: Juli 2027 bis Juni 2028, also über das Jahresende hinaus.</p>
+  <p><b>Typischer Irrtum:</b> „Rollierend“ heißt <b>nicht zwingend monatliche Aktualisierung</b>, sondern konstanter Horizont. Auch quartalsweise geht: März → Apr 27–Mär 28, Juni → Jul 27–Jun 28, September → Okt 27–Sep 28.</p>
+</div>
+<div class="bew"><b>Bewertung:</b> 1 P klassischer Forecast mit Zeitraum · 1 P Rolling Forecast mit Zeitraum · 1 P Irrtum (konstanter Horizont statt monatlich).</div>
+
+<h4>c) Budget-Slack (1 P)</h4>
+<div class="loes-box"><p>Der Forecast muss <b>10.000 Stück</b> zeigen, die ehrliche aktuelle Erwartung. Die 800 Stück Differenz sind „Slack“ aus einem <b>Budgetspiel</b>: Weil der Bonus an der Budgeterreichung hängt, plant der Vertrieb vorsichtig. Gegenmaßnahme: Zielsetzung (Bonus) und Forecast trennen.</p></div>
+
+<h3>A4 · Multiple Choice <span class="pkt">7 Punkte</span></h3>
+<div class="mc loes"><div class="fr">1. Aufwand, aber keine Kosten → C</div>
+<table><tr><td>A Materialverbrauch in der Montage</td><td>B Abschreibung der Montageanlage</td></tr>
+<tr><td class="ok">C Spende an den örtlichen Radsportverein</td><td>D Reisekosten des Vertriebs</td></tr></table>
+<p class="note">Aufwand wird erst zu Kosten, wenn er betrieblich verursacht ist. Eine Spende (wie ein Hochwasserschaden) hat keinen Bezug zur Leistungserstellung.</p></div>
+<div class="mc loes"><div class="fr">2. Hauptaufgabe des BAB → B</div>
+<table><tr><td>A Einzelkosten direkt einem Produkt zuordnen</td><td class="ok">B Gemeinkosten über Schlüssel auf Kostenstellen verteilen und Zuschlagssätze bilden</td></tr>
+<tr><td>C Verkaufspreise am Markt festlegen</td><td>D Plan- und Ist-Umsätze vergleichen</td></tr></table>
+<p class="note">Ablauf: Gemeinkosten sammeln → Schlüssel wählen (z. B. Miete nach Fläche) → auf Kostenstellen verteilen → Zuschlagssätze bilden.</p></div>
+<div class="mc loes"><div class="fr">3. Priorisierung bei Engpass → D</div>
+<table><tr><td>A Umsatz je Stück</td><td>B Vollkostengewinn je Stück</td></tr>
+<tr><td>C Absoluter Deckungsbeitrag je Stück</td><td class="ok">D Deckungsbeitrag je Einheit des Engpasses</td></tr></table>
+<p class="note">Relativer DB = DB je Stück ÷ Engpassverbrauch je Stück. Beispiel E3: UrbanRide 900 € ÷ 0,5 h = 1.800 €/h schlägt CargoMax 2.400 € ÷ 3,0 h = 800 €/h.</p></div>
+<div class="mc loes"><div class="fr">4. Zero-Based Budgeting → A</div>
+<table><tr><td class="ok">A Jede Ausgabe wird von Grund auf neu begründet und priorisiert.</td><td>B Das Vorjahresbudget wird um die Inflation fortgeschrieben.</td></tr>
+<tr><td>C Budgets werden ausschließlich aus Aktivitäten und Kostentreibern abgeleitet.</td><td>D Das Unternehmen verzichtet vollständig auf Planung.</td></tr></table>
+<p class="note">B = Fortschreibung, C = Activity-Based Budgeting, D = Fehlvorstellung (auch Beyond Budgeting heißt nicht „nicht mehr planen“).</p></div>
+<div class="mc loes"><div class="fr">5. Power BI im Controlling → C</div>
+<table><tr><td>A Ein Power-BI-Dashboard ersetzt die Abweichungsanalyse des Controllings.</td><td>B Self-Service-BI macht einheitliche KPI-Definitionen überflüssig.</td></tr>
+<tr><td class="ok">C Ein Dashboard zeigt, was passiert; das Controlling erklärt, warum es passiert und was zu tun ist.</td><td>D Je mehr KPIs ein Dashboard zeigt, desto besser unterstützt es Entscheidungen.</td></tr></table>
+<p class="note">E1: „Ein Dashboard ersetzt keine Analyse.“ E7: „Power BI kann Inkonsistenzen sichtbar machen, aber keine fachliche Definition ersetzen.“</p></div>
+<div class="mc loes"><div class="fr">6. DAX-Measure → D</div>
+<table><tr><td>A Eine importierte Excel-Tabelle mit Stammdaten</td><td>B Ein spezieller Diagrammtyp für Abweichungen</td></tr>
+<tr><td>C Eine Zugriffsberechtigung für Fachbereiche</td><td class="ok">D Eine Berechnungsformel (z. B. DB-Marge = DB ÷ Umsatz), die je nach Filter (Produkt, Monat …) neu berechnet wird</td></tr></table>
+<p class="note">Beispiel: <span class="calc">DB-Marge = DIVIDE([Deckungsbeitrag], [Umsatz])</span> zeigt je nach gewähltem Produkt oder Monat den passenden Wert.</p></div>
+<div class="mc loes"><div class="fr">7. Datenmodell → B</div>
+<table><tr><td>A Alle Daten stehen in einer einzigen großen Tabelle.</td><td class="ok">B Umsätze je Beleg stehen in einer Faktentabelle, Produkte und Monate in Dimensionstabellen.</td></tr>
+<tr><td>C Dimensionstabellen dienen nur der Farbgestaltung der Diagramme.</td><td>D KPI-Definitionen sind nicht nötig, weil Power BI sie automatisch festlegt.</td></tr></table>
+<p class="note">Fakten = Bewegungsdaten (Umsatz, Kosten, Menge). Dimensionen = Stammdaten zum Filtern (Produkt, Datum, Kostenstelle). E7: „Modell: Fakten und Dimensionen“.</p></div>
+<div class="note">Hinweis: Die Unterlagen der Sondereinheit Power BI liegen nicht im Drive. Die Fragen 5–7 beruhen auf E1, E6, E7 und Grundwissen zu Power BI, passend zu „oberflächliche Fragen“.</div>
+
+<!-- ===================== TEIL B ===================== -->
+<h2 class="pb">Teil B · Rechnen <span style="float:right;font-size:11pt">44 Punkte</span></h2>
+
+<h3>B1 · Vollkostenkalkulation und Sonderauftrag <span class="pkt">12 Punkte</span></h3>
+<h4>a) Kalkulationsschema (5 P)</h4>
+<table style="width:82%">
+  <thead><tr><th class="l" style="text-align:left">Position</th><th>Rechnung</th><th style="width:20%">€ je Bike</th></tr></thead>
+  <tbody>
+    <tr><td class="l">Materialeinzelkosten</td><td></td><td class="r">1.600,00</td></tr>
+    <tr><td class="l">+ Materialgemeinkosten</td><td>10 % × 1.600</td><td class="r">160,00</td></tr>
+    <tr><td class="l"><b>= Materialkosten</b></td><td></td><td class="r"><b>1.760,00</b></td></tr>
+    <tr><td class="l">Fertigungslöhne</td><td></td><td class="r">500,00</td></tr>
+    <tr><td class="l">+ Fertigungsgemeinkosten</td><td>140 % × 500</td><td class="r">700,00</td></tr>
+    <tr><td class="l">+ Sondereinzelkosten der Fertigung</td><td></td><td class="r">40,00</td></tr>
+    <tr><td class="l"><b>= Fertigungskosten</b></td><td></td><td class="r"><b>1.240,00</b></td></tr>
+    <tr class="sum"><td class="l">= Herstellkosten</td><td>1.760 + 1.240</td><td class="r">3.000,00</td></tr>
+    <tr><td class="l">+ Verwaltungsgemeinkosten</td><td>8 % × 3.000</td><td class="r">240,00</td></tr>
+    <tr><td class="l">+ Vertriebsgemeinkosten</td><td>7 % × 3.000</td><td class="r">210,00</td></tr>
+    <tr class="sum"><td class="l">= Selbstkosten</td><td></td><td class="r">3.450,00</td></tr>
+    <tr><td class="l">+ Gewinnzuschlag</td><td>12 % × 3.450</td><td class="r">414,00</td></tr>
+    <tr class="sum"><td class="l">= Barverkaufspreis</td><td></td><td class="r">3.864,00</td></tr>
+  </tbody>
+</table>
+<div class="bew"><b>Bewertung:</b> je 1 P für Materialkosten, Fertigungskosten, Herstellkosten, Selbstkosten, Barverkaufspreis. Folgefehler werden berücksichtigt.</div>
+<div class="fehler"><b>Typische Fehler:</b> FGK-Zuschlag auf die Materialkosten statt auf die Fertigungslöhne · Verwaltungs- und Vertriebsgemeinkosten auf die Selbstkosten statt auf die Herstellkosten · Sondereinzelkosten der Fertigung vergessen. Immer zuerst prüfen: <i>Auf welche Basis bezieht sich der Prozentsatz?</i></div>
+
+<h4>b) Umsatzrendite (1 P)</h4>
+<div class="loes-box"><p>Umsatzrendite = 414 ÷ 3.864 = <b>10,71 %</b>. Sie ist kleiner als der Gewinnzuschlag von 12 %, weil sich der Zuschlag auf die <b>Selbstkosten</b> bezieht, die Umsatzrendite aber auf den höheren <b>Verkaufspreis</b>. Gleicher Gewinn, andere Basis.</p></div>
+
+<h4>c) Sicht der Vollkostenrechnung (1 P)</h4>
+<div class="loes-box"><p>3.150 € − 3.450 € = <b>−300 € je Bike</b>; × 150 Bikes = <b>−45.000 €</b>. Nach Vollkosten scheint der Auftrag Verlust zu bringen → Ablehnung.</p></div>
+
+<h4>d) Teilkostenrechnung (3 P)</h4>
+<div class="loes-box">
+  <p class="calc">Relevante Kosten = 2.450 + 60 + 90 = 2.600 €/Bike<br>                 = kurzfristige Preisuntergrenze<br>DB je Bike       = 3.150 − 2.600   =    550 €<br>Gesamt-DB        = 550 × 150       = 82.500 €</p>
+</div>
+<div class="bew"><b>Bewertung:</b> 1 P relevante Kosten und Preisuntergrenze (Verpackung und Fracht nicht vergessen) · 1 P DB je Bike · 1 P Gesamt-DB.</div>
+
+<h4>e) Entscheidung und Grenze der Vollkostenrechnung (2 P)</h4>
+<div class="loes-box">
+  <p><b>Entscheidung: annehmen</b> (unter Vorbehalt). Die Fixkosten fallen ohnehin an, der Auftrag verbessert das Betriebsergebnis kurzfristig um 82.500 €.</p>
+  <p><b>Grenze der Vollkostenrechnung:</b> Sie verteilt Fixkosten über Schlüssel auf das Stück, als wären sie variabel. Für kurzfristige Entscheidungen zählen aber nur die Kosten, die sich durch die Entscheidung tatsächlich verändern. Die Vollkostenrechnung würde hier einen rentablen Auftrag ablehnen.</p>
+  <p><b>Risiken/fehlende Informationen (zwei genügen):</b> Ist die Kapazität wirklich frei (MountainPro ist saisonal, sonst Verdrängung regulärer Aufträge = Opportunitätskosten)? · Preisreferenz: Andere Händler fordern denselben Preis (Kannibalisierung) · Bonität und Zahlungsziel des Händlers · Folgeaufträge, strategische Bedeutung · Zusatzkosten (Garantie, Service). Langfristig muss der Preis die Vollkosten decken.</p>
+</div>
+<div class="note">Zusatzgedanke für die Diskussion: Sind die Fertigungslöhne wie in A2 fix (Festgehalt), ändern sie sich durch den Auftrag nicht. Dann läge die Preisuntergrenze sogar bei 2.450 − 500 + 150 = 2.100 €. In der Klausur mit den gegebenen Daten rechnen.</div>
+
+<h3>B2 · Mehrstufige DB-Rechnung und Break-even <span class="pkt">14 Punkte</span></h3>
+<h4>a) Mehrstufige Deckungsbeitragsrechnung (6 P)</h4>
+<table>
+  <thead><tr><th class="l" style="text-align:left;width:22%">Position (€)</th><th>UrbanRide</th><th>MountainPro</th><th>CargoMax</th><th>Gesamt</th></tr></thead>
+  <tbody>
+    <tr><td class="l">DB je Stück</td><td>650</td><td>1.700</td><td>2.400</td><td>–</td></tr>
+    <tr><td class="l">Umsatz</td><td class="r">9.500.000</td><td class="r">8.400.000</td><td class="r">4.080.000</td><td class="r">21.980.000</td></tr>
+    <tr><td class="l">− variable Kosten</td><td class="r">6.250.000</td><td class="r">5.000.000</td><td class="r">2.640.000</td><td class="r">13.890.000</td></tr>
+    <tr class="sum"><td class="l">= DB I</td><td class="r">3.250.000</td><td class="r">3.400.000</td><td class="r">1.440.000</td><td class="r">8.090.000</td></tr>
+    <tr><td class="l">− Produktfixkosten</td><td class="r">780.000</td><td class="r">900.000</td><td class="r">1.100.000</td><td class="r">2.780.000</td></tr>
+    <tr class="sum"><td class="l">= DB II</td><td class="r">2.470.000</td><td class="r">2.500.000</td><td class="r">340.000</td><td class="r">5.310.000</td></tr>
+    <tr><td class="l">− Bereichsfixkosten</td><td colspan="2">700.000 (Privatkunden)</td><td class="r">300.000</td><td class="r">1.000.000</td></tr>
+    <tr class="sum"><td class="l">= DB III</td><td colspan="2">4.270.000</td><td class="r">40.000</td><td class="r">4.310.000</td></tr>
+    <tr><td class="l">− Unternehmensfixkosten</td><td colspan="3"></td><td class="r">3.500.000</td></tr>
+    <tr class="sum"><td class="l">= Betriebsergebnis</td><td colspan="3"></td><td class="r">810.000</td></tr>
+  </tbody>
+</table>
+<p class="note">DB-Quoten: UrbanRide 34,21 % · MountainPro 40,48 % · CargoMax 35,29 %. CargoMax hat den höchsten Stück-DB, wegen hoher Produktfixkosten aber nur 40.000 € DB III.</p>
+<div class="bew"><b>Bewertung:</b> je 1 P für DB je Stück, Umsatz/variable Kosten, DB I, DB II, DB III, Betriebsergebnis.</div>
+
+<h4>b) Vollkostenergebnis CargoMax (1 P)</h4>
+<div class="loes-box"><p class="calc">40.000 − 20 % × 3.500.000 = 40.000 − 700.000 = −660.000 €</p></div>
+
+<h4>c) Ergebnis nach Einstellung (2 P · je Fall 1 P)</h4>
+<div class="loes-box">
+  <p class="calc">(i)  alles abbaubar:<br>     810.000 − DB III CargoMax 40.000         = 770.000 €  (−40.000 €)<br>(ii) Bereichsfixkosten nur zu 50 % abbaubar:<br>     810.000 − DB II 340.000 + 150.000        = 620.000 €  (−190.000 €)</p>
+  <p>Bei (ii) entfällt der DB II von 340.000 €, eingespart werden nur 150.000 € Bereichsfixkosten. Die 700.000 € Unternehmensfixkosten bleiben in beiden Fällen und müssen dann von UrbanRide und MountainPro getragen werden.</p>
+</div>
+
+<h4>d) Stellungnahme (1 P)</h4>
+<div class="loes-box"><p><b>Forderung ablehnen.</b> Der „Verlust“ entsteht nur durch die Schlüsselung von Unternehmensfixkosten, die bei einer Einstellung nicht wegfallen. CargoMax deckt seine eigenen Produkt- und Bereichsfixkosten und trägt 40.000 € zu den Unternehmensfixkosten bei. Eine Einstellung senkt das Ergebnis. Qualitativ: Gewerbekunden und Lastenrad-Wachstumsmarkt (Strategie), Kundenbindung und Verbundeffekte, Image. Besser: Hebel prüfen, z. B. Produktfixkosten von 1,1 Mio. € senken oder Preise anpassen.</p></div>
+<div class="box red"><p><b>Merksatz:</b> Ein Produkt mit geringem Gewinn ist nicht automatisch ein schlechtes Produkt. Fixkosten dort abziehen, wo sie verursacht werden, und vor einer Elimination eine Vorher-Nachher-Rechnung mit den <b>abbaubaren</b> Fixkosten machen.</p></div>
+
+<h4>e) Break-even und Sicherheitsmarge UrbanRide (2 P)</h4>
+<div class="loes-box"><p class="calc">Break-even-Menge = 780.000 ÷ 650 = 1.200 Stück<br>Sicherheitsmarge = 5.000 − 1.200 = 3.800 Stück<br>                   3.800 ÷ 5.000 = 76,00 %</p></div>
+
+<h4>f) Variable Kosten +10 % (2 P)</h4>
+<div class="loes-box"><p class="calc">kv neu     = 1.250 × 1,10    = 1.375 €<br>DB neu     = 1.900 − 1.375   =   525 €<br>Break-even = 780.000 ÷ 525   = 1.485,71 → aufgerundet 1.486 Stück<br>             (+286 Stück, +23,8 %)</p>
+<p>Die Sicherheitsmarge sinkt auf 3.514 Stück (70,28 %). <b>Hebelwirkung:</b> +10 % variable Kosten senken den Stück-DB um 19,2 % und erhöhen die Gewinnschwelle um fast 24 %.</p></div>
+<div class="fehler"><b>Typischer Fehler:</b> Break-even abrunden (1.485). Bei 1.485 Stück ist das Ergebnis noch leicht negativ, deshalb immer aufrunden.</div>
+
+<h3>B3 · Abweichungsanalyse <span class="pkt">18 Punkte</span></h3>
+<h4>B3.1 · Umsatzabweichung MountainPro (8 P)</h4>
+<div class="loes-box">
+<p class="calc">a) Budgetumsatz = 2.000 × 4.200 = 8.400.000 €<br>   Istumsatz    = 2.150 × 3.990 = 8.578.500 €<br>b) Abweichung   = 8.578.500 − 8.400.000 = +178.500 € (günstig)<br>                  178.500 ÷ 8.400.000   = +2,13 %<br>c) Mengeneffekt = (2.150 − 2.000) × 4.200 = +630.000 € (günstig)<br>   Preiseffekt  = (3.990 − 4.200) × 2.150 = −451.500 € (ungünstig)<br>   Kontrolle:     630.000 − 451.500       = +178.500 € ✓<br>d) DB Budget    = 2.000 × (4.200 − 2.500) = 2.000 × 1.700 = 3.400.000 €<br>   DB Ist       = 2.150 × (3.990 − 2.500) = 2.150 × 1.490 = 3.203.500 €<br>   DB-Abweichung = −196.500 € (ungünstig) = −5,78 %<br>   DB-Marge 40,48 % → 37,34 %</p>
+<p><b>e) Nein.</b> Der Umsatz steigt um 2,13 %, der Deckungsbeitrag sinkt aber um 196.500 €: Die 150 Mehr-Bikes bringen 150 × 1.700 = 255.000 € DB, der Preisnachlass von 210 € kostet auf alle 2.150 Bikes 451.500 €. Höherer Absatz allein ist kein Erfolg.</p>
+</div>
+<div class="bew"><b>Bewertung:</b> a) 1 P · b) 1 P (absolut und relativ mit Bewertung) · c) je 1 P Mengen- und Preiseffekt, 1 P Kontrolle · d) 1 P beide DB, 1 P Abweichung · e) 1 P Urteil mit Begründung über den DB.</div>
+<div class="note">Vertiefung: Damit der DB gleich bleibt, hätte der Preis bei 2.150 Stück mindestens 2.500 + 3.400.000 ÷ 2.150 = 4.081,40 € betragen müssen. Ein Rabatt von höchstens rund 119 € statt 210 € wäre also tragbar gewesen.</div>
+<div class="fehler"><b>Typischer Fehler:</b> Preiseffekt mit der Planmenge rechnen ((3.990 − 4.200) × 2.000 = −420.000 €). Dann geht die Kontrollsumme nicht auf. Konvention: Mengeneffekt mit <b>Planpreis</b>, Preiseffekt mit <b>Istmenge</b>.</div>
+
+<h4>B3.2 · Material- und Fertigungsabweichung UrbanRide (10 P)</h4>
+<h4 style="color:#000;font-size:10pt">a) Planbudget, flexibles Soll, Istkosten (3 P · je Wert 0,5 P)</h4>
+<table>
+  <thead><tr><th class="l" style="text-align:left;width:14%"></th><th>Planbudget (1.200 Bikes)</th><th>Flexibles Soll (1.000 Bikes)</th><th>Istkosten (1.000 Bikes)</th></tr></thead>
+  <tbody>
+    <tr><td class="l k">Material</td><td>1.200 × 6,0 × 12,00 = <b>86.400 €</b></td><td>6.000 kg × 12,00 = <b>72.000 €</b></td><td>6.300 kg × 12,50 = <b>78.750 €</b></td></tr>
+    <tr><td class="l k">Fertigung</td><td>1.200 × 2,5 × 36 = <b>108.000 €</b></td><td>2.500 h × 36 = <b>90.000 €</b></td><td>2.800 h × 38 = <b>106.400 €</b></td></tr>
+  </tbody>
+</table>
+
+<h4 style="color:#000;font-size:10pt">b) Warum der Plan-Vergleich täuscht (1 P)</h4>
+<div class="loes-box">
+  <p class="calc">Ist − Planbudget   = 106.400 − 108.000 =  −1.600 €  scheinbar günstig<br>Ist − flex. Soll   = 106.400 −  90.000 = +16.400 €  ungünstig<br>Beschäftigungseff. =  90.000 − 108.000 = −18.000 €</p>
+  <p>Das Planbudget gilt für 1.200 Bikes, gebaut wurden nur 1.000. Der Mengeneffekt (−18.000 €) überdeckt die Unwirtschaftlichkeit. Für eine faire Effizienzbeurteilung muss die Vergleichsbasis zur tatsächlich erbrachten Leistung passen: <b>Plan ≠ Soll</b>. (Material analog: −7.650 € zum Plan, aber +6.750 € zum Soll.)</p>
+</div>
+
+<h4 style="color:#000;font-size:10pt">c) Zerlegung zum flexiblen Soll (4 P)</h4>
+<div class="loes-box">
+  <p class="calc">Material:<br>  Preisabweichung     = (12,50 − 12,00) × 6.300 kg = +3.150 € (ungünstig)<br>  Mengenabweichung    = (6.300 − 6.000) kg × 12,00 = +3.600 € (ungünstig)<br>  Summe               = 78.750 − 72.000            = +6.750 € ✓<br>Fertigung:<br>  Satzabweichung      = (38 − 36) × 2.800 h        = +5.600 € (ungünstig)<br>  Effizienzabweichung = (2.800 − 2.500) h × 36     = +10.800 € (ungünstig)<br>  Summe               = 106.400 − 90.000           = +16.400 € ✓<br>Gesamt zum flexiblen Soll: +23.150 € (ungünstig)</p>
+</div>
+<div class="fig keep" style="text-align:center">
+<svg width="560" height="112" viewBox="0 0 560 112">
+  <g font-size="9.5">
+    <text x="150" y="18" text-anchor="end">Effizienz (Zeit je Bike)</text><rect x="158" y="8" width="300" height="14" fill="#b3261e"/><text x="463" y="19">10.800 € · 46,7 %</text>
+    <text x="150" y="42" text-anchor="end">Satz (Stundensatz)</text><rect x="158" y="32" width="155.6" height="14" fill="#c46a00"/><text x="318" y="43">5.600 € · 24,2 %</text>
+    <text x="150" y="66" text-anchor="end">Menge (Aluminium/Bike)</text><rect x="158" y="56" width="100" height="14" fill="#c46a00"/><text x="263" y="67">3.600 € · 15,6 %</text>
+    <text x="150" y="90" text-anchor="end">Preis (Aluminium)</text><rect x="158" y="80" width="87.5" height="14" fill="#1f4e8c"/><text x="250" y="91">3.150 € · 13,6 %</text>
+  </g>
+  <text x="158" y="108" font-size="8.5" fill="#555">Anteile an der Gesamtabweichung von 23.150 € (alle ungünstig)</text>
+</svg>
+</div>
+<div class="bew"><b>Bewertung:</b> je Teilabweichung 1 P (mit Vorzeichen und Bewertung). Summenprobe fehlt: −0,5 P.</div>
+<div class="fehler"><b>Typischer Fehler:</b> Effizienz mit den Planstunden für 1.200 Bikes (3.000 h) statt mit den Sollstunden für 1.000 Bikes (2.500 h) rechnen: (2.800 − 3.000) × 36 = −7.200 € „günstig“. Damit wird der Mengeneffekt mit der Effizienz vermischt.</div>
+
+<h4 style="color:#000;font-size:10pt">d) Managementaussage (2 P)</h4>
+<div class="loes-box"><p>„Die UrbanRide-Montage liegt 23.150 € über dem flexiblen Soll, obwohl die Kosten auf den ersten Blick unter Plan liegen. Größter Treiber ist die Fertigungszeit: 2,8 statt 2,5 Stunden je Bike (+12 %) kosten 10.800 €, fast die Hälfte der Abweichung. <b>Priorität 1:</b> Ursachen der Mehrzeit (z. B. Nacharbeit, Störungen, veralteter Prüfplan) mit Ishikawa und 5-Why klären, Owner Produktionsleitung. <b>Priorität 2:</b> beim Material Mehrverbrauch (+5 % je Bike, Verschnitt/Ausschuss) und Einkaufspreis (+4,2 %, Einkauf) getrennt angehen.“</p></div>
+<div class="bew"><b>Bewertung:</b> 1 P Kernaussage mit Zahl (Vergleich zum Soll, nicht zum Plan) · 1 P begründete Priorität mit Verantwortlichem.</div>
+
+<!-- ===================== TEIL C ===================== -->
+<h2 class="pb">Teil C · Interpretation und Reporting <span style="float:right;font-size:11pt">18 Punkte</span></h2>
+
+<h3>C1 · Kennzahlen interpretieren <span class="pkt">8 Punkte</span></h3>
+<h4>a) Balanced Scorecard (2 P)</h4>
+<div class="cards">
+  <div class="card"><div class="hd">Finanzen</div><div class="bd">Umsatz · EBIT · DB-Marge</div></div>
+  <div class="card"><div class="hd">Kunden</div><div class="bd">Liefertreue · Auftragseingang</div></div>
+  <div class="card"><div class="hd">Interne Prozesse</div><div class="bd">OEE · Ausschussquote · Lagerreichweite (auch unter Finanzen als Working Capital vertretbar)</div></div>
+  <div class="card" style="border-color:#b3261e"><div class="hd" style="background:#b3261e">Lernen &amp; Entwicklung</div><div class="bd"><b>fehlt</b> → z. B. Skill-Coverage der Montage (Ziel &gt; 90 %), Schulungsstunden je Mitarbeitenden</div></div>
+</div>
+<div class="bew"><b>Bewertung:</b> 1,5 P Zuordnung · 0,5 P fehlende Perspektive mit passender KPI.</div>
+
+<h4>b) Leading und Lagging (2 P)</h4>
+<div class="loes-box">
+  <ul>
+    <li><b>Auftragseingang</b> (Leading): −10,2 % zum Plan, −7,4 % zum Vorjahr → bestimmt Umsatz und Auslastung der nächsten Monate.</li>
+    <li><b>Lagerreichweite/Bestand</b> (Leading): 58 statt 40 Tage → Kapitalbindung steigt, künftiges Liquiditätsrisiko, Hinweis auf Absatz- oder Planungsprobleme (E7: „Bestand ↑ → Kapitalbindung steigt“).</li>
+    <li>Ebenfalls vertretbar mit Begründung: <b>Ausschussquote</b> als Frühindikator für Kosten und Liefertreue (so in der Prüfungsvorbereitung).</li>
+    <li><b>Lagging:</b> EBIT (auch DB-Marge oder Umsatz) zeigt das bereits eingetretene Ergebnis.</li>
+  </ul>
+</div>
+<div class="note">Achtung, Widerspruch in den Folien: E5 führt die Ausschussquote als Lagging Indicator, die Prüfungsvorbereitung als Leading Indicator. In der Klausur zählt die Begründung.</div>
+<div class="bew"><b>Bewertung:</b> je Frühindikator mit Begründung 0,75 P · Ergebniskennzahl 0,5 P.</div>
+
+<h4>c) Ursache-Wirkungs-Ketten (2 P)</h4>
+<div class="loes-box">
+  <p><b>Kette 1 (Preis → Marge):</b> Rabatte −110 T€ <span class="ok">[belegt]</span> → DB-Marge 32 % → 27 % <span class="ok">[belegt]</span> → EBIT −200 T€ <span class="ok">[belegt]</span>. Dass der Mehrabsatz mit zu hohen Rabatten erkauft wurde, ist naheliegend; ob gezielt oder pauschal rabattiert wurde, ist zu prüfen <span class="bad">[Hypothese]</span>.</p>
+  <p><b>Kette 2 (Prozess → Kunde):</b> OEE 80 % → 72 % und Ausschuss 2,0 % → 3,5 % <span class="ok">[belegt]</span> → Nacharbeit, Mehrkosten −50 T€ <span class="ok">[belegt]</span> → Lieferverzug → Liefertreue 95 % → 87 % <span class="ok">[Werte belegt]</span>, der Zusammenhang und die Ursache (z. B. Zulieferteile nach Produktänderung, veralteter Prüfplan) <span class="bad">[Hypothese]</span> → mit Fehlerarten und Stillstandsgründen prüfen.</p>
+  <p><b>Alternative Kette 3:</b> Auftragseingang −10 %, aber Umsatz +6 % <span class="ok">[belegt]</span> → Nachfrage durch Rabatte vorgezogen <span class="bad">[Hypothese]</span> → in Q4 fehlen Aufträge. Zugleich steigt die Lagerreichweite trotz höherem Umsatz um 18 Tage <span class="ok">[belegt]</span> → Bestände wachsen schneller als der Absatz, z. B. Halbfertige wegen Nacharbeit oder Produktion auf Lager <span class="bad">[Hypothese]</span> → Liquidität gebunden.</p>
+</div>
+<div class="box red"><p><b>Merksatz:</b> Kennzahlen zeigen Zusammenhänge, aber nicht automatisch Kausalität. Symptom, Hypothese und belegte Ursache trennen.</p></div>
+<div class="bew"><b>Bewertung:</b> je Kette 1 P (0,5 P schlüssige Kette, 0,5 P saubere Trennung belegt/Hypothese).</div>
+
+<h4>d) Zielkonflikt und Gegenkennzahl (2 P)</h4>
+<table class="left">
+  <thead><tr><th style="text-align:left">Zielkonflikt (Beispiele)</th><th style="text-align:left">Gegenkennzahl (KPI-Paar statt Einzelzahl)</th></tr></thead>
+  <tbody>
+    <tr><td>Umsatzwachstum ↔ Ergebnis: Rabatte steigern den Umsatz (+6 %), senken aber DB-Marge und EBIT</td><td>Umsatz immer zusammen mit DB-Marge bzw. Rabattquote steuern</td></tr>
+    <tr><td>Lieferfähigkeit/Auslastung ↔ Liquidität: hohe Bestände binden Kapital (58 Tage)</td><td>Lagerreichweite/Bestand und Cash neben Liefertreue</td></tr>
+    <tr><td>Niedriger Einkaufspreis ↔ Qualität: günstiges Material, mehr Ausschuss</td><td>Ausschussquote/First Pass Yield neben Einkaufspreis</td></tr>
+  </tbody>
+</table>
+<div class="bew"><b>Bewertung:</b> 1 P Zielkonflikt aus den Daten · 1 P passende Gegenkennzahl.</div>
+
+<h3>C2 · Management-Reporting <span class="pkt">10 Punkte</span></h3>
+<h4>a) EBIT-Abweichung (1 P)</h4>
+<div class="loes-box"><p class="calc">Abweichung = 600 − 800 = −200 T€ (ungünstig)<br>relativ    = −200 ÷ 800 = −25,00 %<br>EBIT-Marge: 8,33 % (Plan) → 5,88 % (Ist)</p></div>
+
+<h4>b) EBIT-Brücke (2 P)</h4>
+<div class="fig keep" style="text-align:center">
+<svg width="610" height="245" viewBox="0 0 610 245">
+  <line x1="10" y1="200" x2="600" y2="200" stroke="#333" stroke-width="1"/>
+  <!-- Plan 800 -->
+  <rect x="20" y="24" width="50" height="176" fill="#5b6f8c"/><text x="45" y="19" font-size="10" text-anchor="middle" font-weight="bold">800</text>
+  <!-- Rabatte -110: 800->690 -->
+  <rect x="92" y="24" width="50" height="24.2" fill="#b3261e"/><text x="117" y="62" font-size="10" text-anchor="middle" fill="#b3261e">−110</text>
+  <line x1="70" y1="24" x2="92" y2="24" stroke="#999" stroke-dasharray="2,2"/>
+  <!-- Mehrabsatz +60: 690->750 -->
+  <rect x="164" y="35" width="50" height="13.2" fill="#2e7d32"/><text x="189" y="30" font-size="10" text-anchor="middle" fill="#2e7d32">+60</text>
+  <line x1="142" y1="48.2" x2="164" y2="48.2" stroke="#999" stroke-dasharray="2,2"/>
+  <!-- Material -60: 750->690 -->
+  <rect x="236" y="35" width="50" height="13.2" fill="#b3261e"/><text x="261" y="62" font-size="10" text-anchor="middle" fill="#b3261e">−60</text>
+  <line x1="214" y1="35" x2="236" y2="35" stroke="#999" stroke-dasharray="2,2"/>
+  <!-- Ausschuss -50: 690->640 -->
+  <rect x="308" y="48.2" width="50" height="11" fill="#b3261e"/><text x="333" y="73" font-size="10" text-anchor="middle" fill="#b3261e">−50</text>
+  <line x1="286" y1="48.2" x2="308" y2="48.2" stroke="#999" stroke-dasharray="2,2"/>
+  <!-- erklärtes Ist 640 -->
+  <rect x="380" y="59.2" width="50" height="140.8" fill="#9fb3d1"/><text x="405" y="54" font-size="10" text-anchor="middle" font-weight="bold">640</text>
+  <line x1="358" y1="59.2" x2="380" y2="59.2" stroke="#999" stroke-dasharray="2,2"/>
+  <!-- Rest -40: 640->600 -->
+  <rect x="452" y="59.2" width="50" height="8.8" fill="#888"/><text x="477" y="82" font-size="10" text-anchor="middle" fill="#555">−40</text>
+  <line x1="430" y1="59.2" x2="452" y2="59.2" stroke="#999" stroke-dasharray="2,2"/>
+  <!-- Ist 600 -->
+  <rect x="524" y="68" width="50" height="132" fill="#1f4e8c"/><text x="549" y="63" font-size="10" text-anchor="middle" font-weight="bold">600</text>
+  <line x1="502" y1="68" x2="524" y2="68" stroke="#999" stroke-dasharray="2,2"/>
+  <g font-size="9" text-anchor="middle" fill="#333">
+    <text x="45" y="214">Plan</text><text x="45" y="225">EBIT</text>
+    <text x="117" y="214">Preis/</text><text x="117" y="225">Rabatte</text>
+    <text x="189" y="214">Mehr-</text><text x="189" y="225">absatz</text>
+    <text x="261" y="214">Material-</text><text x="261" y="225">preise</text>
+    <text x="333" y="214">Ausschuss/</text><text x="333" y="225">Nacharbeit</text>
+    <text x="405" y="214">erklärtes</text><text x="405" y="225">Ist</text>
+    <text x="477" y="214">nicht</text><text x="477" y="225">erklärt</text>
+    <text x="549" y="214">Ist</text><text x="549" y="225">EBIT</text>
+  </g>
+  <text x="305" y="242" font-size="8.5" text-anchor="middle" fill="#555">EBIT-Brücke September 2027 in T€ (rot = ungünstig, grün = günstig, grau = ungeklärt)</text>
+</svg>
+</div>
+<div class="loes-box">
+  <p class="calc">Erklärtes Ist  = 800 − 110 + 60 − 60 − 50 = 640 T€<br>Restabweichung = 600 − 640 = −40 T€<br>                 (20 % der Lücke ungeklärt → vor Versand klären)<br>Nettoeffekt Rabattaktion = −110 + 60 = −50 T€ → hat sich nicht gelohnt</p>
+</div>
+<div class="bew"><b>Bewertung:</b> 1 P Brücke mit erklärtem Ist und Restabweichung · 1 P Nettoeffekt der Rabattaktion.</div>
+
+<h4>c) Aussageüberschrift (1 P)</h4>
+<div class="loes-box"><p><b>„EBIT im September 200 T€ (−25 %) unter Plan – Rabatte, Materialpreise und Ausschuss kosten mehr, als der Mehrumsatz bringt“</b></p>
+<p class="note">Titel-Formel (IBCS „Say“): Kennzahl + Abweichung + Treiber/Konsequenz. Schwach wäre ein reiner Thementitel wie „EBIT-Entwicklung September“.</p></div>
+
+<h4>d) Management-Kommentar (3 P)</h4>
+<div class="loes-box"><p>„Der Umsatz liegt im September mit 10,2 Mio. € 6 % über Plan, das EBIT mit 600 T€ aber 25 % darunter. Hauptursache ist die Rabattaktion: Sie kostet 110 T€ Marge und bringt nur 60 T€ aus Mehrabsatz; dazu kommen höhere Materialpreise (−60 T€) und Ausschuss/Nacharbeit (−50 T€), 40 T€ sind noch ungeklärt. Die DB-Marge sinkt dadurch von 32 % auf 27 %. Gleichzeitig liegt der Auftragseingang 10 % unter Plan und die Lagerreichweite bei 58 Tagen, für Q4 drohen also sinkende Umsätze und gebundene Liquidität. Der Q4-Forecast wird deshalb aktualisiert.“</p></div>
+<div class="bew"><b>Bewertung:</b> 1 P Was ist passiert (mit Zahl) · 1 P Warum (Treiber quantifiziert) · 1 P Was bedeutet es (Konsequenz für Ergebnis, Q4, Liquidität). Nur Werte zu wiederholen gibt keine volle Punktzahl.</div>
+
+<h4>e) Maßnahmen (2 P)</h4>
+<table>
+  <thead><tr><th style="width:4%">Nr.</th><th>Maßnahme</th><th style="width:17%">Owner</th><th style="width:12%">Termin</th><th style="width:21%">Zielwert / KPI</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td class="l">Rabattaktion MountainPro beenden; Rabatte nur noch mit Freigabe ab einer Mindest-DB-Marge</td><td>Vertriebsleitung</td><td>15.10.2027</td><td>DB-Marge ≥ 31 % im November</td></tr>
+    <tr><td>2</td><td class="l">Ausschussursachen in der Montage mit Ishikawa/5-Why analysieren, Prüfplan für Zulieferteile aktualisieren</td><td>Leitung Qualität mit Produktionsleitung</td><td>31.10.2027</td><td>Ausschuss ≤ 2,0 %, OEE ≥ 78 % bis Dezember</td></tr>
+    <tr><td>(alt.)</td><td class="l">Bestände abbauen, Produktionsplan an Auftragseingang koppeln</td><td>Leitung Supply Chain</td><td>31.12.2027</td><td>Lagerreichweite ≤ 45 Tage</td></tr>
+  </tbody>
+</table>
+<div class="bew"><b>Bewertung:</b> je Maßnahme 1 P, nur wenn konkret und mit Owner, Termin und messbarem Zielwert. „Wir kümmern uns“ oder „weiter beobachten“ = 0 P.</div>
+
+<h4>f) Grenze der Aussage (1 P, eine genügt)</h4>
+<div class="loes-box"><ul>
+  <li>40 T€ Restabweichung sind ungeklärt.</li>
+  <li>Kennzahlen zeigen Zusammenhänge, keine bewiesene Kausalität; Ursachen sind teils Hypothesen.</li>
+  <li>Nur ein Monat betrachtet: Saison (MountainPro) und Einmaleffekte können verzerren.</li>
+  <li>Datenqualität und Definitionen (z. B. OEE, Abgrenzung von Umsatz und Kosten) sind nicht geprüft.</li>
+  <li>Die Liquiditätswirkung ist nicht quantifiziert (kein Cash-Forecast).</li>
+</ul></div>
+
+<!-- ===================== ANHANG ===================== -->
+<h2 class="pb">Anhang · Formeln und Klausurtipps</h2>
+<h3>Formelübersicht</h3>
+<table class="left">
+  <thead><tr><th style="text-align:left;width:30%">Größe</th><th style="text-align:left">Formel</th></tr></thead>
+  <tbody>
+    <tr><td>Lineare Kostenfunktion</td><td>K(x) = K<sub>fix</sub> + k<sub>var</sub> × x</td></tr>
+    <tr><td>Zuschlagssatz</td><td>Gemeinkosten ÷ zugehörige Einzelkosten × 100</td></tr>
+    <tr><td>Kalkulationsschema</td><td>MEK + MGK + FEK + FGK (+ SEKF) = HK; + VwGK + VtGK = SK; + Gewinn = Barverkaufspreis</td></tr>
+    <tr><td>Prozesskostensatz</td><td>Prozesskosten ÷ Prozessmenge</td></tr>
+    <tr><td>DB je Stück</td><td>Preis − variable Kosten je Stück</td></tr>
+    <tr><td>Gesamt-DB · DB-Marge</td><td>DB je Stück × Menge · DB ÷ Umsatz</td></tr>
+    <tr><td>Betriebsergebnis</td><td>Gesamt-DB − Fixkosten (mehrstufig: DB I − Produktfix = DB II − Bereichsfix = DB III − Unternehmensfix)</td></tr>
+    <tr><td>Break-even-Menge</td><td>Fixkosten ÷ DB je Stück (aufrunden)</td></tr>
+    <tr><td>Sicherheitsmarge</td><td>(Planabsatz − Break-even) ÷ Planabsatz</td></tr>
+    <tr><td>Relativer DB (Engpass)</td><td>DB je Stück ÷ Engpassverbrauch je Stück</td></tr>
+    <tr><td>Abweichung absolut · relativ</td><td>Ist − Vergleichswert · (Ist − Vergleichswert) ÷ Vergleichswert</td></tr>
+    <tr><td>Mengeneffekt (Umsatz)</td><td>(Istmenge − Planmenge) × Planpreis</td></tr>
+    <tr><td>Preiseffekt (Umsatz)</td><td>(Istpreis − Planpreis) × Istmenge</td></tr>
+    <tr><td>Flexibles Soll</td><td>Planverbrauch je Einheit × Ist-Ausbringung × Planpreis</td></tr>
+    <tr><td>Preis-/Satzabweichung (Kosten)</td><td>(Istpreis − Planpreis) × Istmenge</td></tr>
+    <tr><td>Mengen-/Effizienzabweichung (Kosten)</td><td>(Istmenge − Sollmenge) × Planpreis</td></tr>
+    <tr><td>OEE</td><td>Verfügbarkeit × Leistung × Qualität</td></tr>
+    <tr><td>Umsatzwachstum · EBIT-Marge · Planerfüllung</td><td>Umsatz<sub>t</sub> ÷ Umsatz<sub>t−1</sub> − 1 · EBIT ÷ Umsatz · Ist ÷ Plan</td></tr>
+  </tbody>
+</table>
+
+<h3>Klausurtipps</h3>
+<div class="steps" style="display:flex;gap:6pt;margin:8pt 0">
+  <div class="card"><div class="hd">1 · Daten markieren</div><div class="bd">Gegeben, gesucht, Einheit notieren.</div></div>
+  <div class="card"><div class="hd">2 · Formel</div><div class="bd">Erst allgemein, dann Zahlen einsetzen.</div></div>
+  <div class="card"><div class="hd">3 · Prüfen</div><div class="bd">Vorzeichen, Einheit, Größenordnung, Kontrollsumme.</div></div>
+  <div class="card"><div class="hd">4 · Deuten</div><div class="bd">Was bedeutet der Wert für SmartBike?</div></div>
+</div>
+<ul>
+  <li><b>Bezugsbasis prüfen:</b> Zuschläge auf MEK, Fertigungslöhne oder HK? Gewinnzuschlag auf SK, Umsatzrendite auf Preis?</li>
+  <li><b>Plan ≠ Soll:</b> Effizienz immer mit dem flexiblen Soll für die Ist-Menge vergleichen.</li>
+  <li><b>Kontrollsumme:</b> Teilabweichungen müssen die Gesamtabweichung ergeben.</li>
+  <li><b>Umsatz ≠ Erfolg:</b> Immer den Deckungsbeitrag mitdenken. Ein Plus beim Umsatz kann ein Minus beim Ergebnis sein.</li>
+  <li><b>Vollkosten vs. Teilkosten:</b> Kurzfristig zählen nur Kosten, die sich durch die Entscheidung ändern; langfristig müssen alle Kosten gedeckt sein.</li>
+  <li><b>Maßnahmen</b> immer mit Owner, Termin und Zielwert. Kommentar-Formel: Was? → Warum? → Was bedeutet es? → Was tun wir? → Wer bis wann?</li>
+</ul>
+
+</body>
+</html>

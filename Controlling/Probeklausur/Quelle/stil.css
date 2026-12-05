@@ -1,0 +1,82 @@
+/* Stil der Probeklausur (angelehnt an die Zusammenfassungen: Times, blaue Kapitel, rote Abschnitte) */
+@page {
+  size: A4;
+  margin: 16mm 17mm 18mm 17mm;
+  @bottom-left { content: string(fusstitel); font-family: "Liberation Serif", serif; font-size: 8pt; color: #636363; }
+  @bottom-right { content: "Seite " counter(page) " von " counter(pages); font-family: "Liberation Serif", serif; font-size: 8pt; color: #636363; }
+}
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+:root { --blue: #1f4e8c; --light: #eaf1fb; --red: #b3261e; --grey: #555; --green: #2e7d32; --orange: #c46a00; }
+body { font-family: "Liberation Serif", "Times New Roman", serif; font-size: 10pt; line-height: 1.32; color: #000; }
+.fusstitel { string-set: fusstitel content(); display: none; }
+h1 { color: var(--blue); font-size: 24pt; margin: 0 0 3pt 0; }
+.subtitle { color: var(--grey); font-size: 11pt; margin-bottom: 12pt; }
+h2 { color: var(--blue); font-size: 16pt; margin: 4pt 0 6pt 0; page-break-after: avoid; border-bottom: 1.5pt solid var(--blue); padding-bottom: 2pt; }
+h3 { color: var(--red); font-size: 12.5pt; margin: 12pt 0 4pt 0; page-break-after: avoid; }
+h3 .pkt, h4 .pkt { float: right; color: #fff; background: var(--blue); font-size: 9pt; padding: 1pt 6pt; border-radius: 3pt; }
+h4 { color: var(--blue); font-size: 10.5pt; margin: 9pt 0 3pt 0; page-break-after: avoid; }
+p { margin: 3pt 0 5pt 0; }
+ul { margin: 3pt 0 6pt 0; padding-left: 0; list-style: none; }
+ul li { margin: 1.5pt 0; padding-left: 14pt; text-indent: -8pt; }
+ul li::before { content: "•"; margin-right: 4pt; }
+table { width: 100%; border-collapse: collapse; margin: 5pt 0 8pt 0; page-break-inside: avoid; font-size: 9.4pt; }
+th, td { border: 1px solid #000; padding: 3pt 5pt; text-align: center; vertical-align: middle; }
+th { background: var(--blue); color: #fff; font-weight: bold; }
+tbody tr:nth-child(even) td { background: var(--light); }
+table.leer tbody tr td { background: #fff !important; height: 17pt; }
+table.leer.hoch tbody tr td { height: 30pt; }
+td.k { font-weight: bold; }
+td.l, table.left td { text-align: left; }
+td.r { text-align: right; }
+tr.sum td { font-weight: bold; border-top: 2px solid #000; }
+tr { page-break-inside: avoid; }
+.box { background: var(--light); padding: 5pt 9pt; margin: 6pt 0 8pt 0; page-break-inside: avoid; }
+.box.red { background: #fbe7e5; }
+.box.grey { background: #f2f2f2; }
+.box p { margin: 2pt 0; }
+.note { color: var(--grey); font-size: 9pt; }
+.src { color: var(--grey); font-size: 8.5pt; font-style: italic; }
+.pb { page-break-before: always; }
+.keep { page-break-inside: avoid; }
+/* Teilaufgaben */
+.ta { margin: 4pt 0 2pt 0; padding-left: 20pt; text-indent: -20pt; page-break-after: avoid; }
+.ta b.n { display: inline-block; width: 20pt; text-indent: 0; color: var(--blue); }
+.ta .p { color: var(--grey); white-space: nowrap; }
+.q { page-break-inside: avoid; }
+/* Antwortfelder: liniert bzw. kariert (zum Schreiben in GoodNotes oder auf Papier) */
+.lin { border: 0.8pt solid #9fb3d1; margin: 3pt 0 9pt 0; page-break-inside: avoid;
+       background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='80'><path d='M0 79H100' stroke='%23c9d3e3' stroke-width='2'/></svg>");
+       background-size: 10mm 8mm; background-repeat: repeat; }
+.kar { border: 0.8pt solid #9fb3d1; margin: 3pt 0 9pt 0; page-break-inside: avoid;
+       background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='50' height='50'><path d='M49.5 0V50M0 49.5H50' stroke='%23dde4ef' stroke-width='1.5' fill='none'/></svg>");
+       background-size: 5mm 5mm; background-repeat: repeat; }
+/* Multiple Choice */
+.mc { margin: 5pt 0 7pt 0; page-break-inside: avoid; }
+.mc .fr { font-weight: bold; }
+.mc table { margin: 2pt 0 0 0; font-size: 9.4pt; }
+.mc td { text-align: left; border: none; padding: 1.5pt 4pt; width: 50%; background: #fff !important; }
+.mc td::before { content: "☐ "; font-family: "DejaVu Sans", sans-serif; }
+.mc.loes td.ok { font-weight: bold; color: var(--green); }
+.mc.loes td::before { content: "☐ "; }
+.mc.loes td.ok::before { content: "☒ "; }
+/* Deckblatt */
+.deck { border: 1.5pt solid var(--blue); padding: 10pt 14pt; margin: 10pt 0; }
+.feld { display: flex; gap: 12pt; margin: 9pt 0; }
+.feld div { flex: 1; border-bottom: 0.8pt solid #000; padding-top: 14pt; font-size: 9pt; color: var(--grey); }
+/* Lösung */
+.loes-box { border-left: 3pt solid var(--green); background: #eef7ee; padding: 4pt 9pt; margin: 4pt 0 8pt 0; page-break-inside: avoid; }
+.bew { border-left: 3pt solid var(--orange); background: #fdf3e6; padding: 3pt 9pt; margin: 4pt 0 8pt 0; font-size: 9pt; page-break-inside: avoid; }
+.bew b { color: var(--orange); }
+.fehler { border-left: 3pt solid var(--red); background: #fbe7e5; padding: 3pt 9pt; margin: 4pt 0 8pt 0; font-size: 9pt; page-break-inside: avoid; }
+.fehler b { color: var(--red); }
+.calc { font-family: "DejaVu Sans Mono", monospace; font-size: 8.4pt; line-height: 1.45; white-space: pre-wrap; }
+.ok { color: var(--green); font-weight: bold; }
+.bad { color: var(--red); font-weight: bold; }
+.cards { display: flex; gap: 8pt; margin: 4pt 0 8pt 0; page-break-inside: avoid; }
+.card { flex: 1; border: 1.4px solid var(--blue); border-radius: 5pt; overflow: hidden; }
+.card .hd { color: #fff; background: var(--blue); font-weight: bold; font-size: 10pt; padding: 3pt 7pt; }
+.card .bd { padding: 3pt 7pt 4pt 7pt; font-size: 9.3pt; }
+svg text { font-family: "DejaVu Sans", sans-serif; }
+h1, h4 { bookmark-level: none; }
+h2 { bookmark-level: 1; }
+h3 { bookmark-level: 2; }
